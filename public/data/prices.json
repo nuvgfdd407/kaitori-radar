@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:43:54+09:00",
+  "updated_at": "2026-11-29T19:58:57+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-11-29T19:58:57+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-11-29T19:58:57+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-11-29T19:58:57+09:00"
     },
     {
       "id": "guild",
@@ -58941,7 +58944,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7478"
         },
         "morimori": {
-          "price": 242000,
+          "price": 237000,
           "url": "https://www.morimori-kaitori.jp/category/0202002/product/344722"
         },
         "sakumoba": {
@@ -74804,7 +74807,7 @@
           "url": "https://kaitori-rudeya.com/product/item/4984"
         },
         "morimori": {
-          "price": 40100,
+          "price": 43700,
           "url": "https://www.morimori-kaitori.jp/category/0602001/product/274178"
         },
         "keitaigod": {
@@ -127777,10 +127780,6 @@
           "price": 73000,
           "url": "https://kaitori.toreca-lounge.com/product/6QxEsqWYzJ3r71FPXfFtU3"
         },
-        "torecabank": {
-          "price": 93000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 93000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -142498,6 +142497,10 @@
         "shinsoku": {
           "price": 24400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 30000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 30000,
