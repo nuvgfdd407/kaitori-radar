@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T10:59:04+09:00",
+  "updated_at": "2026-11-29T11:13:59+09:00",
   "shops": [
     {
       "id": "homura",
@@ -20,7 +20,8 @@
       "name": "海峡通信",
       "short": "海峡",
       "url": "https://www.mobile-ichiban.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-11-29T11:13:59+09:00"
     },
     {
       "id": "ichome",
@@ -107510,7 +107511,7 @@
       },
       "prices": {
         "homura": {
-          "price": 38000,
+          "price": 36000,
           "url": "https://kaitori-homura.com/products/7260"
         },
         "shouten": {
@@ -107730,7 +107731,7 @@
       },
       "prices": {
         "homura": {
-          "price": 6500,
+          "price": 6400,
           "url": "https://kaitori-homura.com/products/6733"
         },
         "shouten": {
@@ -107776,7 +107777,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 6500,
+          "price": 6400,
           "url": "https://bluerocket-tcg.com/products/87",
           "mode": "郵送"
         },
@@ -109097,7 +109098,7 @@
       },
       "prices": {
         "homura": {
-          "price": 10600,
+          "price": 10500,
           "url": "https://kaitori-homura.com/products/3451"
         },
         "shouten": {
@@ -109143,7 +109144,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 10600,
+          "price": 10500,
           "url": "https://bluerocket-tcg.com/products/68",
           "mode": "郵送"
         },
@@ -109832,7 +109833,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329391397"
         },
         "base": {
-          "price": 14000,
+          "price": 13800,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -110402,7 +110403,7 @@
       },
       "prices": {
         "homura": {
-          "price": 26000,
+          "price": 25800,
           "url": "https://kaitori-homura.com/products/3439"
         },
         "shouten": {
@@ -110448,7 +110449,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 26000,
+          "price": 25800,
           "url": "https://bluerocket-tcg.com/products/56",
           "mode": "郵送"
         },
@@ -110859,7 +110860,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "base": {
-          "price": 15000,
+          "price": 15100,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -111250,7 +111251,7 @@
       },
       "prices": {
         "homura": {
-          "price": 115000,
+          "price": 116000,
           "url": "https://kaitori-homura.com/products/3421"
         },
         "kaikyo": {
@@ -111275,7 +111276,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 115000,
+          "price": 116000,
           "url": "https://bluerocket-tcg.com/products/38",
           "mode": "郵送"
         },
@@ -111321,7 +111322,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "base": {
-          "price": 20000,
+          "price": 20500,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -112523,7 +112524,7 @@
       },
       "prices": {
         "homura": {
-          "price": 80000,
+          "price": 70000,
           "url": "https://kaitori-homura.com/products/3387"
         },
         "toban": {
@@ -112531,7 +112532,7 @@
           "url": "https://tobansyoji.co.jp/product/%e3%80%90sm6b%e3%80%91%e3%83%81%e3%83%a3%e3%83%b3%e3%83%94%e3%82%aa%e3%83%b3%e3%83%ad%e3%83%bc%e3%83%89/"
         },
         "bluerocket": {
-          "price": 80000,
+          "price": 70000,
           "url": "https://bluerocket-tcg.com/products/4",
           "mode": "郵送"
         },
@@ -112556,7 +112557,7 @@
       },
       "prices": {
         "homura": {
-          "price": 105000,
+          "price": 100000,
           "url": "https://kaitori-homura.com/products/3386"
         },
         "toban": {
@@ -112564,7 +112565,7 @@
           "url": "https://tobansyoji.co.jp/product/%e3%80%90sm6a%e3%80%91%e3%83%89%e3%83%a9%e3%82%b4%e3%83%b3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%a0/"
         },
         "bluerocket": {
-          "price": 105000,
+          "price": 100000,
           "url": "https://bluerocket-tcg.com/products/3",
           "mode": "郵送"
         },
@@ -112624,7 +112625,7 @@
       },
       "prices": {
         "homura": {
-          "price": 9000,
+          "price": 8500,
           "url": "https://kaitori-homura.com/products/7255"
         },
         "shouten": {
@@ -113546,7 +113547,7 @@
       },
       "prices": {
         "homura": {
-          "price": 11000,
+          "price": 10800,
           "url": "https://kaitori-homura.com/products/7780"
         },
         "toban": {
@@ -113742,6 +113743,10 @@
         "origin": "https://www.pokemon-card.com/products/2025/images/mc.jpg"
       },
       "prices": {
+        "homura": {
+          "price": 800,
+          "url": "https://kaitori-homura.com/products/5149"
+        },
         "shouten": {
           "price": 600,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25546"
@@ -115489,7 +115494,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7500,
+          "price": 7000,
           "url": "https://kaitori-homura.com/products/5614"
         },
         "shouten": {
@@ -115553,7 +115558,7 @@
       },
       "prices": {
         "homura": {
-          "price": 13500,
+          "price": 13000,
           "url": "https://kaitori-homura.com/products/5467"
         },
         "shouten": {
@@ -115613,7 +115618,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7500,
+          "price": 7000,
           "url": "https://kaitori-homura.com/products/3267"
         },
         "shouten": {
@@ -115673,7 +115678,7 @@
       },
       "prices": {
         "homura": {
-          "price": 9100,
+          "price": 8800,
           "url": "https://kaitori-homura.com/products/3270"
         },
         "shouten": {
@@ -115853,7 +115858,7 @@
       },
       "prices": {
         "homura": {
-          "price": 15500,
+          "price": 15000,
           "url": "https://kaitori-homura.com/products/3265"
         },
         "shouten": {
@@ -115909,7 +115914,7 @@
       },
       "prices": {
         "homura": {
-          "price": 21000,
+          "price": 19800,
           "url": "https://kaitori-homura.com/products/3264"
         },
         "shouten": {
@@ -115973,7 +115978,7 @@
       },
       "prices": {
         "homura": {
-          "price": 21000,
+          "price": 20000,
           "url": "https://kaitori-homura.com/products/3269"
         },
         "shouten": {
@@ -116033,7 +116038,7 @@
       },
       "prices": {
         "homura": {
-          "price": 11500,
+          "price": 11200,
           "url": "https://kaitori-homura.com/products/3263"
         },
         "shouten": {
@@ -116093,7 +116098,7 @@
       },
       "prices": {
         "homura": {
-          "price": 15500,
+          "price": 14500,
           "url": "https://kaitori-homura.com/products/3262"
         },
         "shouten": {
@@ -116158,7 +116163,7 @@
       },
       "prices": {
         "homura": {
-          "price": 18500,
+          "price": 18000,
           "url": "https://kaitori-homura.com/products/3271"
         },
         "toban": {
@@ -116218,7 +116223,7 @@
       },
       "prices": {
         "homura": {
-          "price": 11000,
+          "price": 10500,
           "url": "https://kaitori-homura.com/products/3261"
         },
         "shouten": {
@@ -116278,7 +116283,7 @@
       },
       "prices": {
         "homura": {
-          "price": 13500,
+          "price": 12800,
           "url": "https://kaitori-homura.com/products/3260"
         },
         "shouten": {
@@ -116342,7 +116347,7 @@
       },
       "prices": {
         "homura": {
-          "price": 20000,
+          "price": 19000,
           "url": "https://kaitori-homura.com/products/3268"
         },
         "shouten": {
@@ -116674,7 +116679,7 @@
       },
       "prices": {
         "homura": {
-          "price": 30800,
+          "price": 30500,
           "url": "https://kaitori-homura.com/products/3254"
         },
         "toban": {
@@ -116731,7 +116736,7 @@
       },
       "prices": {
         "homura": {
-          "price": 5800,
+          "price": 5500,
           "url": "https://kaitori-homura.com/products/10834"
         },
         "shouten": {
@@ -116998,7 +117003,7 @@
       },
       "prices": {
         "homura": {
-          "price": 5100,
+          "price": 5000,
           "url": "https://kaitori-homura.com/products/5385"
         },
         "kaikyo": {
@@ -117072,7 +117077,7 @@
       },
       "prices": {
         "homura": {
-          "price": 8500,
+          "price": 8000,
           "url": "https://kaitori-homura.com/products/6968"
         },
         "rudeya": {
@@ -127822,10 +127827,6 @@
         "lounge": {
           "price": 73000,
           "url": "https://kaitori.toreca-lounge.com/product/6QxEsqWYzJ3r71FPXfFtU3"
-        },
-        "torecabank": {
-          "price": 93000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 93000,
@@ -140250,10 +140251,6 @@
           "price": 5000,
           "url": "https://kaitori.toreca-lounge.com/product/6JKBFsnnu3maSDbIKZtdxb"
         },
-        "torecabank": {
-          "price": 5800,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 5800,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -149148,10 +149145,6 @@
         "source": "買取ホムラ"
       },
       "prices": {
-        "torecabank": {
-          "price": 6800,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 6800,
           "url": "https://store.torecabank.com/kaitori_list"
