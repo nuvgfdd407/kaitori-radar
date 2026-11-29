@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-10-30T16:43:11+09:00",
-    "shop": "トレカクラブ",
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://torecaclub.com/pokemon/psa10/?page=4"
-  },
-  {
     "time": "2026-10-30T16:58:12+09:00",
     "shop": "トレカクラブ",
     "error": "HTTPError: 404 Client Error: Not Found for url: https://torecaclub.com/pokemon/psa10/?page=4"
@@ -7681,6 +7676,36 @@
   },
   {
     "time": "2026-11-29T16:29:07+09:00",
+    "shop": "ゴールデンホビー",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-11-29T16:44:05+09:00",
+    "shop": "買取当番",
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "time": "2026-11-29T16:44:05+09:00",
+    "shop": "携帯楽園",
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "time": "2026-11-29T16:44:05+09:00",
+    "shop": "ハチ買取",
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "time": "2026-11-29T16:44:05+09:00",
+    "shop": "買取マッチョ",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-11-29T16:44:05+09:00",
+    "shop": "買取北斎",
+    "error": "AttributeError: 'NoneType' object has no attribute 'get_text'"
+  },
+  {
+    "time": "2026-11-29T16:44:05+09:00",
     "shop": "ゴールデンホビー",
     "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
   }
