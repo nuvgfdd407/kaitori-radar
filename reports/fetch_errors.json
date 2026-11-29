@@ -7778,5 +7778,40 @@
     "time": "2026-11-29T18:13:59+09:00",
     "shop": "ゴールデンホビー",
     "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-11-29T18:28:04+09:00",
+    "shop": "森森買取",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.morimori-kaitori.jp', port=443): Max retries exceeded with url: /category/price-list/0104001 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.morimori-kaitori.jp', port=443) at 0x76973826b4d0>, 'Connection to www.morimori-kaitori.jp timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-11-29T18:28:04+09:00",
+    "shop": "モバックス名古屋大須店",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='mobax-ohsu.com', port=443): Max retries exceeded with url: /p-561/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='mobax-ohsu.com', port=443) at 0x7697b1bc8cd0>, 'Connection to mobax-ohsu.com timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-11-29T18:28:04+09:00",
+    "shop": "リンクサス買取",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='linx-as.co.jp', port=443): Max retries exceeded with url: /services/brand/iphone (Caused by ConnectTimeoutError(<HTTPSConnection(host='linx-as.co.jp', port=443) at 0x7697b1bca710>, 'Connection to linx-as.co.jp timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-11-29T18:28:04+09:00",
+    "shop": "ジェーシカモバイル",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.jcka-mobile.co.jp', port=443): Max retries exceeded with url: /kaitori_price/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jcka-mobile.co.jp', port=443) at 0x7697382687d0>, 'Connection to www.jcka-mobile.co.jp timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-11-29T18:28:04+09:00",
+    "shop": "買取マッチョ",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-11-29T18:28:04+09:00",
+    "shop": "買取北斎",
+    "error": "AttributeError: 'NoneType' object has no attribute 'get_text'"
+  },
+  {
+    "time": "2026-11-29T18:28:04+09:00",
+    "shop": "ゴールデンホビー",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
   }
 ]
