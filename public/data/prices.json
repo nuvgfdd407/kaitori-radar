@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:42:55+09:00",
+  "updated_at": "2026-11-30T17:59:04+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-11-30T17:59:04+09:00"
     },
     {
       "id": "rudeya",
@@ -48,8 +49,7 @@
       "name": "森森買取",
       "short": "森森",
       "url": "https://www.morimori-kaitori.jp/",
-      "ok": false,
-      "failing_since": "2026-11-30T17:27:52+09:00"
+      "ok": true
     },
     {
       "id": "keitaigod",
@@ -77,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-11-30T17:59:04+09:00"
     },
     {
       "id": "quick",
@@ -3272,7 +3273,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/02"
         },
         "ichome": {
-          "price": 50900,
+          "price": 51200,
           "url": "https://www.1-chome.com/wineDetail/7825/7855"
         },
         "toban": {
@@ -3321,7 +3322,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1763168291-270392"
         },
         "kaden": {
-          "price": 51200,
+          "price": 51300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XIQSNWFD",
           "note": "2026年10月以降製造は-2,000円"
         },
@@ -4288,7 +4289,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5262"
         },
         "morimori": {
-          "price": 330200,
+          "price": 230100,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/281610"
         },
         "panda": {
@@ -12361,7 +12362,7 @@
           "url": "https://kaumobile.jp/category/vr/"
         },
         "kaden": {
-          "price": 87900,
+          "price": 87000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TBGQJIQY"
         },
         "mirai": {
@@ -108022,7 +108023,7 @@
           "url": "https://www.masai-tcg.com/products/30th-celebration-futuristic-box"
         },
         "mafia": {
-          "price": 46000,
+          "price": 44000,
           "url": "https://torecamafia.online/",
           "mode": "郵送"
         }
@@ -108080,7 +108081,7 @@
           "url": "https://kaitori-mirai.com/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-mega%E6%8B%A1%E5%BC%B5%E3%83%91%E3%83%83%E3%82%AF30th-celebration-1box20%E3%83%91%E3%83%83%E3%82%AF"
         },
         "guild": {
-          "price": 14500,
+          "price": 14800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462424"
         },
         "base": {
@@ -108151,7 +108152,7 @@
           "url": "https://kaitori-mirai.com/mega-%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A0%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%80-box"
         },
         "guild": {
-          "price": 5500,
+          "price": 5800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462233"
         },
         "somurie": {
@@ -108230,7 +108231,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 5900,
+          "price": 6200,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462127"
         },
         "base": {
@@ -108315,7 +108316,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 6500,
+          "price": 6800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329432786"
         },
         "base": {
@@ -108400,7 +108401,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 6800,
+          "price": 7100,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329432274"
         },
         "base": {
@@ -108485,7 +108486,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 9700,
+          "price": 10000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431932"
         },
         "base": {
@@ -108561,7 +108562,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 13700,
+          "price": 14000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431529"
         },
         "base": {
@@ -108646,7 +108647,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 6200,
+          "price": 6500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431161"
         },
         "somurie": {
@@ -108735,7 +108736,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 5700,
+          "price": 6000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431185"
         },
         "base": {
@@ -121803,6 +121804,10 @@
           "price": 299000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 325000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 320000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/116-080-M2-B/"
@@ -123323,6 +123328,10 @@
           "price": 151000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 162000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "birth": {
           "price": 155000,
           "url": "https://www.torecabirth.jp/page/pk_purchase"
@@ -124398,10 +124407,6 @@
           "price": 120000,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
-        "torecabank_store": {
-          "price": 145000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "birth": {
           "price": 102000,
           "url": "https://www.torecabirth.jp/page/pk_purchase"
@@ -124667,6 +124672,10 @@
         "shinsoku": {
           "price": 89000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 99000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 100000,
@@ -125933,6 +125942,10 @@
         "shinsoku": {
           "price": 72000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 82500,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 83000,
@@ -127427,6 +127440,10 @@
         "torecabank": {
           "price": 55000,
           "url": "https://store.torecabank.com/mail_buy_list"
+        },
+        "torecabank_store": {
+          "price": 56000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 55000,
@@ -136530,6 +136547,10 @@
           "price": 7400,
           "url": "https://kaitori.toreca-lounge.com/product/6DGFTTx2G07FMx8VYbk17g"
         },
+        "torecabank": {
+          "price": 7700,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 7700,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -138548,6 +138569,10 @@
         "shinsoku": {
           "price": 6800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 7700,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 7700,
@@ -141632,10 +141657,6 @@
           "price": 7400,
           "url": "https://kaitori.toreca-lounge.com/product/6DI6btLAyye9OgxcRjuqhs"
         },
-        "torecabank": {
-          "price": 7700,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 7700,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -142000,10 +142021,6 @@
         "shinsoku": {
           "price": 7100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 7900,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 7000,
@@ -146239,10 +146256,6 @@
         "torecabank": {
           "price": 403000,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 415000,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -159302,12 +159315,7 @@
         "origin": "https://img.torecabank.dev/uploads/product_master/1765249047_4018d2a0e5483f5e8de0.jpg",
         "source": "トレカバンク"
       },
-      "prices": {
-        "torecabank_store": {
-          "price": 8500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-0cf7005cd1",
