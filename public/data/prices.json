@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:59:05+09:00",
+  "updated_at": "2026-11-30T16:13:55+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-11-30T16:13:55+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-11-30T16:13:55+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-11-30T16:13:55+09:00"
     },
     {
       "id": "guild",
@@ -990,7 +993,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7600,
+          "price": 7700,
           "url": "https://kaitori-homura.com/products/11045"
         },
         "shouten": {
@@ -1042,7 +1045,7 @@
           "url": "https://kaitori-mirai.com/nintendo-switch-2-sandisk-micro-sd-express-256gb-sd%E3%82%AB%E3%83%BC%E3%83%89"
         },
         "guild": {
-          "price": 7600,
+          "price": 7700,
           "url": "https://kaitoriguild.co.jp/catalog?q=4523052030185"
         },
         "mobax": {
@@ -1064,7 +1067,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7000,
+          "price": 7100,
           "url": "https://kaitori-homura.com/products/7337"
         },
         "shouten": {
@@ -1116,7 +1119,7 @@
           "url": "https://kaitori-mirai.com/nintendo-switch-2-samsung-micro-sd-express-256gb-sd%E3%82%AB%E3%83%BC%E3%83%89"
         },
         "guild": {
-          "price": 7000,
+          "price": 7100,
           "url": "https://kaitoriguild.co.jp/catalog?q=8806095700670"
         },
         "mobax": {
@@ -2259,7 +2262,7 @@
       },
       "prices": {
         "homura": {
-          "price": 28600,
+          "price": 28800,
           "url": "https://kaitori-homura.com/products/5132"
         },
         "shouten": {
@@ -2357,7 +2360,7 @@
       },
       "prices": {
         "homura": {
-          "price": 28600,
+          "price": 28800,
           "url": "https://kaitori-homura.com/products/5134"
         },
         "shouten": {
@@ -2455,7 +2458,7 @@
       },
       "prices": {
         "homura": {
-          "price": 28600,
+          "price": 28800,
           "url": "https://kaitori-homura.com/products/5136"
         },
         "shouten": {
@@ -2553,7 +2556,7 @@
       },
       "prices": {
         "homura": {
-          "price": 28600,
+          "price": 28800,
           "url": "https://kaitori-homura.com/products/5135"
         },
         "shouten": {
@@ -2651,7 +2654,7 @@
       },
       "prices": {
         "homura": {
-          "price": 28600,
+          "price": 28800,
           "url": "https://kaitori-homura.com/products/5133"
         },
         "shouten": {
@@ -8211,7 +8214,7 @@
           "url": "https://tobansyoji.co.jp/product/instax-mini-13%e3%83%81%e3%82%a7%e3%82%ad-%e3%83%9b%e3%83%af%e3%82%a4%e3%83%88/"
         },
         "rudeya": {
-          "price": 11050,
+          "price": 10850,
           "url": "https://kaitori-rudeya.com/product/item/6835"
         },
         "morimori": {
@@ -8280,7 +8283,7 @@
           "url": "https://tobansyoji.co.jp/product/instax-mini-13%e3%83%81%e3%82%a7%e3%82%ad-%e3%83%94%e3%83%b3%e3%82%af/"
         },
         "rudeya": {
-          "price": 11050,
+          "price": 10850,
           "url": "https://kaitori-rudeya.com/product/item/6834"
         },
         "morimori": {
@@ -8349,7 +8352,7 @@
           "url": "https://tobansyoji.co.jp/product/instax-mini-13%e3%83%81%e3%82%a7%e3%82%ad-%e3%83%96%e3%83%ab%e3%83%bc/"
         },
         "rudeya": {
-          "price": 11050,
+          "price": 10850,
           "url": "https://kaitori-rudeya.com/product/item/6837"
         },
         "morimori": {
@@ -8418,7 +8421,7 @@
           "url": "https://tobansyoji.co.jp/product/instax-mini-13%e3%83%81%e3%82%a7%e3%82%ad-%e3%82%b0%e3%83%aa%e3%83%bc%e3%83%b3/"
         },
         "rudeya": {
-          "price": 11050,
+          "price": 10850,
           "url": "https://kaitori-rudeya.com/product/item/6838"
         },
         "morimori": {
@@ -8487,7 +8490,7 @@
           "url": "https://tobansyoji.co.jp/product/instax-mini-13%e3%83%81%e3%82%a7%e3%82%ad-%e3%83%91%e3%83%bc%e3%83%97%e3%83%ab/"
         },
         "rudeya": {
-          "price": 11050,
+          "price": 10850,
           "url": "https://kaitori-rudeya.com/product/item/6836"
         },
         "morimori": {
@@ -12607,7 +12610,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 88600,
+          "price": 88500,
           "url": "https://www.morimori-kaitori.jp/category/0114/product/154159"
         },
         "sakumoba": {
@@ -13878,7 +13881,7 @@
           "url": "https://www.keitairakuen.com/product/ps5-dualsense-%e3%83%af%e3%82%a4%e3%83%a4%e3%83%ac%e3%82%b9%e3%82%b3%e3%83%b3%e3%83%88%e3%83%ad%e3%83%bc%e3%83%a9%e3%83%bc-cfi-zct1j-%e3%83%94%e3%83%b3%e3%82%af/"
         },
         "kaden": {
-          "price": 8100,
+          "price": 8300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3D0SOXZLS"
         },
         "mirai": {
@@ -30773,7 +30776,7 @@
           "url": "https://shiroromu.jp/item/iPhone16?id=7288"
         },
         "star": {
-          "price": 135000,
+          "price": 138000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
@@ -30882,7 +30885,7 @@
           "url": "https://shiroromu.jp/item/iPhone16?id=7288"
         },
         "star": {
-          "price": 135000,
+          "price": 138000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
@@ -30991,7 +30994,7 @@
           "url": "https://shiroromu.jp/item/iPhone16?id=7288"
         },
         "star": {
-          "price": 135000,
+          "price": 138000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
@@ -31100,7 +31103,7 @@
           "url": "https://shiroromu.jp/item/iPhone16?id=7288"
         },
         "star": {
-          "price": 135000,
+          "price": 138000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
@@ -31209,7 +31212,7 @@
           "url": "https://shiroromu.jp/item/iPhone16?id=7288"
         },
         "star": {
-          "price": 135000,
+          "price": 138000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
@@ -61382,7 +61385,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6765"
         },
         "morimori": {
-          "price": 213200,
+          "price": 215000,
           "url": "https://www.morimori-kaitori.jp/category/0204002/product/323985"
         },
         "keitaigod": {
@@ -77294,7 +77297,7 @@
           "url": "https://www.1-chome.com/productDetail/1609/2255"
         },
         "rudeya": {
-          "price": 183000,
+          "price": 181000,
           "url": "https://kaitori-rudeya.com/product/item/7308"
         },
         "morimori": {
@@ -108171,7 +108174,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 6500,
+          "price": 6200,
           "url": "https://www.masai-tcg.com/products/m6"
         },
         "shinsoku": {
@@ -109871,7 +109874,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 10200,
+          "price": 10000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3O5SWFMBC",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110179,7 +110182,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 8500,
+          "price": 8400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3E1OV1GIG",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110255,7 +110258,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 12000,
+          "price": 11500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3J7POPZXU",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110335,7 +110338,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 15800,
+          "price": 15500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NNVZEQ9M",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110415,7 +110418,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 39100,
+          "price": 38100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BKCMMZGS",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110495,7 +110498,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 9900,
+          "price": 9500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3C31CYNJ9",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110857,7 +110860,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 24200,
+          "price": 23200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HPR8QGQA",
           "note": "正規代理店の購入証明が必要"
         },
@@ -126871,6 +126874,10 @@
           "price": 65600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 73500,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 70000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/130-101-SV6-B/"
@@ -128571,6 +128578,10 @@
         "shinsoku": {
           "price": 34900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 41000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 36000,
@@ -130857,10 +130868,6 @@
           "price": 35000,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
-        "torecabank_store": {
-          "price": 37000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 32000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/106-095-SM12-B/"
@@ -132174,7 +132181,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/2Rc6ajlRBq3hJXgnEhwCS1"
         },
         "shinsoku": {
-          "price": 22100,
+          "price": 20600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -132723,10 +132730,6 @@
         "shinsoku": {
           "price": 23000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 25000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 27000,
@@ -134498,7 +134501,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/6MMPxcRYrexFa7Wav4k1Q5"
         },
         "shinsoku": {
-          "price": 9900,
+          "price": 9400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -134982,10 +134985,6 @@
         "lounge": {
           "price": 19700,
           "url": "https://kaitori.toreca-lounge.com/product/2KNSeVUinvvsv2Vfhkc1GX"
-        },
-        "torecabank": {
-          "price": 16000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 17000,
@@ -147406,6 +147405,10 @@
         "lounge": {
           "price": 4800,
           "url": "https://kaitori.toreca-lounge.com/product/2MVdgXM6TbxXYXuJWgXYyP"
+        },
+        "torecabank": {
+          "price": 4300,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 4500,
@@ -171533,7 +171536,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 7700,
+          "price": 7600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DXI3VZY0"
         },
         "mirai": {
@@ -176553,7 +176556,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 3100,
+          "price": 3000,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/72059"
         }
       }
