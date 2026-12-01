@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-11-01T15:43:52+09:00",
-    "shop": "買取当番",
-    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-  },
-  {
     "time": "2026-11-01T16:59:03+09:00",
     "shop": "ケータイゴッド",
     "error": "ConnectTimeout: HTTPSConnectionPool(host='keitai-god.com', port=443): Max retries exceeded with url: /price/index.php?ci=8&mi=181 (Caused by ConnectTimeoutError(<HTTPSConnection(host='keitai-god.com', port=443) at 0x7f67cd3abc50>, 'Connection to keitai-god.com timed out. (connect timeout=30)'))"
@@ -9326,6 +9321,26 @@
   },
   {
     "time": "2026-12-01T15:43:13+09:00",
+    "shop": "ゴールデンホビー",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-12-01T15:58:22+09:00",
+    "shop": "買取北斎",
+    "error": "AttributeError: 'NoneType' object has no attribute 'get_text'"
+  },
+  {
+    "time": "2026-12-01T15:58:22+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-01T15:58:22+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-01T15:58:22+09:00",
     "shop": "ゴールデンホビー",
     "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
   }
