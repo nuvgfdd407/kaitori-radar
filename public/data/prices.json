@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:13:40+09:00",
+  "updated_at": "2026-12-02T19:27:30+09:00",
   "shops": [
     {
       "id": "homura",
@@ -48,7 +48,8 @@
       "name": "森森買取",
       "short": "森森",
       "url": "https://www.morimori-kaitori.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-02T19:27:30+09:00"
     },
     {
       "id": "keitaigod",
@@ -153,8 +154,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-02T19:13:40+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -3434,10 +3434,6 @@
         "tojo": {
           "price": 235000,
           "url": "https://kaitoritojo.jp/products/cmr8xr4mi00m001mfsompfjs4"
-        },
-        "hachi": {
-          "price": 234800,
-          "url": "https://hachiden.com/product.html?id=140"
         },
         "guild": {
           "price": 235500,
@@ -8250,10 +8246,6 @@
           "price": 10500,
           "url": "https://kaitoritojo.jp/products/cmpv60k1o003z01r4pi3qp8qy"
         },
-        "hachi": {
-          "price": 10700,
-          "url": "https://hachiden.com/product.html?id=269"
-        },
         "guild": {
           "price": 10500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4547410564662"
@@ -8318,10 +8310,6 @@
         "tojo": {
           "price": 10500,
           "url": "https://kaitoritojo.jp/products/cmpv60k36004501r4inzr15e2"
-        },
-        "hachi": {
-          "price": 10700,
-          "url": "https://hachiden.com/product.html?id=269"
         },
         "guild": {
           "price": 10500,
@@ -8388,10 +8376,6 @@
           "price": 10500,
           "url": "https://kaitoritojo.jp/products/cmpv60k2e004201r4kxc9eewx"
         },
-        "hachi": {
-          "price": 10700,
-          "url": "https://hachiden.com/product.html?id=269"
-        },
         "guild": {
           "price": 10500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4547410564631"
@@ -8457,10 +8441,6 @@
           "price": 10500,
           "url": "https://kaitoritojo.jp/products/cmpv60k3x004801r4mqlbqnfw"
         },
-        "hachi": {
-          "price": 10700,
-          "url": "https://hachiden.com/product.html?id=269"
-        },
         "guild": {
           "price": 10500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4547410564655"
@@ -8525,10 +8505,6 @@
         "tojo": {
           "price": 10500,
           "url": "https://kaitoritojo.jp/products/cmpv60k4m004b01r4r8xfhtjs"
-        },
-        "hachi": {
-          "price": 10700,
-          "url": "https://hachiden.com/product.html?id=269"
         },
         "guild": {
           "price": 10500,
@@ -14904,10 +14880,6 @@
           "price": 16000,
           "url": "https://kaitoritojo.jp/products/cmwujef4o00ae01mlah7141iu"
         },
-        "hachi": {
-          "price": 15900,
-          "url": "https://hachiden.com/product.html?id=285"
-        },
         "guild": {
           "price": 16000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872417525"
@@ -14958,10 +14930,6 @@
         "tojo": {
           "price": 16000,
           "url": "https://kaitoritojo.jp/products/cmwujgaan00ag01mlixuqujvc"
-        },
-        "hachi": {
-          "price": 15900,
-          "url": "https://hachiden.com/product.html?id=284"
         },
         "guild": {
           "price": 16000,
@@ -16762,7 +16730,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 232000,
+          "price": 234000,
           "url": "https://shiroromu.jp/item/iPhone18_Pro?id=3266"
         },
         "star": {
@@ -16891,7 +16859,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 232000,
+          "price": 234000,
           "url": "https://shiroromu.jp/item/iPhone18_Pro?id=3266"
         },
         "star": {
@@ -17016,7 +16984,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 232000,
+          "price": 234000,
           "url": "https://shiroromu.jp/item/iPhone18_Pro?id=3266"
         },
         "star": {
@@ -17145,7 +17113,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 232000,
+          "price": 234000,
           "url": "https://shiroromu.jp/item/iPhone18_Pro?id=3266"
         },
         "star": {
@@ -19274,7 +19242,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 319000,
+          "price": 318000,
           "url": "https://shiroromu.jp/item/iPhone18_Pro_Max?id=3315"
         },
         "star": {
@@ -19398,7 +19366,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 319000,
+          "price": 318000,
           "url": "https://shiroromu.jp/item/iPhone18_Pro_Max?id=3315"
         },
         "star": {
@@ -19518,7 +19486,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 319000,
+          "price": 318000,
           "url": "https://shiroromu.jp/item/iPhone18_Pro_Max?id=3315"
         },
         "star": {
@@ -19642,7 +19610,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 319000,
+          "price": 318000,
           "url": "https://shiroromu.jp/item/iPhone18_Pro_Max?id=3315"
         },
         "star": {
@@ -20263,7 +20231,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 342000,
+          "price": 344000,
           "url": "https://shiroromu.jp/item/iPhoneduo?id=243"
         },
         "star": {
@@ -20365,7 +20333,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 342000,
+          "price": 344000,
           "url": "https://shiroromu.jp/item/iPhoneduo?id=243"
         },
         "star": {
@@ -20467,7 +20435,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 381000,
+          "price": 383000,
           "url": "https://shiroromu.jp/item/iPhoneduo?id=252"
         },
         "star": {
@@ -20573,7 +20541,7 @@
           "url": "https://linx-as.co.jp/services/brand/iphone"
         },
         "daiwan": {
-          "price": 381000,
+          "price": 383000,
           "url": "https://shiroromu.jp/item/iPhoneduo?id=252"
         },
         "star": {
@@ -33474,10 +33442,6 @@
           "price": 169000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33VMDSIEA"
         },
-        "hachi": {
-          "price": 171500,
-          "url": "https://hachiden.com/product.html?id=157"
-        },
         "guild": {
           "price": 169000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995616606"
@@ -33583,10 +33547,6 @@
         "kaden": {
           "price": 169500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PHINPZZS"
-        },
-        "hachi": {
-          "price": 171500,
-          "url": "https://hachiden.com/product.html?id=157"
         },
         "guild": {
           "price": 169000,
@@ -33794,10 +33754,6 @@
           "price": 187200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3LLXSHZ2F"
         },
-        "hachi": {
-          "price": 188500,
-          "url": "https://hachiden.com/product.html?id=158"
-        },
         "guild": {
           "price": 184500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995616620"
@@ -33903,10 +33859,6 @@
         "kaden": {
           "price": 187200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CPP5MNWK"
-        },
-        "hachi": {
-          "price": 188500,
-          "url": "https://hachiden.com/product.html?id=158"
         },
         "guild": {
           "price": 184500,
@@ -34898,10 +34850,6 @@
           "price": 203700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3K8RF19FL"
         },
-        "hachi": {
-          "price": 204300,
-          "url": "https://hachiden.com/product.html?id=159"
-        },
         "mobax": {
           "price": 197000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -34991,10 +34939,6 @@
         "kaden": {
           "price": 203800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SIOLY3OQ"
-        },
-        "hachi": {
-          "price": 204300,
-          "url": "https://hachiden.com/product.html?id=159"
         },
         "mobax": {
           "price": 197000,
@@ -35190,10 +35134,6 @@
           "price": 223500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SPZEWMPA"
         },
-        "hachi": {
-          "price": 224500,
-          "url": "https://hachiden.com/product.html?id=160"
-        },
         "mobax": {
           "price": 217000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -35287,10 +35227,6 @@
         "kaden": {
           "price": 223500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SS07YA8V"
-        },
-        "hachi": {
-          "price": 224500,
-          "url": "https://hachiden.com/product.html?id=160"
         },
         "mobax": {
           "price": 217000,
@@ -40642,10 +40578,6 @@
           "price": 104100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GSUXMTEQ"
         },
-        "hachi": {
-          "price": 105800,
-          "url": "https://hachiden.com/product.html?id=190"
-        },
         "guild": {
           "price": 104000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995661996"
@@ -40743,10 +40675,6 @@
         "kaden": {
           "price": 104100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ELIFDAEF"
-        },
-        "hachi": {
-          "price": 105800,
-          "url": "https://hachiden.com/product.html?id=190"
         },
         "guild": {
           "price": 104000,
@@ -40846,10 +40774,6 @@
           "price": 104100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SVDELYW6"
         },
-        "hachi": {
-          "price": 105800,
-          "url": "https://hachiden.com/product.html?id=190"
-        },
         "guild": {
           "price": 104000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995662023"
@@ -40947,10 +40871,6 @@
         "kaden": {
           "price": 104100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3907HJE5H"
-        },
-        "hachi": {
-          "price": 105800,
-          "url": "https://hachiden.com/product.html?id=190"
         },
         "guild": {
           "price": 104000,
@@ -41266,10 +41186,6 @@
           "price": 118700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OUO8H9GD"
         },
-        "hachi": {
-          "price": 119800,
-          "url": "https://hachiden.com/product.html?id=189"
-        },
         "guild": {
           "price": 118000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995662030"
@@ -41367,10 +41283,6 @@
         "kaden": {
           "price": 118700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3REYDC0QR"
-        },
-        "hachi": {
-          "price": 119800,
-          "url": "https://hachiden.com/product.html?id=189"
         },
         "guild": {
           "price": 118000,
@@ -41470,10 +41382,6 @@
           "price": 118700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33LBWLBSG"
         },
-        "hachi": {
-          "price": 119800,
-          "url": "https://hachiden.com/product.html?id=189"
-        },
         "guild": {
           "price": 118000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995662061"
@@ -41571,10 +41479,6 @@
         "kaden": {
           "price": 118700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3Y9ZSR0NS"
-        },
-        "hachi": {
-          "price": 119800,
-          "url": "https://hachiden.com/product.html?id=189"
         },
         "guild": {
           "price": 118000,
@@ -42782,10 +42686,6 @@
           "price": 137800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OS86MPZM"
         },
-        "hachi": {
-          "price": 138500,
-          "url": "https://hachiden.com/product.html?id=187"
-        },
         "mobax": {
           "price": 117000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -42871,10 +42771,6 @@
         "kaden": {
           "price": 137000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JJQVRORC"
-        },
-        "hachi": {
-          "price": 138500,
-          "url": "https://hachiden.com/product.html?id=187"
         },
         "mobax": {
           "price": 117000,
@@ -42962,10 +42858,6 @@
           "price": 137000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CDYI6DKU"
         },
-        "hachi": {
-          "price": 138500,
-          "url": "https://hachiden.com/product.html?id=187"
-        },
         "mobax": {
           "price": 117000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -43051,10 +42943,6 @@
         "kaden": {
           "price": 137000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MNNUYOQU"
-        },
-        "hachi": {
-          "price": 138500,
-          "url": "https://hachiden.com/product.html?id=187"
         },
         "mobax": {
           "price": 117000,
@@ -43358,10 +43246,6 @@
           "price": 152700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JGCZUIBL"
         },
-        "hachi": {
-          "price": 153500,
-          "url": "https://hachiden.com/product.html?id=186"
-        },
         "mobax": {
           "price": 128000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -43448,10 +43332,6 @@
           "price": 135000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3I3DOQZYV"
         },
-        "hachi": {
-          "price": 153500,
-          "url": "https://hachiden.com/product.html?id=186"
-        },
         "mobax": {
           "price": 128000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -43534,10 +43414,6 @@
           "price": 152600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3081QX2QH"
         },
-        "hachi": {
-          "price": 153500,
-          "url": "https://hachiden.com/product.html?id=186"
-        },
         "mobax": {
           "price": 128000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -43619,10 +43495,6 @@
         "kaden": {
           "price": 135000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33SSGPN40"
-        },
-        "hachi": {
-          "price": 153500,
-          "url": "https://hachiden.com/product.html?id=186"
         },
         "mobax": {
           "price": 128000,
@@ -52815,10 +52687,6 @@
           "price": 66600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PQ3IKLQJ"
         },
-        "hachi": {
-          "price": 66200,
-          "url": "https://hachiden.com/product.html?id=232"
-        },
         "guild": {
           "price": 66500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995560077"
@@ -52928,10 +52796,6 @@
         "kaden": {
           "price": 66600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ACAB6YX9"
-        },
-        "hachi": {
-          "price": 66200,
-          "url": "https://hachiden.com/product.html?id=232"
         },
         "guild": {
           "price": 66500,
@@ -53043,10 +52907,6 @@
           "price": 66600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31AKLH8LW"
         },
-        "hachi": {
-          "price": 66200,
-          "url": "https://hachiden.com/product.html?id=232"
-        },
         "guild": {
           "price": 66500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995560107"
@@ -53152,10 +53012,6 @@
         "kaden": {
           "price": 67300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JQ66AS8E"
-        },
-        "hachi": {
-          "price": 65200,
-          "url": "https://hachiden.com/product.html?id=232"
         },
         "guild": {
           "price": 65500,
@@ -53495,10 +53351,6 @@
           "price": 80000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z37EXMNVWC"
         },
-        "hachi": {
-          "price": 82200,
-          "url": "https://hachiden.com/product.html?id=233"
-        },
         "guild": {
           "price": 82500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995560114"
@@ -53605,10 +53457,6 @@
           "price": 81000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3H29LO7TI"
         },
-        "hachi": {
-          "price": 82200,
-          "url": "https://hachiden.com/product.html?id=233"
-        },
         "guild": {
           "price": 82500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995560121"
@@ -53710,10 +53558,6 @@
         "kaden": {
           "price": 81500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EHUXL7EI"
-        },
-        "hachi": {
-          "price": 82200,
-          "url": "https://hachiden.com/product.html?id=233"
         },
         "guild": {
           "price": 82500,
@@ -53820,10 +53664,6 @@
         "kaden": {
           "price": 81700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3LJPQR9WL"
-        },
-        "hachi": {
-          "price": 81700,
-          "url": "https://hachiden.com/product.html?id=233"
         },
         "guild": {
           "price": 81500,
@@ -58525,10 +58365,6 @@
           "price": 105100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3LKVRUHLM"
         },
-        "hachi": {
-          "price": 104500,
-          "url": "https://hachiden.com/product.html?id=279"
-        },
         "mobax": {
           "price": 101000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -58603,10 +58439,6 @@
           "price": 105100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NZ80YZOD"
         },
-        "hachi": {
-          "price": 104500,
-          "url": "https://hachiden.com/product.html?id=279"
-        },
         "mobax": {
           "price": 101000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -58676,10 +58508,6 @@
         "kaden": {
           "price": 117200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SI5WPAZQ"
-        },
-        "hachi": {
-          "price": 115500,
-          "url": "https://hachiden.com/product.html?id=282"
         },
         "mobax": {
           "price": 112000,
@@ -58755,10 +58583,6 @@
           "price": 117200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FRJ1VJHW"
         },
-        "hachi": {
-          "price": 115500,
-          "url": "https://hachiden.com/product.html?id=282"
-        },
         "mobax": {
           "price": 112000,
           "url": "https://mobax-ohsu.com/p-637/"
@@ -58833,10 +58657,6 @@
           "price": 123200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NGO7AMFC"
         },
-        "hachi": {
-          "price": 115500,
-          "url": "https://hachiden.com/product.html?id=280"
-        },
         "somurie": {
           "price": 120000,
           "url": "https://somurie-kaitori.com/products?category=6&subcategory=36"
@@ -58902,10 +58722,6 @@
         "kaden": {
           "price": 123200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3W7ARTN4L"
-        },
-        "hachi": {
-          "price": 115500,
-          "url": "https://hachiden.com/product.html?id=280"
         },
         "somurie": {
           "price": 120000,
@@ -60256,11 +60072,6 @@
         "kaden": {
           "price": 99700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YYALQGPC"
-        },
-        "hachi": {
-          "price": 101500,
-          "url": "https://hachiden.com/product.html?id=278",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60331,11 +60142,6 @@
         "kaden": {
           "price": 99700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JVWTETWP"
-        },
-        "hachi": {
-          "price": 101300,
-          "url": "https://hachiden.com/product.html?id=278",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60406,11 +60212,6 @@
         "kaden": {
           "price": 99800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z35TIYMAYQ"
-        },
-        "hachi": {
-          "price": 101300,
-          "url": "https://hachiden.com/product.html?id=278",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60481,11 +60282,6 @@
         "kaden": {
           "price": 99800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IXJIXLAR"
-        },
-        "hachi": {
-          "price": 100500,
-          "url": "https://hachiden.com/product.html?id=278",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60560,11 +60356,6 @@
         "kaden": {
           "price": 114300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3Z78PXUTF"
-        },
-        "hachi": {
-          "price": 115800,
-          "url": "https://hachiden.com/product.html?id=277",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60639,11 +60430,6 @@
         "kaden": {
           "price": 114300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JBI1RIZR"
-        },
-        "hachi": {
-          "price": 115700,
-          "url": "https://hachiden.com/product.html?id=277",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60718,11 +60504,6 @@
         "kaden": {
           "price": 114200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XUUOHYQT"
-        },
-        "hachi": {
-          "price": 115800,
-          "url": "https://hachiden.com/product.html?id=277",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60797,11 +60578,6 @@
         "kaden": {
           "price": 114300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3G1RBES9R"
-        },
-        "hachi": {
-          "price": 115800,
-          "url": "https://hachiden.com/product.html?id=277",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60864,11 +60640,6 @@
         "kaden": {
           "price": 185700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3N2XA2QF7"
-        },
-        "hachi": {
-          "price": 187200,
-          "url": "https://hachiden.com/product.html?id=271",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60931,11 +60702,6 @@
         "kaden": {
           "price": 185400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NH0GESEC"
-        },
-        "hachi": {
-          "price": 187000,
-          "url": "https://hachiden.com/product.html?id=271",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -60998,11 +60764,6 @@
         "kaden": {
           "price": 185400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ETC6E7GV"
-        },
-        "hachi": {
-          "price": 184000,
-          "url": "https://hachiden.com/product.html?id=271",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61065,11 +60826,6 @@
         "kaden": {
           "price": 186900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z38NW18HUG"
-        },
-        "hachi": {
-          "price": 188700,
-          "url": "https://hachiden.com/product.html?id=271",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61124,11 +60880,6 @@
         "kaden": {
           "price": 210000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33Z5W2OCZ"
-        },
-        "hachi": {
-          "price": 212000,
-          "url": "https://hachiden.com/product.html?id=272",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61187,11 +60938,6 @@
         "kaden": {
           "price": 210000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IFXJI58U"
-        },
-        "hachi": {
-          "price": 211700,
-          "url": "https://hachiden.com/product.html?id=272",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61246,11 +60992,6 @@
         "kaden": {
           "price": 210000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3D1EFIRIV"
-        },
-        "hachi": {
-          "price": 212000,
-          "url": "https://hachiden.com/product.html?id=272",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61309,11 +61050,6 @@
         "kaden": {
           "price": 209900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GHANVFWK"
-        },
-        "hachi": {
-          "price": 211700,
-          "url": "https://hachiden.com/product.html?id=272",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61364,11 +61100,6 @@
         "kaden": {
           "price": 241800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WHT9UUI2"
-        },
-        "hachi": {
-          "price": 243500,
-          "url": "https://hachiden.com/product.html?id=273",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61423,11 +61154,6 @@
         "kaden": {
           "price": 241800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZSYVTH9K"
-        },
-        "hachi": {
-          "price": 243500,
-          "url": "https://hachiden.com/product.html?id=273",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61478,11 +61204,6 @@
         "kaden": {
           "price": 241800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TM4RXBIX"
-        },
-        "hachi": {
-          "price": 243500,
-          "url": "https://hachiden.com/product.html?id=273",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61533,11 +61254,6 @@
         "kaden": {
           "price": 243400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OHCPDL53"
-        },
-        "hachi": {
-          "price": 245200,
-          "url": "https://hachiden.com/product.html?id=273",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61596,11 +61312,6 @@
         "kaden": {
           "price": 214200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YVLHHZ5M"
-        },
-        "hachi": {
-          "price": 213000,
-          "url": "https://hachiden.com/product.html?id=276",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61659,11 +61370,6 @@
         "kaden": {
           "price": 214300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YOBN9V4W"
-        },
-        "hachi": {
-          "price": 216000,
-          "url": "https://hachiden.com/product.html?id=276",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61726,11 +61432,6 @@
         "kaden": {
           "price": 215700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UHGAK394"
-        },
-        "hachi": {
-          "price": 217500,
-          "url": "https://hachiden.com/product.html?id=276",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61789,11 +61490,6 @@
         "kaden": {
           "price": 214100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3G7LRS38I"
-        },
-        "hachi": {
-          "price": 216000,
-          "url": "https://hachiden.com/product.html?id=276",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61848,11 +61544,6 @@
         "kaden": {
           "price": 239600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VLLTHKAR"
-        },
-        "hachi": {
-          "price": 241500,
-          "url": "https://hachiden.com/product.html?id=275",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61911,11 +61602,6 @@
         "kaden": {
           "price": 239600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XOKJSNQR"
-        },
-        "hachi": {
-          "price": 241500,
-          "url": "https://hachiden.com/product.html?id=275",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -61970,11 +61656,6 @@
         "kaden": {
           "price": 239600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3RNIPFYAO"
-        },
-        "hachi": {
-          "price": 241500,
-          "url": "https://hachiden.com/product.html?id=275",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -62029,11 +61710,6 @@
         "kaden": {
           "price": 239600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NXEU8EXU"
-        },
-        "hachi": {
-          "price": 241500,
-          "url": "https://hachiden.com/product.html?id=275",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -62092,11 +61768,6 @@
         "kaden": {
           "price": 268000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WBLW0B7S"
-        },
-        "hachi": {
-          "price": 269500,
-          "url": "https://hachiden.com/product.html?id=274",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -62155,11 +61826,6 @@
         "kaden": {
           "price": 267200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z36MUIRPT9"
-        },
-        "hachi": {
-          "price": 268700,
-          "url": "https://hachiden.com/product.html?id=274",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -62218,11 +61884,6 @@
         "kaden": {
           "price": 267200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z379JZFF7U"
-        },
-        "hachi": {
-          "price": 268700,
-          "url": "https://hachiden.com/product.html?id=274",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -62281,11 +61942,6 @@
         "kaden": {
           "price": 267200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OX6WACJW"
-        },
-        "hachi": {
-          "price": 268700,
-          "url": "https://hachiden.com/product.html?id=274",
-          "note": "キーボード英語（US）のみ"
         }
       }
     },
@@ -74605,10 +74261,6 @@
           "price": 16000,
           "url": "https://kaitori-mirai.com/airpods-5-mkfw4ja"
         },
-        "hachi": {
-          "price": 18800,
-          "url": "https://hachiden.com/product.html?id=223"
-        },
         "guild": {
           "price": 18800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995725049"
@@ -74712,10 +74364,6 @@
           "price": 19000,
           "url": "https://kaitori-mirai.com/airpods-5-mkft4ja-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E5%85%85%E9%9B%BB%E3%82%B1%E3%83%BC%E3%82%B9%E4%BB%98%E3%81%8D"
         },
-        "hachi": {
-          "price": 22500,
-          "url": "https://hachiden.com/product.html?id=222"
-        },
         "guild": {
           "price": 22300,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995725025"
@@ -74810,10 +74458,6 @@
         "mirai": {
           "price": 16000,
           "url": "https://kaitori-mirai.com/airpods-4-mxp63ja"
-        },
-        "hachi": {
-          "price": 16000,
-          "url": "https://hachiden.com/product.html?id=207"
         },
         "guild": {
           "price": 16000,
@@ -74913,10 +74557,6 @@
         "mirai": {
           "price": 18000,
           "url": "https://kaitori-mirai.com/airpods-4-mxp93ja%E3%83%8E%E3%82%A4%E3%82%BA%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AA%E3%83%B3%E3%82%B0"
-        },
-        "hachi": {
-          "price": 18500,
-          "url": "https://hachiden.com/product.html?id=87"
         },
         "guild": {
           "price": 18500,
@@ -76161,10 +75801,6 @@
           "price": 103000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3V8BROVXP"
         },
-        "hachi": {
-          "price": 102000,
-          "url": "https://hachiden.com/product.html?id=231"
-        },
         "linxas": {
           "price": 90500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -76249,10 +75885,6 @@
         "kaden": {
           "price": 103000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z37DPOCSEG"
-        },
-        "hachi": {
-          "price": 102000,
-          "url": "https://hachiden.com/product.html?id=231"
         },
         "linxas": {
           "price": 90500,
@@ -76339,10 +75971,6 @@
           "price": 103000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KSHFY5HV"
         },
-        "hachi": {
-          "price": 102000,
-          "url": "https://hachiden.com/product.html?id=231"
-        },
         "linxas": {
           "price": 90500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -76427,10 +76055,6 @@
         "kaden": {
           "price": 103000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z312USLNPG"
-        },
-        "hachi": {
-          "price": 102000,
-          "url": "https://hachiden.com/product.html?id=231"
         },
         "linxas": {
           "price": 90500,
@@ -76517,10 +76141,6 @@
           "price": 119000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z32D3WVAGH"
         },
-        "hachi": {
-          "price": 119000,
-          "url": "https://hachiden.com/product.html?id=230"
-        },
         "linxas": {
           "price": 110500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -76605,10 +76225,6 @@
         "kaden": {
           "price": 119000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ULKZYV61"
-        },
-        "hachi": {
-          "price": 119000,
-          "url": "https://hachiden.com/product.html?id=230"
         },
         "linxas": {
           "price": 110500,
@@ -76695,10 +76311,6 @@
           "price": 119000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GW5HRGWF"
         },
-        "hachi": {
-          "price": 119000,
-          "url": "https://hachiden.com/product.html?id=230"
-        },
         "linxas": {
           "price": 110500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -76783,10 +76395,6 @@
         "kaden": {
           "price": 119000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31K6UCBK3"
-        },
-        "hachi": {
-          "price": 119000,
-          "url": "https://hachiden.com/product.html?id=230"
         },
         "linxas": {
           "price": 110500,
@@ -76873,10 +76481,6 @@
           "price": 132000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GVFGXALH"
         },
-        "hachi": {
-          "price": 134400,
-          "url": "https://hachiden.com/product.html?id=261"
-        },
         "linxas": {
           "price": 115500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -76961,10 +76565,6 @@
         "kaden": {
           "price": 132000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UPDHNCRI"
-        },
-        "hachi": {
-          "price": 131000,
-          "url": "https://hachiden.com/product.html?id=261"
         },
         "linxas": {
           "price": 115500,
@@ -77051,10 +76651,6 @@
           "price": 132000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FQMTKZMH"
         },
-        "hachi": {
-          "price": 134400,
-          "url": "https://hachiden.com/product.html?id=261"
-        },
         "linxas": {
           "price": 115500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -77139,10 +76735,6 @@
         "kaden": {
           "price": 132000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FGVVYANT"
-        },
-        "hachi": {
-          "price": 134400,
-          "url": "https://hachiden.com/product.html?id=261"
         },
         "linxas": {
           "price": 115500,
@@ -77229,10 +76821,6 @@
           "price": 152000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PNNBPWE9"
         },
-        "hachi": {
-          "price": 152000,
-          "url": "https://hachiden.com/product.html?id=229"
-        },
         "linxas": {
           "price": 135500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -77317,10 +76905,6 @@
         "kaden": {
           "price": 152000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z363ZBSEMO"
-        },
-        "hachi": {
-          "price": 152000,
-          "url": "https://hachiden.com/product.html?id=229"
         },
         "linxas": {
           "price": 135500,
@@ -77407,10 +76991,6 @@
           "price": 152000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GRH4OKKC"
         },
-        "hachi": {
-          "price": 152000,
-          "url": "https://hachiden.com/product.html?id=229"
-        },
         "linxas": {
           "price": 135500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -77495,10 +77075,6 @@
         "kaden": {
           "price": 152000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YQNPIDGJ"
-        },
-        "hachi": {
-          "price": 155200,
-          "url": "https://hachiden.com/product.html?id=229"
         },
         "linxas": {
           "price": 135500,
@@ -77654,10 +77230,6 @@
           "price": 143000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3X6Y4GAQT"
         },
-        "hachi": {
-          "price": 141000,
-          "url": "https://hachiden.com/product.html?id=228"
-        },
         "linxas": {
           "price": 131500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -77742,10 +77314,6 @@
         "kaden": {
           "price": 144000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3434HDYGA"
-        },
-        "hachi": {
-          "price": 141000,
-          "url": "https://hachiden.com/product.html?id=228"
         },
         "linxas": {
           "price": 131500,
@@ -77832,10 +77400,6 @@
           "price": 143000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33FGPJAIR"
         },
-        "hachi": {
-          "price": 141000,
-          "url": "https://hachiden.com/product.html?id=228"
-        },
         "linxas": {
           "price": 131500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -77920,10 +77484,6 @@
         "kaden": {
           "price": 143000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z30DYFMBDT"
-        },
-        "hachi": {
-          "price": 144200,
-          "url": "https://hachiden.com/product.html?id=228"
         },
         "linxas": {
           "price": 131500,
@@ -78010,10 +77570,6 @@
           "price": 169000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z34ZMI6Y5C"
         },
-        "hachi": {
-          "price": 169000,
-          "url": "https://hachiden.com/product.html?id=268"
-        },
         "linxas": {
           "price": 151500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -78098,10 +77654,6 @@
         "kaden": {
           "price": 169000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31IPKHYED"
-        },
-        "hachi": {
-          "price": 171200,
-          "url": "https://hachiden.com/product.html?id=268"
         },
         "linxas": {
           "price": 151500,
@@ -78188,10 +77740,6 @@
           "price": 170000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SMHKTJLS"
         },
-        "hachi": {
-          "price": 169000,
-          "url": "https://hachiden.com/product.html?id=268"
-        },
         "linxas": {
           "price": 151500,
           "url": "https://linx-as.co.jp/services/brand/pixel"
@@ -78276,10 +77824,6 @@
         "kaden": {
           "price": 169000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZSXXZF9U"
-        },
-        "hachi": {
-          "price": 171200,
-          "url": "https://hachiden.com/product.html?id=268"
         },
         "linxas": {
           "price": 151500,
@@ -112937,6 +112481,10 @@
         "origin": "https://www.pokemon-card.com/products/2026/images/mfbox.jpg"
       },
       "prices": {
+        "homura": {
+          "price": 10500,
+          "url": "https://kaitori-homura.com/products/7255"
+        },
         "shouten": {
           "price": 8000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27143"
@@ -112963,7 +112511,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XWDWNK0J"
         },
         "guild": {
-          "price": 8000,
+          "price": 10500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462189"
         },
         "macho": {
@@ -121529,6 +121077,10 @@
           "price": 309000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 380000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 310000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/203-XY-P/"
@@ -122416,6 +121968,10 @@
         "torecabank": {
           "price": 316000,
           "url": "https://store.torecabank.com/mail_buy_list"
+        },
+        "torecabank_store": {
+          "price": 323000,
+          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -124171,10 +123727,6 @@
         "shinsoku": {
           "price": 197000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 247000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 205000,
@@ -132920,10 +132472,6 @@
           "price": 17200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 17500,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 18000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -134818,7 +134366,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 29400,
+          "price": 27600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -138790,10 +138338,6 @@
           "price": 9500,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
-        "torecabank_store": {
-          "price": 9700,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 10000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/169-165-SV2A-B/"
@@ -141277,6 +140821,10 @@
           "price": 7800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 8400,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 8500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -143616,10 +143164,6 @@
         "lounge": {
           "price": 4500,
           "url": "https://kaitori.toreca-lounge.com/product/7lrwEqIC5TAqflXVBioYhv"
-        },
-        "torecabank": {
-          "price": 4600,
-          "url": "https://store.torecabank.com/mail_buy_list"
         }
       }
     },
@@ -156250,10 +155794,6 @@
         "torecabank": {
           "price": 16500,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 17000,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -163879,7 +163419,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 58400,
+          "price": 56000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -180826,10 +180366,6 @@
           "price": 167000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YRE0D8LF"
         },
-        "hachi": {
-          "price": 171000,
-          "url": "https://hachiden.com/product.html?id=53"
-        },
         "somurie": {
           "price": 173000,
           "url": "https://somurie-kaitori.com/products?category=4&subcategory=44"
@@ -180862,10 +180398,6 @@
         "kaden": {
           "price": 147000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TJKUANUG"
-        },
-        "hachi": {
-          "price": 148500,
-          "url": "https://hachiden.com/product.html?id=54"
         }
       }
     },
@@ -180895,10 +180427,6 @@
         "kaden": {
           "price": 189600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z323D3QCFS"
-        },
-        "hachi": {
-          "price": 168500,
-          "url": "https://hachiden.com/product.html?id=206"
         },
         "somurie": {
           "price": 196000,
@@ -180952,10 +180480,6 @@
           "price": 72500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NC9AZNA9"
         },
-        "hachi": {
-          "price": 75000,
-          "url": "https://hachiden.com/product.html?id=151"
-        },
         "guild": {
           "price": 76000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549292119008"
@@ -180988,10 +180512,6 @@
         "kaden": {
           "price": 64000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YLVFFFDU"
-        },
-        "hachi": {
-          "price": 68500,
-          "url": "https://hachiden.com/product.html?id=152"
         }
       }
     },
