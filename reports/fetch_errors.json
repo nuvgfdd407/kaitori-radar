@@ -10538,5 +10538,35 @@
     "time": "2026-12-02T18:58:31+09:00",
     "shop": "ゴールデンホビー",
     "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-12-02T19:13:40+09:00",
+    "shop": "ハチ買取",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='hachiden.com', port=443): Max retries exceeded with url: /api/public/banner (Caused by ConnectTimeoutError(<HTTPSConnection(host='hachiden.com', port=443) at 0x7a9244b4c410>, 'Connection to hachiden.com timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-02T19:13:40+09:00",
+    "shop": "買取北斎",
+    "error": "AttributeError: 'NoneType' object has no attribute 'get_text'"
+  },
+  {
+    "time": "2026-12-02T19:13:40+09:00",
+    "shop": "トレカクラブ",
+    "error": "HTTPError: 404 Client Error: Not Found for url: https://torecaclub.com/pokemon/psa10/?page=6"
+  },
+  {
+    "time": "2026-12-02T19:13:40+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-02T19:13:40+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-02T19:13:40+09:00",
+    "shop": "ゴールデンホビー",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
   }
 ]
