@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:43:31+09:00",
+  "updated_at": "2026-12-05T17:58:31+09:00",
   "shops": [
     {
       "id": "homura",
@@ -55,7 +55,8 @@
       "name": "ケータイゴッド",
       "short": "ゴッド",
       "url": "https://keitai-god.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-05T17:58:31+09:00"
     },
     {
       "id": "guest",
@@ -167,7 +168,8 @@
       "name": "モバックス名古屋大須店",
       "short": "モバックス",
       "url": "https://mobax-ohsu.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-05T17:58:31+09:00"
     },
     {
       "id": "somurie",
@@ -181,7 +183,8 @@
       "name": "リンクサス買取",
       "short": "リンクサス",
       "url": "https://linx-as.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-05T17:58:31+09:00"
     },
     {
       "id": "daiwan",
@@ -202,7 +205,8 @@
       "name": "ジェーシカモバイル",
       "short": "JCKA",
       "url": "https://www.jcka-mobile.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-05T17:58:31+09:00"
     },
     {
       "id": "base",
@@ -796,6 +800,10 @@
           "price": 55200,
           "url": "https://www.keitairakuen.com/product/nintendo-switch-2%ef%bc%88%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%83%bb%e5%9b%bd%e5%86%85%e5%b0%82%e7%94%a8%ef%bc%89%e3%83%a2%e3%83%b3%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%8f%e3%83%b3%e3%82%bf%e3%83%bc%e3%83%af/"
         },
+        "kaumobile": {
+          "price": 53300,
+          "url": "https://kaumobile.jp/category/game/"
+        },
         "aboutec": {
           "price": 52500,
           "url": "https://www.aboutec.jp/purchase/?pid=1792722545-367197"
@@ -1230,6 +1238,10 @@
         "dragon": {
           "price": 57000,
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=256&cat3=&page=1"
+        },
+        "kaumobile": {
+          "price": 55300,
+          "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
           "price": 57000,
@@ -3113,7 +3125,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/02"
         },
         "ichome": {
-          "price": 126300,
+          "price": 126400,
           "url": "https://www.1-chome.com/wineDetail/5401/5401"
         },
         "rudeya": {
@@ -3208,7 +3220,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/02"
         },
         "ichome": {
-          "price": 118500,
+          "price": 118600,
           "url": "https://www.1-chome.com/wineDetail/5402/5402"
         },
         "toban": {
@@ -3636,7 +3648,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 128800,
+          "price": 129000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WVJU2TXG"
         },
         "mirai": {
@@ -3727,7 +3739,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 120300,
+          "price": 121200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QV0WDQ6W"
         },
         "mirai": {
@@ -5208,6 +5220,11 @@
         "sakumoba": {
           "price": 47000,
           "url": "https://game.sakumoba.jp/playstation/playstation5/cfi-2200b02s-playstation5/"
+        },
+        "kaumobile": {
+          "price": 48000,
+          "url": "https://kaumobile.jp/category/game/",
+          "note": "正規販売店の購入証明書が必要"
         },
         "aboutec": {
           "price": 46500,
@@ -14877,6 +14894,10 @@
           "price": 15600,
           "url": "https://panda-kaitori.co.jp/?cpro=game"
         },
+        "kaumobile": {
+          "price": 14500,
+          "url": "https://kaumobile.jp/category/game/"
+        },
         "tojo": {
           "price": 15500,
           "url": "https://kaitoritojo.jp/products/cmwujef4o00ae01mlah7141iu"
@@ -14923,6 +14944,10 @@
         "panda": {
           "price": 15600,
           "url": "https://panda-kaitori.co.jp/?cpro=game"
+        },
+        "kaumobile": {
+          "price": 14500,
+          "url": "https://kaumobile.jp/category/game/"
         },
         "tojo": {
           "price": 15500,
@@ -15166,10 +15191,6 @@
           "price": 21000,
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=257&cat3=&page=1"
         },
-        "kaumobile": {
-          "price": 23000,
-          "url": "https://kaumobile.jp/category/game/"
-        },
         "kaden": {
           "price": 24000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GAOJPY6A"
@@ -15225,10 +15246,6 @@
           "price": 21000,
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=257&cat3=&page=1"
         },
-        "kaumobile": {
-          "price": 23000,
-          "url": "https://kaumobile.jp/category/game/"
-        },
         "kaden": {
           "price": 25500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GLVTNE73"
@@ -15268,6 +15285,10 @@
           "price": 24500,
           "url": "https://kaitori-rudeya.com/product/item/7372"
         },
+        "kaumobile": {
+          "price": 24000,
+          "url": "https://kaumobile.jp/category/game/"
+        },
         "mobax": {
           "price": 24000,
           "url": "https://mobax-ohsu.com/p-3305/"
@@ -15297,6 +15318,10 @@
         "rudeya": {
           "price": 24500,
           "url": "https://kaitori-rudeya.com/product/item/7371"
+        },
+        "kaumobile": {
+          "price": 24000,
+          "url": "https://kaumobile.jp/category/game/"
         },
         "mobax": {
           "price": 24000,
@@ -15404,7 +15429,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=257&cat3=&page=2"
         },
         "kaumobile": {
-          "price": 8400,
+          "price": 8600,
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
@@ -126326,10 +126351,6 @@
           "price": 45600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 57000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "club": {
           "price": 50000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/144-S-P/"
@@ -144251,7 +144272,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/0jdhApTkYldRbTo1DeVjpZ"
         },
         "shinsoku": {
-          "price": 19400,
+          "price": 17500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -146571,10 +146592,6 @@
         "lounge": {
           "price": 9300,
           "url": "https://kaitori.toreca-lounge.com/product/65ozwcSDizE1UcEIi9ppMO"
-        },
-        "torecabank": {
-          "price": 9600,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 9600,
@@ -150539,10 +150556,6 @@
         "lounge": {
           "price": 20900,
           "url": "https://kaitori.toreca-lounge.com/product/4BG3gNjd4xUwKTbKeNMK1y"
-        },
-        "torecabank": {
-          "price": 21500,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 21500,
