@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:28:25+09:00",
+  "updated_at": "2026-12-05T12:43:30+09:00",
   "shops": [
     {
       "id": "homura",
@@ -295,7 +295,8 @@
       "name": "トレカクラブ(郵送)",
       "short": "クラブ(郵送)",
       "url": "https://torecaclub.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-05T12:43:30+09:00"
     },
     {
       "id": "birth",
@@ -11313,7 +11314,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7053"
         },
         "morimori": {
-          "price": 88000,
+          "price": 84000,
           "url": "https://www.morimori-kaitori.jp/category/0503006/product/341347"
         },
         "rakuen": {
@@ -16145,7 +16146,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7411"
         },
         "morimori": {
-          "price": 210500,
+          "price": 211000,
           "url": "https://www.morimori-kaitori.jp/category/0301069/product/344294"
         },
         "keitaigod": {
@@ -22360,7 +22361,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6247"
         },
         "morimori": {
-          "price": 194500,
+          "price": 196000,
           "url": "https://www.morimori-kaitori.jp/category/0301066/product/299639"
         },
         "keitaigod": {
@@ -76265,7 +76266,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7303"
         },
         "morimori": {
-          "price": 131000,
+          "price": 128000,
           "url": "https://www.morimori-kaitori.jp/category/0304001/product/344273"
         },
         "keitaigod": {
@@ -79006,7 +79007,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6113"
         },
         "morimori": {
-          "price": 145000,
+          "price": 142000,
           "url": "https://www.morimori-kaitori.jp/category/0304001/product/299535"
         },
         "keitaigod": {
@@ -95789,6 +95790,10 @@
           "price": 35500,
           "url": "https://keitai-god.com/price/model.php?moid=4660"
         },
+        "guest": {
+          "price": 52500,
+          "url": "https://www.guestmobile.jp/docomo%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
+        },
         "quick": {
           "price": 32000,
           "url": "https://keitaikoukakaitori.com/price/smartphone/galaxy/"
@@ -95850,6 +95855,10 @@
         "keitaigod": {
           "price": 35500,
           "url": "https://keitai-god.com/price/model.php?moid=4660"
+        },
+        "guest": {
+          "price": 52500,
+          "url": "https://www.guestmobile.jp/docomo%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
           "price": 32000,
@@ -95913,6 +95922,10 @@
           "price": 35500,
           "url": "https://keitai-god.com/price/model.php?moid=4660"
         },
+        "guest": {
+          "price": 52500,
+          "url": "https://www.guestmobile.jp/docomo%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
+        },
         "quick": {
           "price": 32000,
           "url": "https://keitaikoukakaitori.com/price/smartphone/galaxy/"
@@ -95974,6 +95987,10 @@
         "keitaigod": {
           "price": 35500,
           "url": "https://keitai-god.com/price/model.php?moid=4660"
+        },
+        "guest": {
+          "price": 36500,
+          "url": "https://www.guestmobile.jp/docomo%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
           "price": 32000,
@@ -107912,7 +107929,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329463872"
         },
         "masai": {
-          "price": 40000,
+          "price": 41000,
           "url": "https://www.masai-tcg.com/products/30th-celebration-futuristic-box"
         },
         "mafia": {
@@ -107987,7 +108004,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 16200,
+          "price": 17200,
           "url": "https://www.masai-tcg.com/products/30th-celebration-box-m6a"
         },
         "mafia": {
@@ -108201,7 +108218,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 6500,
+          "price": 6300,
           "url": "https://www.masai-tcg.com/products/item-48963dea30"
         },
         "mafia": {
@@ -108282,7 +108299,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 6700,
+          "price": 7000,
           "url": "https://www.masai-tcg.com/products/item-5283126381"
         },
         "shinsoku": {
@@ -108362,7 +108379,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 10000,
+          "price": 10300,
           "url": "https://www.masai-tcg.com/products/item-162b283a5f"
         },
         "mafia": {
@@ -108434,11 +108451,11 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 14800,
+          "price": 15300,
           "url": "https://www.masai-tcg.com/products/item-c32dd81878"
         },
         "mafia": {
-          "price": 16000,
+          "price": 15600,
           "url": "https://torecamafia.online/",
           "mode": "郵送"
         },
@@ -108515,11 +108532,11 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 6000,
+          "price": 6500,
           "url": "https://www.masai-tcg.com/products/item-5bf8f38c47"
         },
         "mafia": {
-          "price": 7200,
+          "price": 7600,
           "url": "https://torecamafia.online/",
           "mode": "郵送"
         },
@@ -108779,10 +108796,6 @@
           "price": 19800,
           "url": "https://kaitori-base.com/?p=9534"
         },
-        "masai": {
-          "price": 21000,
-          "url": "https://www.masai-tcg.com/products/item-f91e845b47"
-        },
         "mafia": {
           "price": 22500,
           "url": "https://torecamafia.online/",
@@ -108851,10 +108864,6 @@
           "price": 18800,
           "url": "https://kaitori-base.com/?p=9534"
         },
-        "masai": {
-          "price": 19000,
-          "url": "https://www.masai-tcg.com/products/item-fa55804d04"
-        },
         "shinsoku": {
           "price": 19000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
@@ -108916,6 +108925,11 @@
         "masai": {
           "price": 18500,
           "url": "https://www.masai-tcg.com/products/item-215353dbf8"
+        },
+        "mafia": {
+          "price": 18500,
+          "url": "https://torecamafia.online/",
+          "mode": "郵送"
         },
         "shinsoku": {
           "price": 19000,
@@ -108985,11 +108999,11 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 16000,
+          "price": 15700,
           "url": "https://www.masai-tcg.com/products/item-f7cc051786"
         },
         "mafia": {
-          "price": 17400,
+          "price": 17000,
           "url": "https://torecamafia.online/",
           "mode": "郵送"
         },
@@ -109132,7 +109146,7 @@
           "url": "https://www.masai-tcg.com/products/item-dabb2e744e"
         },
         "mafia": {
-          "price": 16400,
+          "price": 16800,
           "url": "https://torecamafia.online/",
           "mode": "郵送"
         },
@@ -109209,7 +109223,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 24900,
+          "price": 23900,
           "url": "https://www.masai-tcg.com/products/item-aa3d9fdfae"
         },
         "mafia": {
@@ -109289,7 +109303,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 15000,
+          "price": 14100,
           "url": "https://www.masai-tcg.com/products/item-d6a379691b"
         },
         "mafia": {
@@ -109365,11 +109379,11 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 10000,
+          "price": 9500,
           "url": "https://www.masai-tcg.com/products/item-ecbb75dd01"
         },
         "mafia": {
-          "price": 10200,
+          "price": 10400,
           "url": "https://torecamafia.online/",
           "mode": "郵送"
         },
@@ -109441,7 +109455,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 10000,
+          "price": 9500,
           "url": "https://www.masai-tcg.com/products/item-a9137efe67"
         },
         "shinsoku": {
@@ -109588,7 +109602,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 10700,
+          "price": 10500,
           "url": "https://www.masai-tcg.com/products/item-ab2bb4b3f8"
         },
         "mafia": {
@@ -109820,7 +109834,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 14500,
+          "price": 14000,
           "url": "https://www.masai-tcg.com/products/item-9925c95e78"
         },
         "mafia": {
@@ -109887,7 +109901,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 8500,
+          "price": 10000,
           "url": "https://www.masai-tcg.com/products/item-e33136424b"
         },
         "mafia": {
@@ -109954,7 +109968,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 8500,
+          "price": 9000,
           "url": "https://www.masai-tcg.com/products/item-a94f99361b"
         },
         "shinsoku": {
@@ -110025,7 +110039,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 12500,
+          "price": 11500,
           "url": "https://www.masai-tcg.com/products/item-a78e44e074"
         },
         "mafia": {
@@ -110110,7 +110124,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 16500,
+          "price": 15500,
           "url": "https://www.masai-tcg.com/products/item-413877ae03"
         },
         "mafia": {
@@ -110186,7 +110200,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 43000,
+          "price": 42500,
           "url": "https://www.masai-tcg.com/products/item-4bd7281724"
         },
         "shinsoku": {
@@ -110472,7 +110486,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 12500,
+          "price": 13000,
           "url": "https://www.masai-tcg.com/products/item-14b81bf18d"
         },
         "mafia": {
@@ -110534,7 +110548,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 8500,
+          "price": 8000,
           "url": "https://www.masai-tcg.com/products/item-e7f2c69495"
         },
         "mafia": {
@@ -110710,7 +110724,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 9000,
+          "price": 9500,
           "url": "https://www.masai-tcg.com/products/item-4bd06f4eaa"
         },
         "mafia": {
@@ -110812,7 +110826,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 19000,
+          "price": 19500,
           "url": "https://www.masai-tcg.com/products/item-61d66bb03e"
         },
         "shinsoku": {
@@ -111323,7 +111337,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 117000,
+          "price": 115000,
           "url": "https://www.masai-tcg.com/products/item-47a07b9e6d"
         },
         "shinsoku": {
@@ -112209,7 +112223,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 424000,
+          "price": 419000,
           "url": "https://www.masai-tcg.com/products/item-38ce6c8cf1"
         },
         "shinsoku": {
@@ -112242,7 +112256,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 163000,
+          "price": 175000,
           "url": "https://www.masai-tcg.com/products/item-7114eb3622"
         },
         "shinsoku": {
@@ -112445,7 +112459,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462189"
         },
         "masai": {
-          "price": 9000,
+          "price": 10500,
           "url": "https://www.masai-tcg.com/products/30th-celebration"
         },
         "mafia": {
@@ -113265,7 +113279,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 6600,
+          "price": 6800,
           "url": "https://www.masai-tcg.com/products/m7"
         },
         "shinsoku": {
@@ -113338,7 +113352,7 @@
           "url": "https://kaitori-homura.com/products/7780"
         },
         "toban": {
-          "price": 13000,
+          "price": 12500,
           "url": "https://tobansyoji.co.jp/product/%e9%83%b5%e9%80%81%e5%b0%82%e7%94%a8%e3%80%80%e3%83%9d%e3%82%b1%e3%83%a2%e3%83%b3%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b2%e3%83%bc%e3%83%a0mega%e3%80%8c30th-celebration-%e3%82%ab%e3%83%bc%e3%83%89/"
         },
         "rudeya": {
@@ -115200,7 +115214,7 @@
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
         "masai": {
-          "price": 7000,
+          "price": 7500,
           "url": "https://www.masai-tcg.com/products/op-17"
         },
         "shinsoku": {
@@ -115307,7 +115321,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 7000,
+          "price": 6800,
           "url": "https://www.masai-tcg.com/products/op15"
         },
         "shinsoku": {
@@ -115367,7 +115381,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 13000,
+          "price": 12000,
           "url": "https://www.masai-tcg.com/products/egghead-crisis-eb04"
         },
         "shinsoku": {
@@ -115483,7 +115497,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 10000,
+          "price": 11000,
           "url": "https://www.masai-tcg.com/products/heroines-edition-eb03"
         }
       }
@@ -115530,7 +115544,7 @@
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
         "masai": {
-          "price": 14000,
+          "price": 15000,
           "url": "https://www.masai-tcg.com/products/op13"
         },
         "shinsoku": {
@@ -115697,7 +115711,7 @@
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
         "masai": {
-          "price": 23900,
+          "price": 21900,
           "url": "https://www.masai-tcg.com/products/op12"
         },
         "shinsoku": {
@@ -115882,7 +115896,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 14400,
+          "price": 14000,
           "url": "https://www.masai-tcg.com/products/op10"
         },
         "shinsoku": {
@@ -115938,7 +115952,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 18300,
+          "price": 18000,
           "url": "https://www.masai-tcg.com/products/the-best-prb01"
         },
         "shinsoku": {
@@ -116245,7 +116259,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 38000,
+          "price": 40000,
           "url": "https://www.masai-tcg.com/products/op05"
         },
         "shinsoku": {
@@ -116300,7 +116314,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 13000,
+          "price": 14000,
           "url": "https://www.masai-tcg.com/products/op04"
         },
         "shinsoku": {
@@ -116485,7 +116499,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4582770059229"
         },
         "masai": {
-          "price": 7800,
+          "price": 8000,
           "url": "https://www.masai-tcg.com/products/heroines-edition-vol-2-eb-05"
         },
         "shinsoku": {
@@ -116938,6 +116952,10 @@
         "rudeya": {
           "price": 24000,
           "url": "https://kaitori-rudeya.com/product/item/6914"
+        },
+        "masai": {
+          "price": 26700,
+          "url": "https://www.masai-tcg.com/products/fb07"
         }
       }
     },
@@ -117004,6 +117022,10 @@
         "kaden": {
           "price": 6300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZPPEYMCV"
+        },
+        "masai": {
+          "price": 7600,
+          "url": "https://www.masai-tcg.com/products/fb05"
         }
       }
     },
@@ -117074,6 +117096,10 @@
         "rudeya": {
           "price": 4300,
           "url": "https://kaitori-rudeya.com/product/item/7055"
+        },
+        "masai": {
+          "price": 6000,
+          "url": "https://www.masai-tcg.com/products/fb02"
         }
       }
     },
@@ -117102,7 +117128,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4260"
         },
         "masai": {
-          "price": 5800,
+          "price": 6000,
           "url": "https://www.masai-tcg.com/products/fb01"
         }
       }
@@ -117494,10 +117520,6 @@
         "torecabank": {
           "price": 2650000,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 2710000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 2600000,
@@ -119322,10 +119344,6 @@
           "price": 490000,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
-        "torecabank_store": {
-          "price": 506000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 490000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/103-095-SM9-B/"
@@ -119588,7 +119606,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/00bFPyDdd1baDozIY9eUXc"
         },
         "shinsoku": {
-          "price": 467000,
+          "price": 461000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -119786,10 +119804,6 @@
         "torecabank": {
           "price": 435000,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 435000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 425000,
@@ -120068,7 +120082,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/5kcuaGoDqDqt9jVcRpGmO9"
         },
         "shinsoku": {
-          "price": 414000,
+          "price": 406000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -120713,7 +120727,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/3W0Yl3XFZK3mpWTJ7SjKyS"
         },
         "shinsoku": {
-          "price": 295000,
+          "price": 290000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -122934,10 +122948,6 @@
         "shinsoku": {
           "price": 85600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 94000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 88000,
@@ -129161,10 +129171,6 @@
         "shinsoku": {
           "price": 20600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 24500,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 25000,
@@ -136731,10 +136737,6 @@
           "price": 7200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 9200,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 9200,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -137506,10 +137508,6 @@
         "lounge": {
           "price": 4200,
           "url": "https://kaitori.toreca-lounge.com/product/2eV9SqDVcb4RwjqhQsUodd"
-        },
-        "torecabank": {
-          "price": 4600,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 4600,
@@ -149429,12 +149427,7 @@
         "origin": "https://img.torecabank.dev/uploads/product_master/1790481206_e6b62da7576a7b4e3ed0.jpg",
         "source": "トレカバンク"
       },
-      "prices": {
-        "torecabank_store": {
-          "price": 416000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-36462a9bc5",
@@ -149660,12 +149653,7 @@
         "origin": "https://img.torecabank.dev/uploads/product_master/1789965864_0c9a9bf55a6c8ae1997a.jpg",
         "source": "トレカバンク"
       },
-      "prices": {
-        "torecabank_store": {
-          "price": 171000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-95a6943850",
@@ -150565,12 +150553,7 @@
         "origin": "https://img.torecabank.dev/uploads/product_master/1784609107_574d111589e1580bafa2.jpg",
         "source": "トレカバンク"
       },
-      "prices": {
-        "torecabank_store": {
-          "price": 100000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-23727697ca",
@@ -150610,10 +150593,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 4600,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 4700,
           "url": "https://store.torecabank.com/kaitori_list"
