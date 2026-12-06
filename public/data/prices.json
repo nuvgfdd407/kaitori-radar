@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:28:28+09:00",
+  "updated_at": "2026-12-06T10:43:58+09:00",
   "shops": [
     {
       "id": "homura",
@@ -48,7 +48,8 @@
       "name": "森森買取",
       "short": "森森",
       "url": "https://www.morimori-kaitori.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-06T10:43:58+09:00"
     },
     {
       "id": "keitaigod",
@@ -2022,7 +2023,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 32600,
+          "price": 31000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UPXQYMWG"
         },
         "linxas": {
@@ -59863,7 +59864,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-530717"
         },
         "kaden": {
-          "price": 99500,
+          "price": 99700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JVWTETWP"
         }
       }
@@ -60151,7 +60152,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-542938"
         },
         "kaden": {
-          "price": 114000,
+          "price": 114300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JBI1RIZR"
         }
       }
@@ -113306,7 +113307,7 @@
       "release": "2026-11-27",
       "prices": {
         "homura": {
-          "price": 6800,
+          "price": 6600,
           "url": "https://kaitori-homura.com/products/10928"
         },
         "toban": {
@@ -132144,6 +132145,10 @@
         "source": "トレカラウンジ"
       },
       "prices": {
+        "torecabank": {
+          "price": 30000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 31000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -139186,10 +139191,6 @@
         "source": "買取ホムラ"
       },
       "prices": {
-        "torecabank": {
-          "price": 12500,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 13500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -165454,7 +165455,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 3700,
+          "price": 3800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WYHQM890"
         },
         "mirai": {
@@ -166289,7 +166290,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 4200,
+          "price": 4300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IVQJRGDR"
         },
         "mirai": {
