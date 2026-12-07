@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:28:52+09:00",
+  "updated_at": "2026-12-07T17:42:46+09:00",
   "shops": [
     {
       "id": "homura",
@@ -48,7 +48,8 @@
       "name": "森森買取",
       "short": "森森",
       "url": "https://www.morimori-kaitori.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-07T17:42:46+09:00"
     },
     {
       "id": "keitaigod",
@@ -153,8 +154,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-07T17:28:52+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -3167,7 +3167,7 @@
           "url": "https://linx-as.co.jp/services/game/playstation"
         },
         "jcka": {
-          "price": 126200,
+          "price": 127500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         },
         "base": {
@@ -3266,7 +3266,7 @@
           "url": "https://mobax-ohsu.com/p-3305/"
         },
         "jcka": {
-          "price": 118000,
+          "price": 120000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         },
         "base": {
@@ -3296,7 +3296,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/25239"
         },
         "kaikyo": {
-          "price": 53200,
+          "price": 53300,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/02"
         },
         "ichome": {
@@ -3374,7 +3374,7 @@
           "note": "26年9月以前製造 49,600円 26年10月以降製造 48,100円"
         },
         "jcka": {
-          "price": 51500,
+          "price": 52500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         },
         "base": {
@@ -5052,7 +5052,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 34800,
+          "price": 35000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QGSM7YRL"
         },
         "mirai": {
@@ -5163,7 +5163,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27351"
         },
         "kaikyo": {
-          "price": 53200,
+          "price": 53300,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/02"
         },
         "ichome": {
@@ -5237,7 +5237,7 @@
           "note": "26年9月以前製造 49,600円 26年10月以降製造 48,100円"
         },
         "jcka": {
-          "price": 51500,
+          "price": 53500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         },
         "base": {
@@ -5428,7 +5428,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 117200,
+          "price": 118500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HBNQXNTG"
         },
         "mirai": {
@@ -14954,7 +14954,7 @@
           "url": "https://kaitoritojo.jp/products/cmwujef4o00ae01mlah7141iu"
         },
         "hachi": {
-          "price": 15700,
+          "price": 16100,
           "url": "https://hachiden.com/product.html?id=285"
         },
         "guild": {
@@ -15009,7 +15009,7 @@
           "url": "https://kaitoritojo.jp/products/cmwujgaan00ag01mlixuqujvc"
         },
         "hachi": {
-          "price": 15700,
+          "price": 16100,
           "url": "https://hachiden.com/product.html?id=284"
         },
         "guild": {
@@ -147494,6 +147494,10 @@
         "lounge": {
           "price": 9300,
           "url": "https://kaitori.toreca-lounge.com/product/65ozwcSDizE1UcEIi9ppMO"
+        },
+        "torecabank": {
+          "price": 9600,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 9600,
