@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:13:57+09:00",
+  "updated_at": "2026-12-07T17:28:52+09:00",
   "shops": [
     {
       "id": "homura",
@@ -153,7 +153,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-07T17:28:52+09:00"
     },
     {
       "id": "guild",
@@ -517,7 +518,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt3v00tu01r4i8kle00j"
         },
         "guild": {
-          "price": 81500,
+          "price": 81000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370552683"
         },
         "mobax": {
@@ -20281,7 +20282,7 @@
       },
       "prices": {
         "homura": {
-          "price": 350000,
+          "price": 351000,
           "url": "https://kaitori-homura.com/products/7297"
         },
         "shouten": {
@@ -75628,7 +75629,7 @@
       },
       "prices": {
         "rudeya": {
-          "price": 43100,
+          "price": 43300,
           "url": "https://kaitori-rudeya.com/product/item/4984"
         },
         "morimori": {
@@ -76012,7 +76013,7 @@
       },
       "prices": {
         "rudeya": {
-          "price": 47800,
+          "price": 47400,
           "url": "https://kaitori-rudeya.com/product/item/582"
         },
         "morimori": {
@@ -76100,7 +76101,7 @@
       },
       "prices": {
         "rudeya": {
-          "price": 48500,
+          "price": 47400,
           "url": "https://kaitori-rudeya.com/product/item/581"
         },
         "morimori": {
@@ -76146,7 +76147,7 @@
       },
       "prices": {
         "rudeya": {
-          "price": 48500,
+          "price": 47400,
           "url": "https://kaitori-rudeya.com/product/item/584"
         },
         "morimori": {
@@ -76192,7 +76193,7 @@
       },
       "prices": {
         "rudeya": {
-          "price": 48500,
+          "price": 47400,
           "url": "https://kaitori-rudeya.com/product/item/585"
         },
         "morimori": {
@@ -108993,7 +108994,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 16000,
+          "price": 16800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KE7EXWWN"
         },
         "mirai": {
@@ -125991,7 +125992,7 @@
       },
       "prices": {
         "toban": {
-          "price": 64000,
+          "price": 67000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%94%e3%82%ab%e3%83%81%e3%83%a5%e3%82%a6-323-s-p/",
           "mode": "郵送"
         },
@@ -137272,6 +137273,10 @@
           "price": 8600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 9600,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 9600,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -140924,6 +140929,10 @@
         "lounge": {
           "price": 4100,
           "url": "https://kaitori.toreca-lounge.com/product/22fpw8c13sJ4BN2rSWUV9U"
+        },
+        "torecabank": {
+          "price": 4300,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 4300,
@@ -147485,10 +147494,6 @@
         "lounge": {
           "price": 9300,
           "url": "https://kaitori.toreca-lounge.com/product/65ozwcSDizE1UcEIi9ppMO"
-        },
-        "torecabank": {
-          "price": 9600,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 9600,
@@ -170037,7 +170042,7 @@
       },
       "prices": {
         "homura": {
-          "price": 4100,
+          "price": 3800,
           "url": "https://kaitori-homura.com/products/4992"
         },
         "shouten": {
@@ -174630,7 +174635,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0503003/product/1783"
         },
         "kaden": {
-          "price": 40200,
+          "price": 42200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3M91CUSNP"
         }
       }
