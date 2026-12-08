@@ -16063,5 +16063,30 @@
     "time": "2026-12-08T19:44:10+09:00",
     "shop": "ゴールデンホビー",
     "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-12-08T19:59:04+09:00",
+    "shop": "買取ホムラ",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='api.kaitori-homura.com', port=443): Max retries exceeded with url: /api/v1/products/availability?product_ids%5B%5D=3235&product_ids%5B%5D=3234&product_ids%5B%5D=3233&product_ids%5B%5D=3232&product_ids%5B%5D=3231&product_ids%5B%5D=3230&product_ids%5B%5D=3229&product_ids%5B%5D=3228&product_ids%5B%5D=3227 (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kaitori-homura.com', port=443) at 0x78f9dc36bed0>, 'Connection to api.kaitori-homura.com timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-08T19:59:04+09:00",
+    "shop": "買取北斎",
+    "error": "AttributeError: 'NoneType' object has no attribute 'get_text'"
+  },
+  {
+    "time": "2026-12-08T19:59:04+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-08T19:59:04+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-08T19:59:04+09:00",
+    "shop": "ゴールデンホビー",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
   }
 ]
