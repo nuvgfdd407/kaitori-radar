@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T13:28:44+09:00",
+  "updated_at": "2026-12-11T13:43:50+09:00",
   "shops": [
     {
       "id": "homura",
@@ -20,7 +20,8 @@
       "name": "海峡通信",
       "short": "海峡",
       "url": "https://www.mobile-ichiban.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-11T13:43:50+09:00"
     },
     {
       "id": "ichome",
@@ -132,8 +133,7 @@
       "name": "家電市場",
       "short": "家電市場",
       "url": "https://www.kaden-ichiba.com/",
-      "ok": false,
-      "failing_since": "2026-12-10T12:43:50+09:00"
+      "ok": true
     },
     {
       "id": "mirai",
@@ -405,7 +405,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 54600,
+          "price": 54500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CBESS2RW"
         },
         "mirai": {
@@ -1246,7 +1246,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 57100,
+          "price": 57200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XPHPHSVG"
         },
         "mobax": {
@@ -1529,7 +1529,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 45900,
+          "price": 45600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31QMEICYC"
         },
         "guild": {
@@ -1671,7 +1671,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 45900,
+          "price": 46000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3H2CG8UF8"
         },
         "guild": {
@@ -1750,7 +1750,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1697772176-996458"
         },
         "kaden": {
-          "price": 46100,
+          "price": 46400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3J3KICUCC"
         },
         "mirai": {
@@ -2008,7 +2008,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 34300,
+          "price": 34200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UPXQYMWG"
         },
         "linxas": {
@@ -3144,7 +3144,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 130000,
+          "price": 131500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NSDFDKOQ"
         },
         "mirai": {
@@ -3247,7 +3247,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 123000,
+          "price": 123200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KUNVCO9A"
         },
         "mirai": {
@@ -3289,7 +3289,7 @@
       },
       "prices": {
         "homura": {
-          "price": 55300,
+          "price": 55000,
           "url": "https://kaitori-homura.com/products/5458"
         },
         "shouten": {
@@ -3350,7 +3350,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1763168291-270392"
         },
         "kaden": {
-          "price": 54500,
+          "price": 54600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XIQSNWFD"
         },
         "mirai": {
@@ -3448,7 +3448,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1768624649-168755"
         },
         "kaden": {
-          "price": 244700,
+          "price": 246000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CNN0TIFW"
         },
         "mirai": {
@@ -3528,7 +3528,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 244700,
+          "price": 246000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EXMUHQ4B"
         },
         "mirai": {
@@ -3631,7 +3631,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 131300,
+          "price": 132500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WVJU2TXG"
         },
         "mirai": {
@@ -3722,7 +3722,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 123500,
+          "price": 124000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QV0WDQ6W"
         },
         "mirai": {
@@ -4143,7 +4143,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 129400,
+          "price": 130700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FGXIO2LE"
         },
         "mirai": {
@@ -4219,7 +4219,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 122700,
+          "price": 123400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DYKBPCSI"
         },
         "mirai": {
@@ -4279,7 +4279,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 114400,
+          "price": 118000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z35KXBOZKN"
         },
         "mirai": {
@@ -4331,7 +4331,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 346600,
+          "price": 346700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z302D6K41M"
         }
       }
@@ -4426,7 +4426,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 46000,
+          "price": 48300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JAY0RYWY"
         },
         "linxas": {
@@ -4627,7 +4627,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 63500,
+          "price": 64500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DTZ3QTFS"
         },
         "linxas": {
@@ -4751,7 +4751,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 40000,
+          "price": 42000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NJCSSOME"
         },
         "linxas": {
@@ -4857,7 +4857,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 62000,
+          "price": 56000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z383EFKG2Y"
         },
         "linxas": {
@@ -4888,7 +4888,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 51000,
+          "price": 55000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BO5RKBRA"
         },
         "linxas": {
@@ -4963,7 +4963,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 35400,
+          "price": 35700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3E69CXOIU"
         },
         "mirai": {
@@ -5054,7 +5054,7 @@
           "note": "正規販売店の購入証明書が必要"
         },
         "kaden": {
-          "price": 35400,
+          "price": 35700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QGSM7YRL"
         },
         "mirai": {
@@ -5157,7 +5157,7 @@
       },
       "prices": {
         "homura": {
-          "price": 54500,
+          "price": 54900,
           "url": "https://kaitori-homura.com/products/11602"
         },
         "shouten": {
@@ -5218,7 +5218,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1792722545-384385"
         },
         "kaden": {
-          "price": 54300,
+          "price": 54900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z36N0M0Y8X"
         },
         "mirai": {
@@ -5430,7 +5430,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 120500,
+          "price": 120800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HBNQXNTG"
         },
         "mirai": {
@@ -5512,7 +5512,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 90400,
+          "price": 90500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZB4TRPCW"
         },
         "mirai": {
@@ -5632,7 +5632,7 @@
       },
       "prices": {
         "homura": {
-          "price": 82500,
+          "price": 82800,
           "url": "https://kaitori-homura.com/products/5054"
         },
         "shouten": {
@@ -5676,7 +5676,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 82500,
+          "price": 82600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CBCHQXVS"
         },
         "mirai": {
@@ -5800,7 +5800,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=258&cat3=&page=1"
         },
         "kaden": {
-          "price": 68300,
+          "price": 71700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TIXPGDJL"
         }
       }
@@ -5830,7 +5830,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=258&cat3=&page=1"
         },
         "kaden": {
-          "price": 78900,
+          "price": 81000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FWXHHTGH"
         }
       }
@@ -5856,7 +5856,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=258&cat3=&page=1"
         },
         "kaden": {
-          "price": 49800,
+          "price": 47400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AC86UPYU"
         }
       }
@@ -10123,7 +10123,7 @@
           "url": "https://kaumobile.jp/category/instant-camera/"
         },
         "kaden": {
-          "price": 19500,
+          "price": 19300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z30NOLCFPS"
         }
       }
@@ -10344,7 +10344,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=2"
         },
         "kaden": {
-          "price": 60000,
+          "price": 63000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JE3ZOSRI"
         }
       }
@@ -10418,7 +10418,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=2"
         },
         "kaden": {
-          "price": 79600,
+          "price": 80100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3STBMDSVG"
         }
       }
@@ -10447,7 +10447,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0503002/product/339096"
         },
         "kaden": {
-          "price": 89200,
+          "price": 89300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3RYJNYNLP"
         },
         "somurie": {
@@ -10492,7 +10492,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=2"
         },
         "kaden": {
-          "price": 42200,
+          "price": 42300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VVWZ0NAC",
           "note": "正規代理店の購入証明が必要"
         }
@@ -10534,7 +10534,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=2"
         },
         "kaden": {
-          "price": 53100,
+          "price": 51100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MH4JA2SU",
           "note": "正規代理店の購入証明が必要"
         }
@@ -10609,7 +10609,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=1"
         },
         "kaden": {
-          "price": 36800,
+          "price": 36100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AHKRB3HE"
         }
       }
@@ -10671,7 +10671,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=1"
         },
         "kaden": {
-          "price": 22300,
+          "price": 22100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AQMRYLBU",
           "note": "正規代理店の購入証明が必要"
         }
@@ -10701,7 +10701,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0503002/product/183516"
         },
         "kaden": {
-          "price": 36900,
+          "price": 36600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3RNADISON"
         }
       }
@@ -10998,7 +10998,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1787889247-814553"
         },
         "kaden": {
-          "price": 84300,
+          "price": 84100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3Q3XGB0NN"
         }
       }
@@ -11101,7 +11101,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1757038503-268137"
         },
         "kaden": {
-          "price": 44300,
+          "price": 44100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33VGTS793"
         }
       }
@@ -11138,7 +11138,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1757038503-261438"
         },
         "kaden": {
-          "price": 43300,
+          "price": 43100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3X2ZPLLVY"
         }
       }
@@ -11402,7 +11402,7 @@
           "url": "https://www.keitairakuen.com/product/gopro-hero12-chdhx-121-fw/"
         },
         "kaden": {
-          "price": 30700,
+          "price": 30800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KBGF7E0V"
         }
       }
@@ -11493,7 +11493,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=1"
         },
         "kaden": {
-          "price": 25800,
+          "price": 25900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CTU3R3B3"
         }
       }
@@ -11518,7 +11518,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=&words=Insta360&page=1"
         },
         "kaden": {
-          "price": 45100,
+          "price": 45200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XY9ESGPT"
         }
       }
@@ -11535,7 +11535,7 @@
       },
       "prices": {
         "homura": {
-          "price": 136800,
+          "price": 136700,
           "url": "https://kaitori-homura.com/products/5026"
         },
         "shouten": {
@@ -11579,8 +11579,8 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 137600,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z39BN4QD35"
+          "price": 137400,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z34XCEXXMZ"
         },
         "mirai": {
           "price": 137500,
@@ -11612,7 +11612,7 @@
       },
       "prices": {
         "homura": {
-          "price": 163800,
+          "price": 163700,
           "url": "https://kaitori-homura.com/products/5025"
         },
         "shouten": {
@@ -12169,7 +12169,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 87900,
+          "price": 88100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3C7ECQOPK"
         },
         "mobax": {
@@ -12589,7 +12589,7 @@
           "url": "https://kaumobile.jp/category/vr/"
         },
         "kaden": {
-          "price": 48600,
+          "price": 48700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MG5ROOEF"
         },
         "mirai": {
@@ -13211,7 +13211,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 8300,
+          "price": 8400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JYKKHNXT"
         },
         "mirai": {
@@ -13632,7 +13632,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 8300,
+          "price": 8400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TXH2EMPD"
         }
       }
@@ -13671,7 +13671,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 8300,
+          "price": 8400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TPN8GASM"
         }
       }
@@ -13819,7 +13819,7 @@
           "url": "https://www.keitairakuen.com/product/ps5-dualsense-%e3%83%af%e3%82%a4%e3%83%a4%e3%83%ac%e3%82%b9%e3%82%b3%e3%83%b3%e3%83%88%e3%83%ad%e3%83%bc%e3%83%a9%e3%83%bc-cfi-zct1j-%e3%83%96%e3%83%a9%e3%83%83%e3%82%af/"
         },
         "kaden": {
-          "price": 8400,
+          "price": 8300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z39M1WFLVX"
         },
         "mirai": {
@@ -13866,7 +13866,7 @@
           "url": "https://www.keitairakuen.com/product/ps5-dualsense-%e3%83%af%e3%82%a4%e3%83%a4%e3%83%ac%e3%82%b9%e3%82%b3%e3%83%b3%e3%83%88%e3%83%ad%e3%83%bc%e3%83%a9%e3%83%bc-cfi-zct1j-%e3%83%ac%e3%83%83%e3%83%89/"
         },
         "kaden": {
-          "price": 8500,
+          "price": 8400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3RPZHVF5S"
         },
         "tojo": {
@@ -13991,7 +13991,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6484"
         },
         "kaden": {
-          "price": 8400,
+          "price": 8300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PY9JBVQ7"
         },
         "mirai": {
@@ -15038,7 +15038,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 11300,
+          "price": 10800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3E5BZBDL7"
         },
         "mirai": {
@@ -15280,7 +15280,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=257&cat3=&page=1"
         },
         "kaden": {
-          "price": 26500,
+          "price": 25500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GLVTNE73"
         },
         "mirai": {
@@ -16248,7 +16248,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 212000,
+          "price": 211000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MNTWHGQU"
         },
         "hachi": {
@@ -16695,7 +16695,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-512gb/"
         },
         "rudeya": {
-          "price": 245300,
+          "price": 245200,
           "url": "https://kaitori-rudeya.com/product/item/7415"
         },
         "morimori": {
@@ -17063,7 +17063,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-512gb/"
         },
         "rudeya": {
-          "price": 239200,
+          "price": 240200,
           "url": "https://kaitori-rudeya.com/product/item/7412"
         },
         "morimori": {
@@ -17191,7 +17191,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-1tb/"
         },
         "rudeya": {
-          "price": 302200,
+          "price": 302600,
           "url": "https://kaitori-rudeya.com/product/item/7419"
         },
         "morimori": {
@@ -17236,7 +17236,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 301700,
+          "price": 302400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KORTPMSC"
         },
         "hachi": {
@@ -17320,7 +17320,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-1tb/"
         },
         "rudeya": {
-          "price": 295200,
+          "price": 295600,
           "url": "https://kaitori-rudeya.com/product/item/7417"
         },
         "morimori": {
@@ -17369,7 +17369,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 294700,
+          "price": 295400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3LWGNJVTD"
         },
         "hachi": {
@@ -17453,7 +17453,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-1tb/"
         },
         "rudeya": {
-          "price": 295200,
+          "price": 295600,
           "url": "https://kaitori-rudeya.com/product/item/7418"
         },
         "morimori": {
@@ -17502,7 +17502,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 294600,
+          "price": 295100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KKJSMG8I"
         },
         "hachi": {
@@ -17586,7 +17586,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-1tb/"
         },
         "rudeya": {
-          "price": 295200,
+          "price": 295600,
           "url": "https://kaitori-rudeya.com/product/item/7416"
         },
         "morimori": {
@@ -17635,7 +17635,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 294700,
+          "price": 295400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NLSDS5XZ"
         },
         "hachi": {
@@ -18739,7 +18739,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-512gb/"
         },
         "rudeya": {
-          "price": 260000,
+          "price": 260200,
           "url": "https://kaitori-rudeya.com/product/item/7398"
         },
         "morimori": {
@@ -18904,7 +18904,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 260600,
+          "price": 261000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3X2AMGGH8"
         },
         "hachi": {
@@ -19024,7 +19024,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 260600,
+          "price": 261000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AESEAC2H"
         },
         "hachi": {
@@ -19144,7 +19144,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 259700,
+          "price": 260000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3I6R0OVKB"
         },
         "hachi": {
@@ -19219,7 +19219,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-1tb/"
         },
         "rudeya": {
-          "price": 328200,
+          "price": 328700,
           "url": "https://kaitori-rudeya.com/product/item/7403"
         },
         "morimori": {
@@ -19347,7 +19347,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-1tb/"
         },
         "rudeya": {
-          "price": 329200,
+          "price": 329700,
           "url": "https://kaitori-rudeya.com/product/item/7401"
         },
         "morimori": {
@@ -19475,7 +19475,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-1tb/"
         },
         "rudeya": {
-          "price": 329200,
+          "price": 329700,
           "url": "https://kaitori-rudeya.com/product/item/7402"
         },
         "morimori": {
@@ -19603,7 +19603,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-1tb/"
         },
         "rudeya": {
-          "price": 326200,
+          "price": 326700,
           "url": "https://kaitori-rudeya.com/product/item/7399"
         },
         "morimori": {
@@ -19780,7 +19780,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 396000,
+          "price": 400000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QV1OOKCV"
         },
         "guild": {
@@ -19909,7 +19909,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 386000,
+          "price": 390000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3Y8TFPCCH"
         },
         "guild": {
@@ -20038,7 +20038,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 386000,
+          "price": 390000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3N8VMX0D1"
         },
         "guild": {
@@ -20244,7 +20244,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-256gb/"
         },
         "rudeya": {
-          "price": 348500,
+          "price": 349000,
           "url": "https://kaitori-rudeya.com/product/item/7426"
         },
         "morimori": {
@@ -20358,7 +20358,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-256gb/"
         },
         "rudeya": {
-          "price": 350500,
+          "price": 351000,
           "url": "https://kaitori-rudeya.com/product/item/7427"
         },
         "morimori": {
@@ -20407,7 +20407,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 352000,
+          "price": 350000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33UJPIHK7"
         },
         "hachi": {
@@ -20635,7 +20635,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 391000,
+          "price": 389000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OO6HOA5I"
         },
         "hachi": {
@@ -20704,7 +20704,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-1tb/"
         },
         "rudeya": {
-          "price": 459500,
+          "price": 460000,
           "url": "https://kaitori-rudeya.com/product/item/7430"
         },
         "morimori": {
@@ -20822,7 +20822,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-1tb/"
         },
         "rudeya": {
-          "price": 459500,
+          "price": 460000,
           "url": "https://kaitori-rudeya.com/product/item/7431"
         },
         "morimori": {
@@ -20944,7 +20944,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-2tb/"
         },
         "rudeya": {
-          "price": 540500,
+          "price": 542000,
           "url": "https://kaitori-rudeya.com/product/item/7432"
         },
         "morimori": {
@@ -21054,7 +21054,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-2tb/"
         },
         "rudeya": {
-          "price": 540500,
+          "price": 542000,
           "url": "https://kaitori-rudeya.com/product/item/7433"
         },
         "morimori": {
@@ -22337,7 +22337,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 184000,
+          "price": 178000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YKYFQD6O"
         },
         "hachi": {
@@ -23239,7 +23239,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 240000,
+          "price": 238000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XZHF97X6"
         },
         "hachi": {
@@ -36406,7 +36406,7 @@
           "url": "https://pocketmall.jp/huaz2/"
         },
         "kaden": {
-          "price": 131200,
+          "price": 129000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3Q44VIIDG"
         },
         "mobax": {
@@ -36496,7 +36496,7 @@
           "url": "https://pocketmall.jp/huaz2/"
         },
         "kaden": {
-          "price": 131200,
+          "price": 129000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BCPUNZIJ"
         },
         "mobax": {
@@ -38164,10 +38164,6 @@
         "pocket": {
           "price": 172000,
           "url": "https://pocketmall.jp/huaz2/"
-        },
-        "kaden": {
-          "price": 175000,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3XP6FJVUU"
         },
         "mobax": {
           "price": 170000,
@@ -40778,7 +40774,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763359-850011"
         },
         "kaden": {
-          "price": 104200,
+          "price": 104100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GSUXMTEQ"
         },
         "hachi": {
@@ -40982,7 +40978,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763359-858468"
         },
         "kaden": {
-          "price": 104500,
+          "price": 104100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SVDELYW6"
         },
         "hachi": {
@@ -41084,7 +41080,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763359-856071"
         },
         "kaden": {
-          "price": 104200,
+          "price": 104100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3907HJE5H"
         },
         "hachi": {
@@ -41402,7 +41398,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763359-860981"
         },
         "kaden": {
-          "price": 120400,
+          "price": 119200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OUO8H9GD"
         },
         "hachi": {
@@ -41504,7 +41500,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763359-863735"
         },
         "kaden": {
-          "price": 121500,
+          "price": 119200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3REYDC0QR"
         },
         "hachi": {
@@ -41606,7 +41602,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763359-869637"
         },
         "kaden": {
-          "price": 120800,
+          "price": 119200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33LBWLBSG"
         },
         "hachi": {
@@ -41708,7 +41704,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763359-866972"
         },
         "kaden": {
-          "price": 120800,
+          "price": 119200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3Y9ZSR0NS"
         },
         "hachi": {
@@ -41966,7 +41962,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 135000,
+          "price": 134300,
           "url": "https://www.morimori-kaitori.jp/category/0401002/product/324263"
         },
         "keitaigod": {
@@ -42028,7 +42024,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 135000,
+          "price": 134300,
           "url": "https://www.morimori-kaitori.jp/category/0401002/product/324252"
         },
         "keitaigod": {
@@ -42090,7 +42086,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 135000,
+          "price": 134300,
           "url": "https://www.morimori-kaitori.jp/category/0401002/product/324256"
         },
         "keitaigod": {
@@ -42152,7 +42148,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 135000,
+          "price": 134300,
           "url": "https://www.morimori-kaitori.jp/category/0401002/product/324259"
         },
         "keitaigod": {
@@ -43584,7 +43580,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763359-950705"
         },
         "kaden": {
-          "price": 141700,
+          "price": 148700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3I3DOQZYV"
         },
         "hachi": {
@@ -43756,7 +43752,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763359-953785"
         },
         "kaden": {
-          "price": 141700,
+          "price": 148700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33SSGPN40"
         },
         "hachi": {
@@ -45401,11 +45397,6 @@
         "kaumobile": {
           "price": 78500,
           "url": "https://kaumobile.jp/category/ipad/"
-        },
-        "kaden": {
-          "price": 82000,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3JGIFT0ZN",
-          "note": "Apple Store版の価格"
         },
         "daiwan": {
           "price": 88000,
@@ -52397,6 +52388,10 @@
           "price": 52000,
           "url": "https://kaumobile.jp/category/ipad/"
         },
+        "kaden": {
+          "price": 54000,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3JQNNNGSG"
+        },
         "onmyplan": {
           "price": 52000,
           "url": "https://onmyplan.jp/price/?cid=2&pid=p53"
@@ -52926,7 +52921,7 @@
           "url": "https://pocketmall.jp/huaz2/"
         },
         "kaden": {
-          "price": 68500,
+          "price": 69000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PQ3IKLQJ"
         },
         "hachi": {
@@ -53040,7 +53035,7 @@
           "url": "https://pocketmall.jp/huaz2/"
         },
         "kaden": {
-          "price": 68500,
+          "price": 69000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ACAB6YX9"
         },
         "hachi": {
@@ -53264,7 +53259,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1742176185-646313"
         },
         "kaden": {
-          "price": 67700,
+          "price": 68600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JQ66AS8E"
         },
         "hachi": {
@@ -59374,7 +59369,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1787889247-643962"
         },
         "kaden": {
-          "price": 162000,
+          "price": 161400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GW20IM0R"
         }
       }
@@ -59420,7 +59415,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1787889247-648949"
         },
         "kaden": {
-          "price": 193500,
+          "price": 194500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KXHNFWVO"
         }
       }
@@ -59462,7 +59457,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1787889247-656815"
         },
         "kaden": {
-          "price": 243000,
+          "price": 242500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z34T5JO91W"
         }
       }
@@ -59592,7 +59587,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-435883"
         },
         "kaden": {
-          "price": 336100,
+          "price": 329000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SOADKKDZ"
         }
       }
@@ -59642,7 +59637,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-433010"
         },
         "kaden": {
-          "price": 329500,
+          "price": 327500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UNJOATV7"
         }
       }
@@ -59688,7 +59683,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-441232"
         },
         "kaden": {
-          "price": 364200,
+          "price": 364100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NNFZTHBK"
         }
       }
@@ -59734,7 +59729,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-438196"
         },
         "kaden": {
-          "price": 364200,
+          "price": 364100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ENHG8DIF"
         }
       }
@@ -59760,7 +59755,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6753"
         },
         "morimori": {
-          "price": 374000,
+          "price": 373600,
           "url": "https://www.morimori-kaitori.jp/category/0204001/product/324049"
         },
         "quick": {
@@ -59806,7 +59801,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6754"
         },
         "morimori": {
-          "price": 374000,
+          "price": 373600,
           "url": "https://www.morimori-kaitori.jp/category/0204001/product/324046"
         },
         "quick": {
@@ -59972,7 +59967,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-460362"
         },
         "kaden": {
-          "price": 384800,
+          "price": 384400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KHCPTMJ8"
         }
       }
@@ -60072,7 +60067,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-508839"
         },
         "kaden": {
-          "price": 442300,
+          "price": 442100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TGJR44YD"
         }
       }
@@ -60144,7 +60139,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6756"
         },
         "morimori": {
-          "price": 526200,
+          "price": 526000,
           "url": "https://www.morimori-kaitori.jp/category/0204001/product/324078"
         },
         "quick": {
@@ -60168,7 +60163,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-513626"
         },
         "kaden": {
-          "price": 526200,
+          "price": 526100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31FFUUM38"
         }
       }
@@ -60218,7 +60213,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-511108"
         },
         "kaden": {
-          "price": 526200,
+          "price": 526100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FPESU8A0"
         }
       }
@@ -60290,7 +60285,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6740"
         },
         "morimori": {
-          "price": 569200,
+          "price": 568000,
           "url": "https://www.morimori-kaitori.jp/category/0204001/product/324081"
         },
         "quick": {
@@ -60310,7 +60305,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-517012"
         },
         "kaden": {
-          "price": 569200,
+          "price": 568400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JJQODPCG"
         }
       }
@@ -60925,7 +60920,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-539574"
         },
         "kaden": {
-          "price": 115500,
+          "price": 114500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3G1RBES9R"
         },
         "hachi": {
@@ -61315,7 +61310,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-022246"
         },
         "kaden": {
-          "price": 210300,
+          "price": 210000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IFXJI58U"
         },
         "hachi": {
@@ -61437,7 +61432,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-025073"
         },
         "kaden": {
-          "price": 210500,
+          "price": 209900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GHANVFWK"
         },
         "hachi": {
@@ -61492,7 +61487,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-027608"
         },
         "kaden": {
-          "price": 245500,
+          "price": 242500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WHT9UUI2"
         },
         "hachi": {
@@ -61551,7 +61546,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-032216"
         },
         "kaden": {
-          "price": 244000,
+          "price": 242000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZSYVTH9K"
         },
         "hachi": {
@@ -61606,7 +61601,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-029977"
         },
         "kaden": {
-          "price": 243500,
+          "price": 242000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TM4RXBIX"
         },
         "hachi": {
@@ -61661,7 +61656,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-034611"
         },
         "kaden": {
-          "price": 243800,
+          "price": 243500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OHCPDL53"
         },
         "hachi": {
@@ -61724,7 +61719,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-036858"
         },
         "kaden": {
-          "price": 215400,
+          "price": 215200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YVLHHZ5M"
         },
         "hachi": {
@@ -61787,7 +61782,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-104879"
         },
         "kaden": {
-          "price": 215900,
+          "price": 215300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YOBN9V4W"
         },
         "hachi": {
@@ -61854,7 +61849,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-039403"
         },
         "kaden": {
-          "price": 216300,
+          "price": 215700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UHGAK394"
         },
         "hachi": {
@@ -61917,7 +61912,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-335800"
         },
         "kaden": {
-          "price": 215200,
+          "price": 215100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3G7LRS38I"
         },
         "hachi": {
@@ -62220,7 +62215,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-418212"
         },
         "kaden": {
-          "price": 268500,
+          "price": 268000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WBLW0B7S"
         },
         "hachi": {
@@ -62283,7 +62278,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-423159"
         },
         "kaden": {
-          "price": 268200,
+          "price": 267200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z36MUIRPT9"
         },
         "hachi": {
@@ -62346,7 +62341,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-420657"
         },
         "kaden": {
-          "price": 268200,
+          "price": 267200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z379JZFF7U"
         },
         "hachi": {
@@ -62409,7 +62404,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-425964"
         },
         "kaden": {
-          "price": 268200,
+          "price": 267200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OX6WACJW"
         },
         "hachi": {
@@ -62472,7 +62467,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1760679354-268861"
         },
         "kaden": {
-          "price": 202800,
+          "price": 201700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z30DT6BA3K"
         }
       }
@@ -62530,7 +62525,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1760679354-266474"
         },
         "kaden": {
-          "price": 202800,
+          "price": 201700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VOH2ZFVC"
         }
       }
@@ -62584,7 +62579,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1760679354-273415"
         },
         "kaden": {
-          "price": 223400,
+          "price": 223200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WYPO2ETP"
         }
       }
@@ -62638,7 +62633,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1760679354-271017"
         },
         "kaden": {
-          "price": 223300,
+          "price": 223200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z35XBEQ0WV"
         }
       }
@@ -62900,7 +62895,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw0w3ja/"
         },
         "kaden": {
-          "price": 137200,
+          "price": 137400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EKEOQGKC"
         },
         "linxas": {
@@ -62970,7 +62965,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 138200,
+          "price": 135600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VSYUUBHU"
         },
         "linxas": {
@@ -63040,7 +63035,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 137600,
+          "price": 137800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z36J6YLH4B"
         },
         "linxas": {
@@ -63110,7 +63105,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 138200,
+          "price": 135600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PQTN4ZWX"
         },
         "linxas": {
@@ -63176,7 +63171,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw0x3ja/"
         },
         "kaden": {
-          "price": 152600,
+          "price": 152800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TS9L5WBO"
         },
         "linxas": {
@@ -63246,7 +63241,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 152600,
+          "price": 152800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CRAOZKXI"
         },
         "linxas": {
@@ -63312,7 +63307,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw103ja/"
         },
         "kaden": {
-          "price": 152200,
+          "price": 152400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BTI89M8T"
         },
         "linxas": {
@@ -63378,7 +63373,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mc6u4ja/"
         },
         "kaden": {
-          "price": 152800,
+          "price": 150600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33R45LJUQ"
         },
         "linxas": {
@@ -63424,7 +63419,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mc654ja/"
         },
         "kaden": {
-          "price": 170200,
+          "price": 170300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z38ASRFPXX"
         },
         "linxas": {
@@ -63566,7 +63561,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 170200,
+          "price": 170300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YLCWFPE3"
         },
         "linxas": {
@@ -63628,7 +63623,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw1g3ja/"
         },
         "kaden": {
-          "price": 150600,
+          "price": 150100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31YXOBGIQ"
         }
       }
@@ -63686,7 +63681,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 150300,
+          "price": 150100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KATMHZKH"
         }
       }
@@ -63798,7 +63793,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 150400,
+          "price": 150100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3I4RV2SDP"
         }
       }
@@ -63852,7 +63847,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw1h3ja/"
         },
         "kaden": {
-          "price": 165200,
+          "price": 165400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BZJ9DCBJ"
         }
       }
@@ -63906,7 +63901,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 166200,
+          "price": 162800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3F5BS8P9T"
         }
       }
@@ -63960,7 +63955,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw1k3ja/"
         },
         "kaden": {
-          "price": 165200,
+          "price": 165400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KEK73TLL"
         }
       }
@@ -64018,7 +64013,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 165300,
+          "price": 165600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WBDZZTFG"
         }
       }
@@ -64132,7 +64127,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mc6k4ja/"
         },
         "kaden": {
-          "price": 190100,
+          "price": 190200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EG3U2NRV"
         }
       }
@@ -64296,7 +64291,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 180100,
+          "price": 180200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31G4RKE1T"
         },
         "linxas": {
@@ -64342,7 +64337,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 180200,
+          "price": 180300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KVIUTNT1"
         },
         "linxas": {
@@ -64388,7 +64383,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2024/macbook-pro-2024-mw2x3ja/"
         },
         "kaden": {
-          "price": 195200,
+          "price": 195300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OQTNDZTJ"
         },
         "linxas": {
@@ -64438,7 +64433,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 192200,
+          "price": 195100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3O2SFWTGY"
         },
         "linxas": {
@@ -64476,7 +64471,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2024/macbook-pro-2024-mcx14ja/"
         },
         "kaden": {
-          "price": 221600,
+          "price": 221700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YUBWYMFD"
         },
         "daiwan": {
@@ -64510,7 +64505,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2024/macbook-pro-2024-mcx04ja/"
         },
         "kaden": {
-          "price": 220200,
+          "price": 220300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z393QWAUV0"
         },
         "linxas": {
@@ -64766,7 +64761,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2024/macbook-pro-2024-mx2k3ja/"
         },
         "kaden": {
-          "price": 355100,
+          "price": 355200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VD9SRILI"
         },
         "daiwan": {
@@ -64804,7 +64799,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2024/macbook-pro-2024-mx2t3ja/"
         },
         "kaden": {
-          "price": 270100,
+          "price": 270200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3D0QMJP6C"
         },
         "daiwan": {
@@ -64846,7 +64841,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 277000,
+          "price": 277100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AN4BAZV0"
         },
         "linxas": {
@@ -64888,7 +64883,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2024/macbook-pro-2024-mx2u3ja/"
         },
         "kaden": {
-          "price": 332700,
+          "price": 332800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IXGAK2LO"
         },
         "linxas": {
@@ -64930,7 +64925,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 300200,
+          "price": 300300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z38I6XB4K9"
         },
         "daiwan": {
@@ -65830,7 +65825,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 103200,
+          "price": 93200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MIA0NIPS"
         },
         "somurie": {
@@ -65888,7 +65883,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 130000,
+          "price": 117400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OT7HYZA8"
         }
       }
@@ -66456,7 +66451,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 133100,
+          "price": 126500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FXWTTOHN"
         },
         "linxas": {
@@ -66640,7 +66635,7 @@
           "url": "https://kaitori-rudeya.com/product/item/4567"
         },
         "morimori": {
-          "price": 132100,
+          "price": 105400,
           "url": "https://www.morimori-kaitori.jp/category/0204002/product/201547"
         },
         "keitaigod": {
@@ -66806,7 +66801,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 136100,
+          "price": 130200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EXGAPECR"
         },
         "linxas": {
@@ -67282,7 +67277,7 @@
           "url": "https://kaitori-rudeya.com/product/item/4570"
         },
         "morimori": {
-          "price": 160100,
+          "price": 127800,
           "url": "https://www.morimori-kaitori.jp/category/0204002/product/201561"
         },
         "keitaigod": {
@@ -67332,7 +67327,7 @@
           "url": "https://kaitori-rudeya.com/product/item/4572"
         },
         "morimori": {
-          "price": 160100,
+          "price": 142100,
           "url": "https://www.morimori-kaitori.jp/category/0204002/product/201560"
         },
         "keitaigod": {
@@ -67352,7 +67347,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2024/macbook-air-mxd13ja/"
         },
         "kaden": {
-          "price": 171100,
+          "price": 171200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BC66U3LW"
         },
         "linxas": {
@@ -67378,7 +67373,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 160100,
+          "price": 160000,
           "url": "https://www.morimori-kaitori.jp/category/0204002/product/201558"
         },
         "keitaigod": {
@@ -67398,7 +67393,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2024/macbook-air-mxd43ja/"
         },
         "kaden": {
-          "price": 171100,
+          "price": 171200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QSFLH8SU"
         },
         "linxas": {
@@ -67424,7 +67419,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 160100,
+          "price": 160000,
           "url": "https://www.morimori-kaitori.jp/category/0204002/product/201559"
         },
         "keitaigod": {
@@ -67590,7 +67585,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 130100,
+          "price": 130200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3LBGMCP4Z"
         },
         "linxas": {
@@ -67640,7 +67635,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2023/macbook-pro-apple-m3-mtl73ja-spacegary/"
         },
         "kaden": {
-          "price": 130200,
+          "price": 125100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3R36MCS9R"
         },
         "linxas": {
@@ -67829,7 +67824,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2023/macbook-pro-apple-m3-pro-mrx63ja-silver/"
         },
         "kaden": {
-          "price": 244700,
+          "price": 245600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UGQKJPTV"
         },
         "daiwan": {
@@ -67879,7 +67874,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 231500,
+          "price": 243000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VNIV6ED8"
         },
         "daiwan": {
@@ -68067,7 +68062,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2023/macbook-pro-apple-m3-max-mrx53ja-spaceblack/"
         },
         "kaden": {
-          "price": 314100,
+          "price": 314200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FZJ4SSJR"
         },
         "daiwan": {
@@ -68109,7 +68104,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2023/macbook-pro-apple-m3-pro-mrw43ja-silver/"
         },
         "kaden": {
-          "price": 210200,
+          "price": 210100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3P0OBP2WW"
         },
         "daiwan": {
@@ -68155,7 +68150,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2023/macbook-pro-apple-m3-pro-mrw13ja-spaceblack/"
         },
         "kaden": {
-          "price": 200700,
+          "price": 210100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IZD5MNPP"
         },
         "daiwan": {
@@ -68201,7 +68196,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 246000,
+          "price": 233700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PHLJFAMA"
         },
         "daiwan": {
@@ -68243,7 +68238,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2023/macbook-pro-apple-m3-pro-mrw23ja-spaceblack/"
         },
         "kaden": {
-          "price": 265000,
+          "price": 251800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NYLTHW0O"
         },
         "daiwan": {
@@ -68293,7 +68288,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 301700,
+          "price": 302500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AQA1EEIX"
         },
         "daiwan": {
@@ -68343,7 +68338,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 301700,
+          "price": 302500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GQLERLMJ"
         },
         "daiwan": {
@@ -68381,7 +68376,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2023/macbook-pro-apple-m3-max-muw73ja-silver/"
         },
         "kaden": {
-          "price": 315000,
+          "price": 302500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DCOEAGY2"
         },
         "daiwan": {
@@ -69007,7 +69002,7 @@
           "url": "https://kaitori-rudeya.com/product/item/1953"
         },
         "morimori": {
-          "price": 141200,
+          "price": 141100,
           "url": "https://www.morimori-kaitori.jp/category/0204001/product/154467"
         },
         "keitaigod": {
@@ -69127,7 +69122,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2023/macbook-pro-apple-m2-pro-32gb-1tb- mphg3ja/"
         },
         "kaden": {
-          "price": 303500,
+          "price": 288400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KJWW1UMM"
         },
         "linxas": {
@@ -69173,7 +69168,7 @@
           "url": "https://sakumoba.jp/mac/macbook-pro/macbook-pro-2023/macbook-pro-apple-m2-pro-16gb-512gb-mnwc3ja/"
         },
         "kaden": {
-          "price": 186000,
+          "price": 186100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NH60BSWB"
         },
         "linxas": {
@@ -69223,7 +69218,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 165000,
+          "price": 165100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VKLXLE4S"
         },
         "linxas": {
@@ -69291,7 +69286,7 @@
           "url": "https://kaitori-rudeya.com/product/item/1961"
         },
         "morimori": {
-          "price": 268400,
+          "price": 268300,
           "url": "https://www.morimori-kaitori.jp/category/0204001/product/154473"
         },
         "keitaigod": {
@@ -69315,7 +69310,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 274000,
+          "price": 274100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3K4PALDF4"
         },
         "linxas": {
@@ -69621,7 +69616,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 105000,
+          "price": 105500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3F4YI9ITQ"
         },
         "linxas": {
@@ -69717,7 +69712,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 103600,
+          "price": 104100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZPZ0KWFS"
         },
         "linxas": {
@@ -70215,7 +70210,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 140300,
+          "price": 140400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ERMFZH4O"
         },
         "linxas": {
@@ -70241,7 +70236,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 122100,
+          "price": 122000,
           "url": "https://www.morimori-kaitori.jp/category/0204002/product/176773"
         },
         "keitaigod": {
@@ -70261,7 +70256,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 140100,
+          "price": 140200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PIJMA2AK"
         },
         "linxas": {
@@ -70307,7 +70302,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 133100,
+          "price": 133200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FKT2FZ3Y"
         },
         "linxas": {
@@ -70333,7 +70328,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 140100,
+          "price": 140000,
           "url": "https://www.morimori-kaitori.jp/category/0204002/product/176772"
         },
         "keitaigod": {
@@ -70353,7 +70348,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 140300,
+          "price": 140400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MLPRUDEB"
         },
         "linxas": {
@@ -70471,7 +70466,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 130100,
+          "price": 130000,
           "url": "https://www.morimori-kaitori.jp/category/0204001/product/146677"
         },
         "keitaigod": {
@@ -70614,8 +70609,8 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1789700081-668835"
         },
         "kaden": {
-          "price": 58500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3BEDHDCDZ"
+          "price": 58100,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3JUBQADI4"
         },
         "hachi": {
           "price": 57000,
@@ -71702,8 +71697,8 @@
           "url": "https://kaumobile.jp/category/applewatch/"
         },
         "kaden": {
-          "price": 46100,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3XON7OY4O"
+          "price": 47000,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3VMIZPUNR"
         },
         "hachi": {
           "price": 46500,
@@ -71771,7 +71766,7 @@
           "url": "https://kaumobile.jp/category/applewatch/"
         },
         "kaden": {
-          "price": 46500,
+          "price": 45500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GE4L6JMF"
         },
         "mirai": {
@@ -71913,7 +71908,7 @@
           "url": "https://kaumobile.jp/category/applewatch/"
         },
         "kaden": {
-          "price": 46500,
+          "price": 45500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SGFTV7YC"
         },
         "hachi": {
@@ -72113,7 +72108,7 @@
           "note": "ネットワーク利用制限が「－」なら購入証明が必要"
         },
         "kaden": {
-          "price": 45500,
+          "price": 46000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3K7DZ1ZJD"
         }
       }
@@ -72161,10 +72156,6 @@
           "price": 67000,
           "url": "https://kaumobile.jp/category/applewatch/",
           "note": "ネットワーク利用制限が「－」なら購入証明が必要"
-        },
-        "kaden": {
-          "price": 72500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3VM5AGHR7"
         }
       }
     },
@@ -72209,8 +72200,8 @@
           "note": "ネットワーク利用制限が「－」なら購入証明が必要"
         },
         "kaden": {
-          "price": 68500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3WNV1UMUB"
+          "price": 58900,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3UK28C4MN"
         }
       }
     },
@@ -72255,8 +72246,8 @@
           "note": "ネットワーク利用制限が「－」なら購入証明が必要"
         },
         "kaden": {
-          "price": 68500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3GR3HE1FT"
+          "price": 58900,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3EZUK3PV7"
         }
       }
     },
@@ -72320,8 +72311,8 @@
           "url": "https://kaumobile.jp/category/applewatch/"
         },
         "kaden": {
-          "price": 51500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3JRDFIHUA"
+          "price": 51000,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z37VP8NXP2"
         },
         "hachi": {
           "price": 51500,
@@ -72389,8 +72380,8 @@
           "url": "https://kaumobile.jp/category/applewatch/"
         },
         "kaden": {
-          "price": 51500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3PLPNGSKZ"
+          "price": 50500,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3QSXRSAHB"
         },
         "hachi": {
           "price": 51500,
@@ -72458,8 +72449,8 @@
           "url": "https://kaumobile.jp/category/applewatch/"
         },
         "kaden": {
-          "price": 51500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3ORAL7EIH"
+          "price": 51000,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3RDNEQOFB"
         },
         "hachi": {
           "price": 51500,
@@ -72527,7 +72518,7 @@
           "url": "https://kaumobile.jp/category/applewatch/"
         },
         "kaden": {
-          "price": 51500,
+          "price": 52000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VZ4AKDLA"
         },
         "hachi": {
@@ -72606,7 +72597,7 @@
           "url": "https://www.1-chome.com/productDetail/1384/1952"
         },
         "morimori": {
-          "price": 50000,
+          "price": 47000,
           "url": "https://www.morimori-kaitori.jp/category/0303001/product/303797"
         },
         "keitaigod": {
@@ -72632,7 +72623,7 @@
         },
         "kaden": {
           "price": 64500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3IZZHF5HC"
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3WMGU5TWY"
         }
       }
     },
@@ -72681,7 +72672,7 @@
           "note": "ネットワーク利用制限が「－」なら購入証明が必要"
         },
         "kaden": {
-          "price": 50500,
+          "price": 51000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3Y7KO1Q7S"
         }
       }
@@ -72706,7 +72697,7 @@
           "url": "https://www.1-chome.com/productDetail/1384/1952"
         },
         "morimori": {
-          "price": 50000,
+          "price": 47000,
           "url": "https://www.morimori-kaitori.jp/category/0303001/product/303796"
         },
         "keitaigod": {
@@ -72779,10 +72770,6 @@
           "price": 67000,
           "url": "https://kaumobile.jp/category/applewatch/",
           "note": "ネットワーク利用制限が「－」なら購入証明が必要"
-        },
-        "kaden": {
-          "price": 75500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z31YS9AL8L"
         }
       }
     },
@@ -72829,10 +72816,6 @@
           "price": 69000,
           "url": "https://kaumobile.jp/category/applewatch/",
           "note": "ネットワーク利用制限が「－」なら購入証明が必要"
-        },
-        "kaden": {
-          "price": 75500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3QGDEJ0UV"
         }
       }
     },
@@ -72875,10 +72858,6 @@
           "price": 69000,
           "url": "https://kaumobile.jp/category/applewatch/",
           "note": "ネットワーク利用制限が「－」なら購入証明が必要"
-        },
-        "kaden": {
-          "price": 75500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3CAXFGNRK"
         }
       }
     },
@@ -73190,7 +73169,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1757736500-856118"
         },
         "kaden": {
-          "price": 33100,
+          "price": 34500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QFZ65WXT"
         }
       }
@@ -73259,8 +73238,8 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1757736500-861634"
         },
         "kaden": {
-          "price": 33500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3STBVCCNF"
+          "price": 34500,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3IY8IKZWE"
         }
       }
     },
@@ -73428,7 +73407,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1757736500-901475"
         },
         "kaden": {
-          "price": 37700,
+          "price": 38200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UV8A6C8E"
         },
         "hachi": {
@@ -73505,7 +73484,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1757736500-906303"
         },
         "kaden": {
-          "price": 37700,
+          "price": 38700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ALWTNTLX"
         },
         "hachi": {
@@ -74290,7 +74269,7 @@
           "note": "ネットワーク利用制限が「－」なら購入証明が必要"
         },
         "kaden": {
-          "price": 65500,
+          "price": 65400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GKVZOD4Z"
         }
       }
@@ -74364,8 +74343,8 @@
           "url": "https://kaumobile.jp/category/applewatch/"
         },
         "kaden": {
-          "price": 23500,
-          "url": "https://www.kaden-ichiba.com/item/detail/Z3PXKVZWK2"
+          "price": 21400,
+          "url": "https://www.kaden-ichiba.com/item/detail/Z3106EO93X"
         },
         "mirai": {
           "price": 18000,
@@ -74792,7 +74771,7 @@
           "url": "https://kaumobile.jp/category/airpods/"
         },
         "kaden": {
-          "price": 28000,
+          "price": 27800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QOBMQDLH"
         },
         "guild": {
@@ -75089,7 +75068,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 16500,
+          "price": 16000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XI7HEZA7"
         },
         "mirai": {
@@ -76066,7 +76045,7 @@
           "url": "https://kaumobile.jp/category/airpods/"
         },
         "kaden": {
-          "price": 55500,
+          "price": 53200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WQVJADNB"
         },
         "linxas": {
@@ -77960,7 +77939,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 143000,
+          "price": 144000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3X6Y4GAQT"
         },
         "hachi": {
@@ -78138,7 +78117,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 144000,
+          "price": 143000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33FGPJAIR"
         },
         "hachi": {
@@ -78405,7 +78384,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 169000,
+          "price": 170000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31IPKHYED"
         },
         "hachi": {
@@ -78583,7 +78562,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 169000,
+          "price": 170000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZSXXZF9U"
         },
         "hachi": {
@@ -78664,7 +78643,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 210000,
+          "price": 208000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z355J8RHA5"
         },
         "linxas": {
@@ -78883,7 +78862,7 @@
           "url": "https://kaumobile.jp/category/simfree/"
         },
         "kaden": {
-          "price": 223000,
+          "price": 211900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z34ROHTBYK"
         },
         "linxas": {
@@ -80672,7 +80651,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 72000,
+          "price": 70000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HHKO58IN"
         },
         "daiwan": {
@@ -80767,7 +80746,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 72200,
+          "price": 70000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z37HGXJWIB"
         },
         "daiwan": {
@@ -80862,7 +80841,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 74000,
+          "price": 70000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CY4ECNZM"
         },
         "daiwan": {
@@ -80957,7 +80936,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 74000,
+          "price": 70000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UKBWRQML"
         },
         "daiwan": {
@@ -81052,7 +81031,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 92000,
+          "price": 86200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BYSDHDFT"
         },
         "daiwan": {
@@ -81147,7 +81126,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 92000,
+          "price": 86200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3V9UPYLCL"
         },
         "daiwan": {
@@ -81242,7 +81221,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 92000,
+          "price": 86200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3RQOFRGOK"
         },
         "daiwan": {
@@ -81337,7 +81316,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 90000,
+          "price": 86500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WR205QUP"
         },
         "daiwan": {
@@ -81737,7 +81716,7 @@
           "url": "https://kaitori-homura.com/products/2712"
         },
         "morimori": {
-          "price": 85000,
+          "price": 80100,
           "url": "https://www.morimori-kaitori.jp/category/0304001/product/265630"
         },
         "keitaigod": {
@@ -82036,7 +82015,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 118200,
+          "price": 115000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SKA2TRB5"
         },
         "linxas": {
@@ -82103,7 +82082,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 118200,
+          "price": 115000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ECAZ9KWG"
         },
         "linxas": {
@@ -82170,7 +82149,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 118200,
+          "price": 115000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DLPPEAZ9"
         },
         "linxas": {
@@ -82237,7 +82216,7 @@
           "note": "購入の証明が必要"
         },
         "kaden": {
-          "price": 118200,
+          "price": 115000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MFOHCMG8"
         },
         "linxas": {
@@ -95884,7 +95863,7 @@
           "url": "https://www.1-chome.com/productDetail/1489/2134"
         },
         "morimori": {
-          "price": 65000,
+          "price": 63100,
           "url": "https://www.morimori-kaitori.jp/category/0304012/product/338177"
         },
         "keitaigod": {
@@ -95912,7 +95891,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 65000,
+          "price": 63000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3J6JZYD0E"
         }
       }
@@ -96000,7 +95979,7 @@
           "url": "https://www.1-chome.com/productDetail/1489/2134"
         },
         "morimori": {
-          "price": 65000,
+          "price": 63100,
           "url": "https://www.morimori-kaitori.jp/category/0304012/product/338179"
         },
         "keitaigod": {
@@ -96028,7 +96007,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 65000,
+          "price": 63000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OBLHE72U"
         }
       }
@@ -96496,7 +96475,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 52200,
+          "price": 36000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CX9YTGYI"
         },
         "linxas": {
@@ -96562,7 +96541,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 52200,
+          "price": 37200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YQ0VPMW1"
         },
         "linxas": {
@@ -96628,7 +96607,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 52200,
+          "price": 37200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FTOHMBOX"
         },
         "linxas": {
@@ -96694,7 +96673,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 52200,
+          "price": 37200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3D1TUGFQN"
         },
         "linxas": {
@@ -108980,7 +108959,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 17100,
+          "price": 17600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KE7EXWWN"
         },
         "mirai": {
@@ -109218,7 +109197,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 6000,
+          "price": 5900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JKOFJKK3",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109294,7 +109273,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 6600,
+          "price": 6500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3B2KARMYT",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109379,7 +109358,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 9700,
+          "price": 9500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UHIHGDIW",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109460,7 +109439,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 13200,
+          "price": 12000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31HIWCGUN",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109541,7 +109520,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 6500,
+          "price": 6000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ER6AOLKF",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109622,7 +109601,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 6000,
+          "price": 5900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ORJBWDLF",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109698,7 +109677,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 19200,
+          "price": 17500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z34G7TBE7V",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109748,7 +109727,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 17200,
+          "price": 17000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DOEN0T1M",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109803,7 +109782,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 19200,
+          "price": 19400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3L68M5VTH",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109880,7 +109859,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 17700,
+          "price": 17500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3X4TSFKKB",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109957,7 +109936,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 18200,
+          "price": 17900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WPSWXVKU",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110033,7 +110012,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 15700,
+          "price": 14900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QVJSRQRM",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110105,7 +110084,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 8300,
+          "price": 8200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UZOH65IC",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110176,7 +110155,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 13700,
+          "price": 13600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3B4JQMZTM",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110252,7 +110231,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 22900,
+          "price": 22200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3RZGC2RET",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110333,7 +110312,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 14200,
+          "price": 13600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3F3QF9CDS",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110409,7 +110388,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 9800,
+          "price": 9600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3N0V3ECRF",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110485,7 +110464,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 9700,
+          "price": 9400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HDHOIO9G",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110642,7 +110621,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 10100,
+          "price": 10300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VW8CBEVD",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110870,7 +110849,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 13800,
+          "price": 14000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YXRM7R6M",
           "note": "正規代理店の購入証明が必要"
         },
@@ -110942,7 +110921,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 9100,
+          "price": 8600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HRNSFUHI",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111005,7 +110984,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 8400,
+          "price": 8200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3E1OV1GIG",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111072,7 +111051,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 11700,
+          "price": 12000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3J7POPZXU",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111152,7 +111131,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 14400,
+          "price": 14800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NNVZEQ9M",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111237,7 +111216,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 38700,
+          "price": 40000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BKCMMZGS",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111318,7 +111297,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 9100,
+          "price": 9200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3C31CYNJ9",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111461,7 +111440,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3941"
         },
         "kaden": {
-          "price": 15600,
+          "price": 15500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TODCE4CC",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111533,7 +111512,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 11600,
+          "price": 11700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PVGAMPTB",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111604,7 +111583,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3942"
         },
         "kaden": {
-          "price": 8700,
+          "price": 8800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CJLYEAUG",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111680,7 +111659,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 24100,
+          "price": 24600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HPR8QGQA",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111738,7 +111717,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3949"
         },
         "kaden": {
-          "price": 18100,
+          "price": 18600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CICXCCE2",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111789,7 +111768,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3948"
         },
         "kaden": {
-          "price": 10300,
+          "price": 9800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ARQXVSVD",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111840,7 +111819,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 36500,
+          "price": 38300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TKOCXIOW",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111886,7 +111865,7 @@
           "url": "https://tobansyoji.co.jp/product/%e3%80%90s10b%e3%80%91pokemon-go/"
         },
         "kaden": {
-          "price": 18600,
+          "price": 18800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZSE1YFKB",
           "note": "正規代理店の購入証明が必要"
         },
@@ -111945,7 +111924,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3979"
         },
         "kaden": {
-          "price": 10100,
+          "price": 11100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TQIXPQT9",
           "note": "正規代理店の購入証明が必要"
         },
@@ -112056,7 +112035,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 4000,
+          "price": 4200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z34H8YVYQB",
           "note": "正規代理店の購入証明が必要"
         },
@@ -112210,7 +112189,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 27200,
+          "price": 25900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DKSSSDKJ",
           "note": "正規代理店の購入証明が必要"
         },
@@ -112379,7 +112358,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3980"
         },
         "kaden": {
-          "price": 79600,
+          "price": 83500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3RQYALNLM",
           "note": "正規代理店の購入証明が必要"
         },
@@ -112421,7 +112400,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3945"
         },
         "kaden": {
-          "price": 79600,
+          "price": 83500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z35SGCB4IP",
           "note": "正規代理店の購入証明が必要"
         },
@@ -112471,7 +112450,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3974"
         },
         "kaden": {
-          "price": 10600,
+          "price": 11000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AVENJAFM",
           "note": "正規代理店の購入証明が必要"
         },
@@ -112741,7 +112720,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3972"
         },
         "kaden": {
-          "price": 4600,
+          "price": 5000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IGF5OI8F",
           "note": "正規代理店の購入証明が必要"
         },
@@ -113018,7 +112997,7 @@
           "url": "https://tobansyoji.co.jp/product/%e3%80%90sm12a%e3%80%91%e3%82%bf%e3%83%83%e3%82%b0%e3%82%aa%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%bf%e3%83%bc%e3%82%ba/"
         },
         "kaden": {
-          "price": 179000,
+          "price": 176000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HJ6KY6MX",
           "note": "正規代理店の購入証明が必要"
         },
@@ -113579,7 +113558,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 8900,
+          "price": 9000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XWDWNK0J"
         },
         "guild": {
@@ -113740,7 +113719,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 8900,
+          "price": 8800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DEINUOEI",
           "note": "正規代理店の購入証明が必要"
         },
@@ -113802,7 +113781,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 8000,
+          "price": 7700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OI6VXYGQ",
           "note": "正規代理店の購入証明が必要"
         },
@@ -113860,7 +113839,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 7500,
+          "price": 7300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3R6EXZFWP",
           "note": "正規代理店の購入証明が必要"
         },
@@ -116453,7 +116432,7 @@
           "url": "https://www.morimori-kaitori.jp/category/2403/product/318759"
         },
         "kaden": {
-          "price": 6800,
+          "price": 6700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PAQHBQNC"
         },
         "mirai": {
@@ -116685,7 +116664,7 @@
           "url": "https://www.morimori-kaitori.jp/category/2403/product/318663"
         },
         "kaden": {
-          "price": 10300,
+          "price": 11300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NCT0XO5L"
         },
         "mirai": {
@@ -117106,7 +117085,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4400"
         },
         "kaden": {
-          "price": 17100,
+          "price": 17300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OLCNAYMW"
         },
         "mirai": {
@@ -117230,7 +117209,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4239"
         },
         "kaden": {
-          "price": 11400,
+          "price": 12000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GGPCGNKL"
         },
         "guild": {
@@ -117354,7 +117333,7 @@
           "url": "https://www.morimori-kaitori.jp/category/2403/product/194350"
         },
         "kaden": {
-          "price": 18000,
+          "price": 17700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z34LE9SFDC"
         },
         "guild": {
@@ -117418,7 +117397,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4050"
         },
         "kaden": {
-          "price": 39100,
+          "price": 39000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WPPS36OB"
         },
         "guild": {
@@ -117473,7 +117452,7 @@
           "url": "https://www.morimori-kaitori.jp/category/2403/product/190766"
         },
         "kaden": {
-          "price": 15100,
+          "price": 14700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DMIQLNIV"
         },
         "guild": {
@@ -117524,7 +117503,7 @@
           "url": "https://www.morimori-kaitori.jp/category/2403/product/190767"
         },
         "kaden": {
-          "price": 15600,
+          "price": 14700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3B7AG0MLH"
         },
         "bluerocket": {
@@ -117571,7 +117550,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4223"
         },
         "kaden": {
-          "price": 17800,
+          "price": 16200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z35FDELX3Z"
         },
         "mirai": {
@@ -117622,7 +117601,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4221"
         },
         "kaden": {
-          "price": 29400,
+          "price": 29000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3S11BMCMR"
         },
         "mirai": {
@@ -118048,7 +118027,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6826"
         },
         "morimori": {
-          "price": 5000,
+          "price": 5550,
           "url": "https://www.morimori-kaitori.jp/category/2404/product/339015"
         },
         "kaden": {
@@ -120968,6 +120947,10 @@
         "torecabank": {
           "price": 310000,
           "url": "https://store.torecabank.com/mail_buy_list"
+        },
+        "torecabank_store": {
+          "price": 310000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 305000,
@@ -125676,10 +125659,6 @@
         "shinsoku": {
           "price": 65400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 68000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 68000,
@@ -134557,10 +134536,6 @@
           "price": 10400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 11000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 11000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -136872,10 +136847,6 @@
           "price": 6000,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
-        "torecabank_store": {
-          "price": 6000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 5500,
           "url": "https://torecaclub.com/pokemon/cards/psa10/011-025-S8A-P-B/"
@@ -137246,6 +137217,10 @@
         "lounge": {
           "price": 5300,
           "url": "https://kaitori.toreca-lounge.com/product/5YEBe0NrrI6mJspD8ClvFw"
+        },
+        "torecabank": {
+          "price": 5800,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 5800,
@@ -141135,6 +141110,10 @@
           "price": 23200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 28500,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 28500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -143638,7 +143617,12 @@
         "origin": "https://store.torecabank.com/uploads/product_master/1791093391_4310197127551390e614.jpg",
         "source": "トレカバンク"
       },
-      "prices": {}
+      "prices": {
+        "torecabank_store": {
+          "price": 34500,
+          "url": "https://store.torecabank.com/kaitori_list"
+        }
+      }
     },
     {
       "jan": "psa-bdeb3160f1",
@@ -148877,7 +148861,12 @@
         "origin": "https://img.torecabank.dev/uploads/product_master/1784631098_cf10828d0bb4a53cf3b4.jpg",
         "source": "トレカバンク"
       },
-      "prices": {}
+      "prices": {
+        "torecabank_store": {
+          "price": 134000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        }
+      }
     },
     {
       "jan": "psa-f60fa745f0",
@@ -149385,7 +149374,12 @@
         "origin": "https://store.torecabank.com/uploads/product_master/1784533948_d1fbf428cbc89ec1b052.jpg",
         "source": "トレカバンク"
       },
-      "prices": {}
+      "prices": {
+        "torecabank_store": {
+          "price": 161000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        }
+      }
     },
     {
       "jan": "psa-b55d3e49c5",
@@ -164153,7 +164147,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 6900,
+          "price": 7000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3M8W3TFPX"
         },
         "mirai": {
@@ -164595,7 +164589,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 5100,
+          "price": 5300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JUYQ7WEB"
         },
         "mirai": {
@@ -165562,7 +165556,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 3800,
+          "price": 4000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EEOR43KM"
         },
         "tojo": {
@@ -166091,7 +166085,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 4100,
+          "price": 4200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3W3GW5IZD"
         },
         "mirai": {
@@ -166389,7 +166383,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 6400,
+          "price": 6000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WVRGMZUV"
         },
         "mirai": {
@@ -166736,7 +166730,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 5400,
+          "price": 5200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z340THCYMY"
         },
         "mirai": {
@@ -166839,7 +166833,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 4200,
+          "price": 4600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZJKQDA4Z"
         }
       }
@@ -166984,7 +166978,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 4000,
+          "price": 4200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z37M0MJTCX"
         },
         "mirai": {
@@ -167042,7 +167036,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 4300,
+          "price": 4000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IVQJRGDR"
         },
         "mirai": {
@@ -167253,7 +167247,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 6400,
+          "price": 6600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XKFKCNDY"
         },
         "mirai": {
@@ -167403,7 +167397,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 4300,
+          "price": 4500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3DVZRDXNA"
         },
         "mirai": {
@@ -167491,7 +167485,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 4000,
+          "price": 4100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YGPB36U7"
         },
         "mobax": {
@@ -167968,7 +167962,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 4400,
+          "price": 4000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IX9SAZRX"
         },
         "mirai": {
@@ -168055,7 +168049,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=game&nowpage=3"
         },
         "kaden": {
-          "price": 4500,
+          "price": 4700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZIGNNABN"
         },
         "mirai": {
@@ -168231,7 +168225,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 2400,
+          "price": 2200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z35QJFCBB3"
         },
         "mobax": {
@@ -168641,7 +168635,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/149807"
         },
         "kaden": {
-          "price": 3900,
+          "price": 4000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EHM9CMO1"
         }
       }
@@ -168671,7 +168665,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/892"
         },
         "kaden": {
-          "price": 3700,
+          "price": 3800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AIP6IM9R"
         }
       }
@@ -168708,7 +168702,7 @@
           "url": "https://www.keitairakuen.com/product/nintendo-switch-%e3%83%97%e3%83%aa%e3%83%b3%e3%82%bb%e3%82%b9%e3%83%94%e3%83%bc%e3%83%81-showtime%ef%bc%81/"
         },
         "kaden": {
-          "price": 3500,
+          "price": 3400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EZVGJEY7"
         }
       }
@@ -169294,7 +169288,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/179685"
         },
         "kaden": {
-          "price": 2800,
+          "price": 2700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BIWN0MQE"
         }
       }
@@ -170927,7 +170921,7 @@
           "url": "https://kaumobile.jp/category/game/"
         },
         "kaden": {
-          "price": 11000,
+          "price": 10800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IBRL67UU"
         },
         "mirai": {
@@ -171183,7 +171177,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1662781186-541855"
         },
         "kaden": {
-          "price": 110100,
+          "price": 110200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3T1TVP4JM"
         }
       }
@@ -171216,7 +171210,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1662781186-580386"
         },
         "kaden": {
-          "price": 109000,
+          "price": 109300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XO5N1S9N"
         }
       }
@@ -171279,7 +171273,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0503003/product/68545"
         },
         "kaden": {
-          "price": 61000,
+          "price": 61100,
           "url": "https://www.kaden-ichiba.com/item/detail/b4155ce7be"
         }
       }
@@ -171300,7 +171294,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0503003/product/68546"
         },
         "kaden": {
-          "price": 61000,
+          "price": 61100,
           "url": "https://www.kaden-ichiba.com/item/detail/b4155ce7be"
         }
       }
@@ -171321,7 +171315,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0503003/product/68547"
         },
         "kaden": {
-          "price": 61000,
+          "price": 61100,
           "url": "https://www.kaden-ichiba.com/item/detail/b4155ce7be"
         }
       }
@@ -171342,7 +171336,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0503003/product/1783"
         },
         "kaden": {
-          "price": 44100,
+          "price": 46600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3M91CUSNP"
         }
       }
@@ -171375,7 +171369,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1730509261-595140"
         },
         "kaden": {
-          "price": 89800,
+          "price": 89900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3K8JBZWJG"
         }
       }
@@ -171408,7 +171402,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1730509261-597947"
         },
         "kaden": {
-          "price": 90500,
+          "price": 90600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GKV4V1QG"
         }
       }
@@ -171441,7 +171435,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1730509261-592383"
         },
         "kaden": {
-          "price": 62200,
+          "price": 62300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HOZFIGVL"
         }
       }
@@ -171525,7 +171519,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0503004/product/180528"
         },
         "kaden": {
-          "price": 48900,
+          "price": 48600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EWXRO0NM"
         }
       }
@@ -171674,7 +171668,7 @@
           "url": "https://www.keitairakuen.com/product/canon-powershot-g7-x-mark-iii-30th-anniversary-edition/"
         },
         "kaden": {
-          "price": 197600,
+          "price": 195100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z323D3QCFS"
         },
         "hachi": {
@@ -171707,7 +171701,7 @@
           "url": "https://tobansyoji.co.jp/product/canon-powershot-g7-x-markii/"
         },
         "kaden": {
-          "price": 169300,
+          "price": 169200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z30ZKPTM0K"
         }
       }
@@ -171744,7 +171738,7 @@
           "url": "https://hachiden.com/product.html?id=151"
         },
         "guild": {
-          "price": 74000,
+          "price": 73800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549292119008"
         },
         "somurie": {
@@ -171927,7 +171921,7 @@
           "url": "https://www.keitairakuen.com/product/pentax-wg-90-%e3%83%96%e3%83%a9%e3%83%83%e3%82%af/"
         },
         "kaden": {
-          "price": 38800,
+          "price": 36900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FH0AZPXT"
         }
       }
@@ -171957,7 +171951,7 @@
           "url": "https://www.keitairakuen.com/product/pentax-wg-90-%e3%83%96%e3%83%ab%e3%83%bc/"
         },
         "kaden": {
-          "price": 39200,
+          "price": 39300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GXFY4IPJ"
         }
       }
