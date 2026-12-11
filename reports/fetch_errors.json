@@ -1,15 +1,5 @@
 [
   {
-    "time": "2026-11-11T19:13:53+09:00",
-    "shop": "トレカクラブ",
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://torecaclub.com/pokemon/psa10/?page=5"
-  },
-  {
-    "time": "2026-11-11T19:28:49+09:00",
-    "shop": "トレカクラブ",
-    "error": "HTTPError: 404 Client Error: Not Found for url: https://torecaclub.com/pokemon/psa10/?page=5"
-  },
-  {
     "time": "2026-11-11T19:43:51+09:00",
     "shop": "トレカクラブ",
     "error": "HTTPError: 404 Client Error: Not Found for url: https://torecaclub.com/pokemon/psa10/?page=5"
@@ -19476,6 +19466,31 @@
   },
   {
     "time": "2026-12-11T19:13:47+09:00",
+    "shop": "ゴールデンホビー",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-12-11T19:28:52+09:00",
+    "shop": "ダイワンテレコム",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-12-11T19:28:52+09:00",
+    "shop": "買取北斎",
+    "error": "AttributeError: 'NoneType' object has no attribute 'get_text'"
+  },
+  {
+    "time": "2026-12-11T19:28:52+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-11T19:28:52+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-11T19:28:52+09:00",
     "shop": "ゴールデンホビー",
     "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
   }
