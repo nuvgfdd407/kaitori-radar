@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:43:55+09:00",
+  "updated_at": "2026-12-11T15:58:56+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-11T15:58:56+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-11T15:58:56+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-11T15:58:56+09:00"
     },
     {
       "id": "guild",
@@ -416,7 +419,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt3i00ts01r410jg3yvk"
         },
         "guild": {
-          "price": 55000,
+          "price": 55100,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370553024"
         },
         "mobax": {
@@ -1642,7 +1645,7 @@
           "url": "https://kaitori-rudeya.com/product/item/3338"
         },
         "morimori": {
-          "price": 45900,
+          "price": 46000,
           "url": "https://www.morimori-kaitori.jp/category/0104001/product/154133"
         },
         "keitaigod": {
@@ -1721,7 +1724,7 @@
           "url": "https://kaitori-rudeya.com/product/item/3681"
         },
         "morimori": {
-          "price": 45900,
+          "price": 46400,
           "url": "https://www.morimori-kaitori.jp/category/0104001/product/186418"
         },
         "keitaigod": {
@@ -1807,7 +1810,7 @@
           "url": "https://kaitori-rudeya.com/product/item/1782"
         },
         "morimori": {
-          "price": 41500,
+          "price": 41700,
           "url": "https://www.morimori-kaitori.jp/category/0104001/product/154048"
         },
         "keitaigod": {
@@ -2317,7 +2320,7 @@
           "url": "https://kaitori-rudeya.com/product/item/9"
         },
         "morimori": {
-          "price": 28700,
+          "price": 28900,
           "url": "https://www.morimori-kaitori.jp/category/0104001/product/279"
         },
         "guest": {
@@ -2611,7 +2614,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6"
         },
         "morimori": {
-          "price": 28700,
+          "price": 28900,
           "url": "https://www.morimori-kaitori.jp/category/0104001/product/281"
         },
         "guest": {
@@ -3114,7 +3117,7 @@
           "url": "https://kaitori-rudeya.com/product/item/3848"
         },
         "morimori": {
-          "price": 131000,
+          "price": 132000,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/189440"
         },
         "keitaigod": {
@@ -3418,7 +3421,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6511"
         },
         "morimori": {
-          "price": 246500,
+          "price": 248100,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/307430"
         },
         "panda": {
@@ -3510,7 +3513,7 @@
           "url": "https://kaitori-rudeya.com/product/item/4845"
         },
         "morimori": {
-          "price": 246500,
+          "price": 248100,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/278515"
         },
         "guest": {
@@ -3601,7 +3604,7 @@
           "url": "https://kaitori-rudeya.com/product/item/3850"
         },
         "morimori": {
-          "price": 132700,
+          "price": 133200,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/189442"
         },
         "keitaigod": {
@@ -5269,7 +5272,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/03"
         },
         "ichome": {
-          "price": 129800,
+          "price": 130000,
           "url": "https://www.1-chome.com/wineDetail/1191/1191"
         },
         "toban": {
@@ -5397,7 +5400,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/03"
         },
         "ichome": {
-          "price": 120800,
+          "price": 121000,
           "url": "https://www.1-chome.com/wineDetail/6021/6021"
         },
         "toban": {
@@ -5479,7 +5482,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/03"
         },
         "ichome": {
-          "price": 90300,
+          "price": 90500,
           "url": "https://www.1-chome.com/wineDetail/5271/5271"
         },
         "toban": {
@@ -5561,7 +5564,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/03"
         },
         "ichome": {
-          "price": 90300,
+          "price": 90500,
           "url": "https://www.1-chome.com/wineDetail/6020/6020"
         },
         "toban": {
@@ -5721,7 +5724,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/03"
         },
         "ichome": {
-          "price": 82800,
+          "price": 83000,
           "url": "https://www.1-chome.com/wineDetail/6284/6284"
         },
         "toban": {
@@ -33565,7 +33568,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6389"
         },
         "morimori": {
-          "price": 163800,
+          "price": 164800,
           "url": "https://www.morimori-kaitori.jp/category/0401001/product/304179"
         },
         "keitaigod": {
@@ -33675,7 +33678,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6388"
         },
         "morimori": {
-          "price": 169700,
+          "price": 170500,
           "url": "https://www.morimori-kaitori.jp/category/0401001/product/304178"
         },
         "keitaigod": {
@@ -39125,7 +39128,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 75500,
+          "price": 75400,
           "url": "https://www.morimori-kaitori.jp/category/0401001/product/154030"
         },
         "guest": {
@@ -41353,7 +41356,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6708"
         },
         "morimori": {
-          "price": 119200,
+          "price": 117800,
           "url": "https://www.morimori-kaitori.jp/category/0401002/product/324249"
         },
         "keitaigod": {
@@ -68419,7 +68422,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 134600,
+          "price": 134500,
           "url": "https://www.morimori-kaitori.jp/category/0202001/product/190802"
         },
         "quick": {
@@ -68663,7 +68666,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 114700,
+          "price": 114600,
           "url": "https://www.morimori-kaitori.jp/category/0202001/product/190810"
         },
         "quick": {
@@ -68715,7 +68718,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 99600,
+          "price": 99500,
           "url": "https://www.morimori-kaitori.jp/category/0202001/product/190808"
         },
         "quick": {
@@ -74799,7 +74802,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7473"
         },
         "morimori": {
-          "price": 18800,
+          "price": 18700,
           "url": "https://www.morimori-kaitori.jp/category/0602001/product/344344"
         },
         "keitaigod": {
@@ -76396,7 +76399,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5370"
         },
         "guest": {
-          "price": 105200,
+          "price": 105700,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -76485,7 +76488,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5370"
         },
         "guest": {
-          "price": 107200,
+          "price": 107700,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -76574,7 +76577,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5370"
         },
         "guest": {
-          "price": 103200,
+          "price": 105700,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -76663,7 +76666,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5370"
         },
         "guest": {
-          "price": 103200,
+          "price": 105700,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -76752,7 +76755,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5371"
         },
         "guest": {
-          "price": 123400,
+          "price": 122200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -76841,7 +76844,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5371"
         },
         "guest": {
-          "price": 123400,
+          "price": 124200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -76930,7 +76933,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5371"
         },
         "guest": {
-          "price": 121400,
+          "price": 122200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -77019,7 +77022,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5371"
         },
         "guest": {
-          "price": 121400,
+          "price": 122200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -77108,7 +77111,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5372"
         },
         "guest": {
-          "price": 131700,
+          "price": 134200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -77197,7 +77200,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5372"
         },
         "guest": {
-          "price": 132700,
+          "price": 134200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -77286,7 +77289,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5372"
         },
         "guest": {
-          "price": 132700,
+          "price": 134200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -77375,7 +77378,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5372"
         },
         "guest": {
-          "price": 132700,
+          "price": 134200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -77464,7 +77467,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5373"
         },
         "guest": {
-          "price": 154400,
+          "price": 153200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -77553,7 +77556,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5373"
         },
         "guest": {
-          "price": 153400,
+          "price": 152200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -77642,7 +77645,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5373"
         },
         "guest": {
-          "price": 154400,
+          "price": 153200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -77731,7 +77734,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5373"
         },
         "guest": {
-          "price": 154400,
+          "price": 154700,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -78662,7 +78665,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0304001/product/344289"
         },
         "guest": {
-          "price": 204200,
+          "price": 205200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -78739,7 +78742,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0304001/product/344288"
         },
         "guest": {
-          "price": 205200,
+          "price": 206200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -96425,7 +96428,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4661"
         },
         "guest": {
-          "price": 52500,
+          "price": 42200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -96491,7 +96494,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4661"
         },
         "guest": {
-          "price": 52500,
+          "price": 42200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -96557,7 +96560,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4661"
         },
         "guest": {
-          "price": 52500,
+          "price": 42200,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -96623,7 +96626,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4661"
         },
         "guest": {
-          "price": 41000,
+          "price": 30700,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -97175,7 +97178,7 @@
           "url": "https://www.1-chome.com/productDetail/1232/1495"
         },
         "morimori": {
-          "price": 17000,
+          "price": 17400,
           "url": "https://www.morimori-kaitori.jp/category/0304012/product/303931"
         },
         "keitaigod": {
@@ -97253,7 +97256,7 @@
           "url": "https://www.1-chome.com/productDetail/1232/1495"
         },
         "morimori": {
-          "price": 17000,
+          "price": 18100,
           "url": "https://www.morimori-kaitori.jp/category/0304012/product/303930"
         },
         "keitaigod": {
@@ -97331,7 +97334,7 @@
           "url": "https://www.1-chome.com/productDetail/1232/1495"
         },
         "morimori": {
-          "price": 17000,
+          "price": 17800,
           "url": "https://www.morimori-kaitori.jp/category/0304012/product/303932"
         },
         "keitaigod": {
@@ -99229,7 +99232,7 @@
       },
       "prices": {
         "guest": {
-          "price": 160500,
+          "price": 155500,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "amemoba": {
@@ -99259,7 +99262,7 @@
       },
       "prices": {
         "guest": {
-          "price": 160500,
+          "price": 155500,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "amemoba": {
@@ -99289,7 +99292,7 @@
       },
       "prices": {
         "guest": {
-          "price": 160500,
+          "price": 155500,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "amemoba": {
@@ -103688,7 +103691,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4784"
         },
         "guest": {
-          "price": 54700,
+          "price": 55300,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -103770,7 +103773,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4784"
         },
         "guest": {
-          "price": 54700,
+          "price": 55300,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -103852,7 +103855,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4784"
         },
         "guest": {
-          "price": 54700,
+          "price": 55300,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -103934,7 +103937,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4784"
         },
         "guest": {
-          "price": 54700,
+          "price": 55300,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -104016,7 +104019,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4784"
         },
         "guest": {
-          "price": 54700,
+          "price": 55300,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -104098,7 +104101,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4784"
         },
         "guest": {
-          "price": 54700,
+          "price": 55300,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -104180,7 +104183,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4785"
         },
         "guest": {
-          "price": 64200,
+          "price": 64800,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -104262,7 +104265,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4785"
         },
         "guest": {
-          "price": 64200,
+          "price": 64800,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -104344,7 +104347,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4785"
         },
         "guest": {
-          "price": 64200,
+          "price": 64800,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -104426,7 +104429,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4785"
         },
         "guest": {
-          "price": 64200,
+          "price": 64800,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -104508,7 +104511,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4785"
         },
         "guest": {
-          "price": 64200,
+          "price": 64800,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -104590,7 +104593,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4785"
         },
         "guest": {
-          "price": 64200,
+          "price": 64800,
           "url": "https://www.guestmobile.jp/sim%e3%83%95%e3%83%aa%e3%83%bc%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "quick": {
@@ -108913,7 +108916,7 @@
       },
       "prices": {
         "homura": {
-          "price": 18500,
+          "price": 18800,
           "url": "https://kaitori-homura.com/products/7237"
         },
         "kaikyo": {
@@ -108958,7 +108961,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 18500,
+          "price": 18800,
           "url": "https://bluerocket-tcg.com/products/1274",
           "mode": "郵送"
         },
@@ -108992,7 +108995,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7000,
+          "price": 7100,
           "url": "https://kaitori-homura.com/products/6933"
         },
         "shouten": {
@@ -109037,7 +109040,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 7000,
+          "price": 7100,
           "url": "https://bluerocket-tcg.com/products/1209",
           "mode": "郵送"
         },
@@ -109238,7 +109241,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7100,
+          "price": 7200,
           "url": "https://kaitori-homura.com/products/5443"
         },
         "shouten": {
@@ -109285,7 +109288,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 7100,
+          "price": 7200,
           "url": "https://bluerocket-tcg.com/products/83",
           "mode": "郵送"
         },
@@ -109323,10 +109326,6 @@
         "code": "llhat_4521329431932"
       },
       "prices": {
-        "homura": {
-          "price": 10900,
-          "url": "https://kaitori-homura.com/products/3465"
-        },
         "shouten": {
           "price": 9000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25365"
@@ -109414,7 +109413,7 @@
       },
       "prices": {
         "homura": {
-          "price": 14200,
+          "price": 14500,
           "url": "https://kaitori-homura.com/products/3464"
         },
         "shouten": {
@@ -109461,7 +109460,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 14200,
+          "price": 14500,
           "url": "https://bluerocket-tcg.com/products/81",
           "mode": "郵送"
         },
@@ -109500,7 +109499,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7700,
+          "price": 7800,
           "url": "https://kaitori-homura.com/products/3463"
         },
         "shouten": {
@@ -109547,7 +109546,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 7700,
+          "price": 7800,
           "url": "https://bluerocket-tcg.com/products/80",
           "mode": "郵送"
         },
@@ -109782,7 +109781,7 @@
       },
       "prices": {
         "homura": {
-          "price": 19300,
+          "price": 19400,
           "url": "https://kaitori-homura.com/products/3461"
         },
         "shouten": {
@@ -109829,7 +109828,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 19300,
+          "price": 19400,
           "url": "https://bluerocket-tcg.com/products/78",
           "mode": "郵送"
         },
@@ -109864,7 +109863,7 @@
       },
       "prices": {
         "homura": {
-          "price": 18000,
+          "price": 18300,
           "url": "https://kaitori-homura.com/products/3460"
         },
         "shouten": {
@@ -109911,7 +109910,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 18000,
+          "price": 18300,
           "url": "https://bluerocket-tcg.com/products/77",
           "mode": "郵送"
         },
@@ -109946,7 +109945,7 @@
       },
       "prices": {
         "homura": {
-          "price": 18100,
+          "price": 18200,
           "url": "https://kaitori-homura.com/products/3457"
         },
         "shouten": {
@@ -109975,7 +109974,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 17900,
+          "price": 18100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WPSWXVKU",
           "note": "正規代理店の購入証明が必要"
         },
@@ -109988,7 +109987,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 18100,
+          "price": 18200,
           "url": "https://bluerocket-tcg.com/products/74",
           "mode": "郵送"
         },
@@ -110027,7 +110026,7 @@
       },
       "prices": {
         "homura": {
-          "price": 16100,
+          "price": 16200,
           "url": "https://kaitori-homura.com/products/3456"
         },
         "shouten": {
@@ -110069,7 +110068,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 16100,
+          "price": 16200,
           "url": "https://bluerocket-tcg.com/products/73",
           "mode": "郵送"
         },
@@ -110107,6 +110106,10 @@
         "code": "noahshoping_4521329362649"
       },
       "prices": {
+        "homura": {
+          "price": 8500,
+          "url": "https://kaitori-homura.com/products/3455"
+        },
         "shouten": {
           "price": 8000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25598"
@@ -110144,6 +110147,11 @@
         "base": {
           "price": 8200,
           "url": "https://kaitori-base.com/?p=9534"
+        },
+        "bluerocket": {
+          "price": 8500,
+          "url": "https://bluerocket-tcg.com/products/72",
+          "mode": "郵送"
         },
         "macho": {
           "price": 8600,
@@ -111780,7 +111788,7 @@
       },
       "prices": {
         "homura": {
-          "price": 24000,
+          "price": 24200,
           "url": "https://kaitori-homura.com/products/3439"
         },
         "shouten": {
@@ -111826,7 +111834,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 24000,
+          "price": 24200,
           "url": "https://bluerocket-tcg.com/products/56",
           "mode": "郵送"
         },
@@ -111923,6 +111931,10 @@
         "code": "don-store_4521329365480-1"
       },
       "prices": {
+        "homura": {
+          "price": 8500,
+          "url": "https://kaitori-homura.com/products/3432"
+        },
         "morimori": {
           "price": 7800,
           "url": "https://www.morimori-kaitori.jp/category/2401002/product/176430"
@@ -111939,6 +111951,11 @@
         "base": {
           "price": 9000,
           "url": "https://kaitori-base.com/?p=9534"
+        },
+        "bluerocket": {
+          "price": 8500,
+          "url": "https://bluerocket-tcg.com/products/49",
+          "mode": "郵送"
         },
         "macho": {
           "price": 8000,
@@ -112435,6 +112452,10 @@
         "code": "media-world_13915279000"
       },
       "prices": {
+        "homura": {
+          "price": 44000,
+          "url": "https://kaitori-homura.com/products/3423"
+        },
         "rudeya": {
           "price": 35000,
           "url": "https://kaitori-rudeya.com/product/item/7017"
@@ -112447,6 +112468,11 @@
         "base": {
           "price": 45000,
           "url": "https://kaitori-base.com/?p=9534"
+        },
+        "bluerocket": {
+          "price": 44000,
+          "url": "https://bluerocket-tcg.com/products/40",
+          "mode": "郵送"
         },
         "macho": {
           "price": 40000,
@@ -112478,6 +112504,10 @@
         "code": "forestshops_2724-003373"
       },
       "prices": {
+        "homura": {
+          "price": 48000,
+          "url": "https://kaitori-homura.com/products/3422"
+        },
         "keitaigod": {
           "price": 10000,
           "url": "https://keitai-god.com/price/model.php?moid=3971"
@@ -112490,6 +112520,11 @@
         "base": {
           "price": 45000,
           "url": "https://kaitori-base.com/?p=9534"
+        },
+        "bluerocket": {
+          "price": 48000,
+          "url": "https://bluerocket-tcg.com/products/39",
+          "mode": "郵送"
         },
         "macho": {
           "price": 44500,
@@ -112615,6 +112650,10 @@
         "code": "otakara-machida_2-032021090801"
       },
       "prices": {
+        "homura": {
+          "price": 108000,
+          "url": "https://kaitori-homura.com/products/3421"
+        },
         "kaikyo": {
           "price": 110000,
           "url": "https://www.mobile-ichiban.com/Prod/3/04"
@@ -112631,6 +112670,11 @@
         "base": {
           "price": 113000,
           "url": "https://kaitori-base.com/?p=9534"
+        },
+        "bluerocket": {
+          "price": 108000,
+          "url": "https://bluerocket-tcg.com/products/38",
+          "mode": "郵送"
         },
         "masai": {
           "price": 112000,
@@ -121910,7 +121954,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 194000,
+          "price": 203000,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SV-P+288&grade=psa10",
           "mode": "郵送"
         },
@@ -122580,7 +122624,7 @@
       },
       "prices": {
         "macho": {
-          "price": 161000,
+          "price": 169000,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=XY2+088%2F080&grade=psa10",
           "mode": "郵送"
         },
@@ -122648,7 +122692,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 195000,
+          "price": 199000,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SM-P+282&grade=psa10",
           "mode": "郵送"
         },
@@ -122928,7 +122972,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 238000,
+          "price": 249000,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SM1M+069%2F060&grade=psa10",
           "mode": "郵送"
         },
@@ -122964,7 +123008,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 140000,
+          "price": 147000,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SM-P+283&grade=psa10",
           "mode": "郵送"
         },
@@ -123013,7 +123057,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 135000,
+          "price": 134000,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SV2a+094%2F165&grade=psa10",
           "mode": "郵送"
         },
@@ -124636,7 +124680,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 93500,
+          "price": 92600,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=S5I+077%2F070&grade=psa10",
           "mode": "郵送"
         },
@@ -126803,7 +126847,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/6MTRCsGFEDrTdYbphssexr"
         },
         "shinsoku": {
-          "price": 60200,
+          "price": 56000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -127496,7 +127540,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 48800,
+          "price": 49400,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=CP3+005%2F032&grade=psa10",
           "mode": "郵送"
         },
@@ -127630,7 +127674,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 49400,
+          "price": 50300,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=CP5+004%2F036&grade=psa10",
           "mode": "郵送"
         },
@@ -129574,7 +129618,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 26500,
+          "price": 25500,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SV4a+348%2F190&grade=psa10",
           "mode": "郵送"
         },
@@ -129768,7 +129812,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 21300,
+          "price": 20300,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SVG+052%2F049&grade=psa10",
           "mode": "郵送"
         },
@@ -129857,7 +129901,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 37100,
+          "price": 37700,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SM-P+367&grade=psa10",
           "mode": "郵送"
         },
@@ -130018,7 +130062,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 23700,
+          "price": 24800,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=S-P+322&grade=psa10",
           "mode": "郵送"
         },
@@ -131120,7 +131164,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 19900,
+          "price": 19800,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SV-P+065&grade=psa10",
           "mode": "郵送"
         },
@@ -132110,7 +132154,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 22100,
+          "price": 22000,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SM11b+058%2F049&grade=psa10",
           "mode": "郵送"
         },
@@ -132415,7 +132459,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 23800,
+          "price": 23700,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=S8b+232%2F184&grade=psa10",
           "mode": "郵送"
         },
@@ -133078,7 +133122,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 13200,
+          "price": 13600,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=MC+761%2F742&grade=psa10",
           "mode": "郵送"
         },
@@ -133394,7 +133438,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 8400,
+          "price": 8800,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=S10b+028%2F071&grade=psa10",
           "mode": "郵送"
         },
@@ -133532,7 +133576,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 15200,
+          "price": 15900,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SV8a+206%2F187&grade=psa10",
           "mode": "郵送"
         },
@@ -134688,7 +134732,7 @@
       },
       "prices": {
         "macho": {
-          "price": 9700,
+          "price": 10100,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SV4a+341%2F190&grade=psa10",
           "mode": "郵送"
         },
@@ -135953,7 +135997,7 @@
           "mode": "郵送"
         },
         "macho": {
-          "price": 8000,
+          "price": 8400,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SV2a+183%2F165&grade=psa10",
           "mode": "郵送"
         },
@@ -139725,10 +139769,6 @@
           "price": 4200,
           "url": "https://kaitori.toreca-lounge.com/product/40ShGGn35t8kUUKMzkJCsA"
         },
-        "torecabank": {
-          "price": 4500,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 4500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -141549,10 +141589,6 @@
         "source": "トレカクラブ"
       },
       "prices": {
-        "torecabank": {
-          "price": 7000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 7000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -143740,6 +143776,10 @@
           "price": 7000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 7000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 7000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -144060,7 +144100,7 @@
       },
       "prices": {
         "macho": {
-          "price": 10400,
+          "price": 9600,
           "url": "https://kaitori.alc-japan.co.jp/buyback-prices?game=pokemon&type=single&code=SV10+130%2F098&grade=psa10",
           "mode": "郵送"
         },
@@ -170241,7 +170281,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 4000,
+          "price": 4200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IX9SAZRX"
         },
         "mirai": {
@@ -170504,7 +170544,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 2200,
+          "price": 2100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z35QJFCBB3"
         },
         "mobax": {
