@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:28:52+09:00",
+  "updated_at": "2026-12-11T19:43:43+09:00",
   "shops": [
     {
       "id": "homura",
@@ -20,7 +20,8 @@
       "name": "海峡通信",
       "short": "海峡",
       "url": "https://www.mobile-ichiban.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-11T19:43:43+09:00"
     },
     {
       "id": "ichome",
@@ -3430,7 +3431,7 @@
           "url": "https://www.keitairakuen.com/product/playstation5-pro-cfi-7000b01/"
         },
         "dragon": {
-          "price": 247000,
+          "price": 248000,
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=257&cat3=&page=1"
         },
         "sakumoba": {
@@ -3459,7 +3460,7 @@
           "url": "https://kaitoritojo.jp/products/cmr8xr4mi00m001mfsompfjs4"
         },
         "guild": {
-          "price": 248100,
+          "price": 248000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872417075"
         },
         "mobax": {
@@ -3535,7 +3536,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv852q000ui01r4enax2urz"
         },
         "guild": {
-          "price": 248100,
+          "price": 248000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872416320"
         },
         "mobax": {
@@ -3597,7 +3598,7 @@
           "url": "https://kaitori-rudeya.com/product/item/3850"
         },
         "morimori": {
-          "price": 133200,
+          "price": 133300,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/189442"
         },
         "keitaigod": {
@@ -12389,7 +12390,7 @@
           "url": "https://mobax-ohsu.com/p-3309/"
         },
         "somurie": {
-          "price": 92800,
+          "price": 93000,
           "url": "https://somurie-kaitori.com/products?category=7&subcategory=37"
         },
         "jcka": {
@@ -114274,6 +114275,10 @@
         "origin": "https://www.pokemon-card.com/products/2025/images/mc.jpg"
       },
       "prices": {
+        "homura": {
+          "price": 900,
+          "url": "https://kaitori-homura.com/products/5149"
+        },
         "shouten": {
           "price": 700,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25546"
@@ -124205,7 +124210,7 @@
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
-          "price": 100000,
+          "price": 95000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/186-173-SM12A-B/"
         }
       }
@@ -134981,10 +134986,6 @@
         "shinsoku": {
           "price": 12200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 15500,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 15500,
@@ -146478,10 +146479,6 @@
         "source": "買取ホムラ"
       },
       "prices": {
-        "torecabank": {
-          "price": 6800,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 6800,
           "url": "https://store.torecabank.com/kaitori_list"
