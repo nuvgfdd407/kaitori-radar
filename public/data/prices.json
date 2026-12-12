@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:28:53+09:00",
+  "updated_at": "2026-12-12T19:43:53+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-12T19:43:53+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-12T19:43:53+09:00"
     },
     {
       "id": "quick",
@@ -90,7 +92,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-12T19:43:53+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +156,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-12T19:43:53+09:00"
     },
     {
       "id": "guild",
@@ -112940,6 +112944,15 @@
         "code": "mediaworld-plus_13913207000"
       },
       "prices": {
+        "homura": {
+          "price": 35500,
+          "url": "https://kaitori-homura.com/products/3396"
+        },
+        "bluerocket": {
+          "price": 35500,
+          "url": "https://bluerocket-tcg.com/products/13",
+          "mode": "郵送"
+        },
         "shinsoku": {
           "price": 35000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
@@ -125146,6 +125159,10 @@
           "price": 59600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 75000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 62000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/001-030-WCS23-B/"
@@ -129097,10 +129114,6 @@
           "price": 27600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 33000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 34000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -131253,7 +131266,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/65OXltBpnfzvSXlOGva0CB"
         },
         "shinsoku": {
-          "price": 26200,
+          "price": 25500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -134265,6 +134278,10 @@
           "price": 14800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 16000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 16000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -135933,10 +135950,6 @@
           "price": 8100,
           "url": "https://kaitori.toreca-lounge.com/product/7NwtnLYeNPdfPEtNH5LgsU"
         },
-        "torecabank": {
-          "price": 9000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 9000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -136170,6 +136183,10 @@
         "shinsoku": {
           "price": 7600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 9000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 10500,
@@ -137430,10 +137447,6 @@
           "price": 6800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 9000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 9000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -138051,6 +138064,10 @@
         "shinsoku": {
           "price": 7700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 9000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 9000,
