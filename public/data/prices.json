@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:44:03+09:00",
+  "updated_at": "2026-12-12T16:58:44+09:00",
   "shops": [
     {
       "id": "homura",
@@ -153,7 +153,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-12T16:58:44+09:00"
     },
     {
       "id": "guild",
@@ -3304,7 +3305,7 @@
           "url": "https://www.1-chome.com/wineDetail/7825/7855"
         },
         "toban": {
-          "price": 55000,
+          "price": 54500,
           "url": "https://tobansyoji.co.jp/product/sony-%e3%83%97%e3%83%ac%e3%82%a4%e3%82%b9%e3%83%86%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b35-%e3%83%87%e3%82%b8%e3%82%bf%e3%83%ab%e3%83%bb%e3%82%a8%e3%83%87%e3%82%a3%e3%82%b7%e3%83%a7%e3%83%b3-%e6%97%a5/"
         },
         "rudeya": {
@@ -5156,11 +5157,11 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/02"
         },
         "ichome": {
-          "price": 54900,
+          "price": 54500,
           "url": "https://www.1-chome.com/wineDetail/10836/10872"
         },
         "toban": {
-          "price": 55000,
+          "price": 54500,
           "url": "https://tobansyoji.co.jp/product/playstation-5-%e3%83%87%e3%82%b8%e3%82%bf%e3%83%ab%e3%83%bb%e3%82%a8%e3%83%87%e3%82%a3%e3%82%b7%e3%83%a7%e3%83%b3-%e6%97%a5%e6%9c%ac%e8%aa%9e%e5%b0%82%e7%94%a8-%e3%83%9f%e3%83%83%e3%83%89%e3%83%8a/"
         },
         "rudeya": {
@@ -101340,7 +101341,7 @@
           "url": "https://www.1-chome.com/productDetail/1327/1825"
         },
         "morimori": {
-          "price": 75800,
+          "price": 76200,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/298723"
         },
         "keitaigod": {
@@ -101406,7 +101407,7 @@
           "url": "https://www.1-chome.com/productDetail/1327/1825"
         },
         "morimori": {
-          "price": 75800,
+          "price": 76200,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/298722"
         },
         "keitaigod": {
@@ -101604,7 +101605,7 @@
           "url": "https://www.1-chome.com/productDetail/1328/1828"
         },
         "morimori": {
-          "price": 79300,
+          "price": 79700,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/298725"
         },
         "keitaigod": {
@@ -101670,7 +101671,7 @@
           "url": "https://www.1-chome.com/productDetail/1328/1828"
         },
         "morimori": {
-          "price": 79300,
+          "price": 79700,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/298727"
         },
         "keitaigod": {
@@ -103540,7 +103541,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7185"
         },
         "morimori": {
-          "price": 65500,
+          "price": 65900,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/306741"
         },
         "keitaigod": {
@@ -128462,6 +128463,10 @@
           "price": 31800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 34000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 34000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -128501,10 +128506,6 @@
         "shinsoku": {
           "price": 33100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 34000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 34000,
@@ -132645,10 +132646,6 @@
           "price": 15000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 16000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 16000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -134316,6 +134313,10 @@
         "shinsoku": {
           "price": 14800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 16000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 16000,
@@ -136108,10 +136109,6 @@
         "shinsoku": {
           "price": 9900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 13000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 13000,
@@ -139651,6 +139648,10 @@
           "price": 3900,
           "url": "https://kaitori.toreca-lounge.com/product/22fpw8c13sJ4BN2rSWUV9U"
         },
+        "torecabank": {
+          "price": 4300,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 4300,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -141866,10 +141867,6 @@
         "shinsoku": {
           "price": 130000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 148000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 125000,
@@ -144739,6 +144736,10 @@
         "lounge": {
           "price": 3900,
           "url": "https://kaitori.toreca-lounge.com/product/5o0VzRnFuM0AK7ht9K7vnh"
+        },
+        "torecabank": {
+          "price": 4300,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 4300,
@@ -168936,7 +168937,7 @@
           "url": "https://kaumobile.jp/category/game-soft/"
         },
         "kaden": {
-          "price": 4000,
+          "price": 4200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z37M0MJTCX"
         },
         "mirai": {
@@ -169301,7 +169302,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7023"
         },
         "morimori": {
-          "price": 4800,
+          "price": 5000,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/343462"
         },
         "dragon": {
@@ -171575,7 +171576,7 @@
           "url": "https://kaitori-mirai.com/switch-2-pro%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%BC-%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC-40%E5%91%A8%E5%B9%B4-%E3%82%A2%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AA%E3%83%BC%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3-bee-a-fstda"
         },
         "tojo": {
-          "price": 14000,
+          "price": 13000,
           "url": "https://kaitoritojo.jp/products/cmvsz4lna02ig01qyy9p3wnqj"
         },
         "guild": {
