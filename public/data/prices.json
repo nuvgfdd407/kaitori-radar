@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:58:20+09:00",
+  "updated_at": "2026-12-13T19:13:18+09:00",
   "shops": [
     {
       "id": "homura",
@@ -20,8 +20,7 @@
       "name": "海峡通信",
       "short": "海峡",
       "url": "https://www.mobile-ichiban.com/",
-      "ok": false,
-      "failing_since": "2026-12-13T18:58:20+09:00"
+      "ok": true
     },
     {
       "id": "ichome",
@@ -104988,6 +104987,10 @@
         "code": "otakara-machida_0320260904101"
       },
       "prices": {
+        "homura": {
+          "price": 18500,
+          "url": "https://kaitori-homura.com/products/7237"
+        },
         "kaikyo": {
           "price": 15000,
           "url": "https://www.mobile-ichiban.com/Prod/3/04"
@@ -105975,7 +105978,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 17600,
+          "price": 18200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WPSWXVKU",
           "note": "正規代理店の購入証明が必要"
         },
@@ -125531,10 +125534,6 @@
           "price": 22100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 27000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 27000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -129785,10 +129784,6 @@
         "lounge": {
           "price": 9200,
           "url": "https://kaitori.toreca-lounge.com/product/4DSFGYZbsnl1B77G67kccI"
-        },
-        "torecabank": {
-          "price": 9200,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 9200,
@@ -134719,6 +134714,10 @@
         "lounge": {
           "price": 4100,
           "url": "https://kaitori.toreca-lounge.com/product/2rRp57V0Y7IzmYudWCI3YE"
+        },
+        "torecabank": {
+          "price": 4500,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 4500,
@@ -163386,7 +163385,7 @@
           "url": "https://www.keitairakuen.com/product/nintendo-switch-%e6%98%9f%e3%81%ae%e3%82%ab%e3%83%bc%e3%83%93%e3%82%a3-%e3%82%b9%e3%82%bf%e3%83%bc%e3%82%a2%e3%83%a9%e3%82%a4%e3%82%ba/"
         },
         "kaden": {
-          "price": 4000,
+          "price": 4200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z37M0MJTCX"
         },
         "mirai": {
