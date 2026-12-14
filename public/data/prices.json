@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:28:23+09:00",
+  "updated_at": "2026-12-14T14:43:13+09:00",
   "shops": [
     {
       "id": "homura",
@@ -3200,6 +3200,10 @@
           "price": 55400,
           "url": "https://kaitori-rudeya.com/product/item/6453"
         },
+        "morimori": {
+          "price": 50000,
+          "url": "https://www.morimori-kaitori.jp/category/0101001/product/303985"
+        },
         "keitaigod": {
           "price": 52000,
           "url": "https://keitai-god.com/price/model.php?moid=4782"
@@ -5069,6 +5073,10 @@
         "rudeya": {
           "price": 54000,
           "url": "https://kaitori-rudeya.com/product/item/7624"
+        },
+        "morimori": {
+          "price": 53000,
+          "url": "https://www.morimori-kaitori.jp/category/0101001/product/350642"
         },
         "keitaigod": {
           "price": 52000,
@@ -8718,7 +8726,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4547410564334"
         },
         "somurie": {
-          "price": 29300,
+          "price": 29500,
           "url": "https://somurie-kaitori.com/products?category=4&subcategory=39"
         }
       }
@@ -8804,7 +8812,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=307&page=1"
         },
         "somurie": {
-          "price": 39500,
+          "price": 38000,
           "url": "https://somurie-kaitori.com/products?category=4&subcategory=39"
         }
       }
@@ -8841,7 +8849,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=307&page=1"
         },
         "somurie": {
-          "price": 39500,
+          "price": 38000,
           "url": "https://somurie-kaitori.com/products?category=4&subcategory=39"
         }
       }
@@ -41124,7 +41132,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6719"
         },
         "morimori": {
-          "price": 153000,
+          "price": 152000,
           "url": "https://www.morimori-kaitori.jp/category/0401002/product/324305"
         },
         "keitaigod": {
@@ -114272,6 +114280,10 @@
           "price": 320000,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
+        "torecabank_store": {
+          "price": 330000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 305000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/098-XY-P/"
@@ -115863,6 +115875,10 @@
           "price": 157000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 180000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 168000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/119-100-S8-B/"
@@ -117023,6 +117039,10 @@
         "shinsoku": {
           "price": 98300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 105000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 105000,
@@ -121052,6 +121072,10 @@
           "price": 32100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 35000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 35000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -122977,10 +123001,6 @@
         "shinsoku": {
           "price": 32300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 35000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 37500,
@@ -127884,10 +127904,6 @@
           "price": 12300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 14000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 13000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/224-187-SV8A-B/"
@@ -131313,6 +131329,10 @@
         "lounge": {
           "price": 4400,
           "url": "https://kaitori.toreca-lounge.com/product/1XeZAUCblgaT9WUmZ4DxZL"
+        },
+        "torecabank": {
+          "price": 5100,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 5100,
@@ -142290,12 +142310,7 @@
         "origin": "https://img.torecabank.dev/uploads/product_master/1765431141_78e1bd324cfeaeba0e60.jpg",
         "source": "トレカバンク"
       },
-      "prices": {
-        "torecabank": {
-          "price": 15500,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-bcfbc061f3",
@@ -149019,6 +149034,10 @@
         "source": "トレカバンク"
       },
       "prices": {
+        "torecabank": {
+          "price": 5100,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 5100,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -160878,6 +160897,10 @@
         "mirai": {
           "price": 3700,
           "url": "https://kaitori-mirai.com/pokemon-legends-z-a-nintendo-switch-2-edition"
+        },
+        "tojo": {
+          "price": 4350,
+          "url": "https://kaitoritojo.jp/products/cmxmu0jhh003401p8m3kug5xl"
         }
       }
     },
@@ -162805,10 +162828,6 @@
         "pocket": {
           "price": 4300,
           "url": "https://pocketmall.jp/huaz4/"
-        },
-        "tojo": {
-          "price": 4200,
-          "url": "https://kaitoritojo.jp/products/cmxmsye0w002r01p8sd7mcax7"
         }
       }
     },
