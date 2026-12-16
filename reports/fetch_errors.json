@@ -28203,5 +28203,100 @@
     "time": "2026-12-16T20:28:44+09:00",
     "shop": "ゴールデンホビー",
     "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "買取当番",
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "森森買取",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.morimori-kaitori.jp', port=443): Max retries exceeded with url: /category/price-list/0104001 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.morimori-kaitori.jp', port=443) at 0x79227b652990>, 'Connection to www.morimori-kaitori.jp timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "ゲストモバイル",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.guestmobile.jp', port=443): Max retries exceeded with url: /iphone%E8%B2%B7%E5%8F%96%E4%BE%A1%E6%A0%BC/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.guestmobile.jp', port=443) at 0x792218d36c10>, 'Connection to www.guestmobile.jp timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "PANDA買取",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='panda-kaitori.co.jp', port=443): Max retries exceeded with url: /?cpro=game (Caused by ConnectTimeoutError(<HTTPSConnection(host='panda-kaitori.co.jp', port=443) at 0x792218d35090>, 'Connection to panda-kaitori.co.jp timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "携帯楽園",
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "クイック",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='keitaikoukakaitori.com', port=443): Max retries exceeded with url: /price/smartphone/iphone/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='keitaikoukakaitori.com', port=443) at 0x792218d36fd0>, 'Connection to keitaikoukakaitori.com timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "アメモバ",
+    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "ドラゴンモバイル",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='mobileone.co.jp', port=443): Max retries exceeded with url: /sell.html?cat1=140&cat2=144&cat3=&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mobileone.co.jp', port=443) at 0x792218d37390>, 'Connection to mobileone.co.jp timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "買取ミライ",
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://kaitori-mirai.com/nintendo?orderby=15&pagenumber=1"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "ハチ買取",
+    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "ダイワンテレコム",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "買取BASE",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='kaitori-base.com', port=443): Max retries exceeded with url: /?p=9907 (Caused by ConnectTimeoutError(<HTTPSConnection(host='kaitori-base.com', port=443) at 0x792218d36e90>, 'Connection to kaitori-base.com timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "OnMyPlan",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='admin.onmyplan.jp', port=443): Max retries exceeded with url: /api/products?category_id=1&per_page=200&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='admin.onmyplan.jp', port=443) at 0x792218d37ed0>, 'Connection to admin.onmyplan.jp timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "買取マッチョ",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "買取北斎",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.kaitori-hokusai.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kaitori-hokusai.com', port=443) at 0x792218d36d50>, 'Connection to www.kaitori-hokusai.com timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "トレカマフィア",
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='torecamafia.online', port=443): Max retries exceeded with url: /wp-admin/admin-ajax.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='torecamafia.online', port=443) at 0x792218d35bd0>, 'Connection to torecamafia.online timed out. (connect timeout=30)'))"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "トレカバース",
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSZJwNiow20zuY4qCVeUW6InwmXPtS-Cp2IzFeR8CGKA7IdmTOT16rR-W4rfa849zBtXzv89ZXpUJrg/pub?gid=773181349&single=true&output=csv"
+  },
+  {
+    "time": "2026-12-16T20:42:01+09:00",
+    "shop": "ゴールデンホビー",
+    "error": "商品を1件も読み取れませんでした（ページの構成が変わった可能性があります）"
   }
 ]
