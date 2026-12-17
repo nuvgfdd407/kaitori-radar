@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:28:42+09:00",
+  "updated_at": "2026-12-17T19:44:04+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-17T19:44:04+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-17T19:44:04+09:00"
     },
     {
       "id": "quick",
@@ -90,7 +92,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-17T19:44:04+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +156,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-17T19:44:04+09:00"
     },
     {
       "id": "guild",
@@ -780,7 +784,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1792722545-367197"
         },
         "guild": {
-          "price": 56500,
+          "price": 57000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370555103"
         },
         "mobax": {
@@ -1499,7 +1503,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0104001/product/72075"
         },
         "keitaigod": {
-          "price": 45500,
+          "price": 45000,
           "url": "https://keitai-god.com/price/model.php?moid=3872"
         },
         "guest": {
@@ -3196,7 +3200,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6511"
         },
         "morimori": {
-          "price": 255000,
+          "price": 255500,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/307430"
         },
         "panda": {
@@ -3283,7 +3287,7 @@
           "url": "https://kaitori-rudeya.com/product/item/4845"
         },
         "morimori": {
-          "price": 255000,
+          "price": 255500,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/278515"
         },
         "guest": {
@@ -3365,7 +3369,7 @@
           "url": "https://kaitori-rudeya.com/product/item/3850"
         },
         "morimori": {
-          "price": 138000,
+          "price": 135900,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/189442"
         },
         "keitaigod": {
@@ -11898,7 +11902,7 @@
       },
       "prices": {
         "homura": {
-          "price": 93300,
+          "price": 93500,
           "url": "https://kaitori-homura.com/products/5029"
         },
         "toban": {
@@ -106220,7 +106224,7 @@
       },
       "prices": {
         "homura": {
-          "price": 10500,
+          "price": 11000,
           "url": "https://kaitori-homura.com/products/3324"
         },
         "kaikyo": {
@@ -119194,10 +119198,6 @@
           "price": 42800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 43500,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 49500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -127009,10 +127009,6 @@
         "shinsoku": {
           "price": 10900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 12000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 13000,
@@ -142122,6 +142118,10 @@
         "lounge": {
           "price": 21000,
           "url": "https://kaitori.toreca-lounge.com/product/4BG3gNjd4xUwKTbKeNMK1y"
+        },
+        "torecabank": {
+          "price": 21000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 21000,
