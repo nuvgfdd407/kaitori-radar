@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:44:36+09:00",
+  "updated_at": "2026-12-18T10:59:45+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-18T10:59:45+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-18T10:59:45+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-18T10:59:45+09:00"
     },
     {
       "id": "guild",
@@ -585,7 +588,7 @@
           "url": "https://www.keitairakuen.com/product/nintendo-switch-2%ef%bc%88%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%83%bb%e5%9b%bd%e5%86%85%e5%b0%82%e7%94%a8%ef%bc%89%e3%82%b9%e3%83%97%e3%83%a9%e3%83%88%e3%82%a5%e3%83%bc%e3%83%b3-%e3%83%ac%e3%82%a4%e3%83%80/"
         },
         "dragon": {
-          "price": 56500,
+          "price": 56800,
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=256&cat3=&page=1"
         },
         "sakumoba": {
@@ -1017,7 +1020,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5941"
         },
         "morimori": {
-          "price": 7800,
+          "price": 7950,
           "url": "https://www.morimori-kaitori.jp/category/0104003/product/295078"
         },
         "panda": {
@@ -3153,7 +3156,7 @@
           "note": "26年9月以前製造 53,200円 26年10月以降製造 49,200円"
         },
         "jcka": {
-          "price": 53000,
+          "price": 52500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         }
       }
@@ -3247,7 +3250,7 @@
           "url": "https://somurie-kaitori.com/products?category=7&subcategory=52"
         },
         "jcka": {
-          "price": 254000,
+          "price": 255000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         }
       }
@@ -3322,7 +3325,7 @@
           "url": "https://linx-as.co.jp/services/game/playstation"
         },
         "jcka": {
-          "price": 254000,
+          "price": 255000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         }
       }
@@ -3528,7 +3531,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6859"
         },
         "morimori": {
-          "price": 60300,
+          "price": 61000,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/331590"
         },
         "keitaigod": {
@@ -15666,17 +15669,12 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
-        "jcka": {
-          "price": 208000,
-          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
-          "note": "Apple Storeで購入した証明が必要"
-        },
         "onmyplan": {
           "price": 193000,
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 206000,
+          "price": 207000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -15779,17 +15777,12 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
-        "jcka": {
-          "price": 208000,
-          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
-          "note": "Apple Storeで購入した証明が必要"
-        },
         "onmyplan": {
           "price": 193000,
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 205000,
+          "price": 206000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -15892,17 +15885,12 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
-        "jcka": {
-          "price": 208000,
-          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
-          "note": "Apple Storeで購入した証明が必要"
-        },
         "onmyplan": {
           "price": 193000,
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 205000,
+          "price": 206000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16005,17 +15993,12 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
-        "jcka": {
-          "price": 205000,
-          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
-          "note": "Apple Storeで購入した証明が必要"
-        },
         "onmyplan": {
           "price": 193000,
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 203000,
+          "price": 204000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16115,7 +16098,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 241000,
+          "price": 241500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16223,7 +16206,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 241000,
+          "price": 241500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16327,7 +16310,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 241000,
+          "price": 241500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16435,7 +16418,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 236000,
+          "price": 236500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -17340,7 +17323,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max/"
         },
         "rudeya": {
-          "price": 228500,
+          "price": 229500,
           "url": "https://kaitori-rudeya.com/product/item/7394"
         },
         "morimori": {
@@ -17448,7 +17431,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max/"
         },
         "rudeya": {
-          "price": 222000,
+          "price": 223000,
           "url": "https://kaitori-rudeya.com/product/item/7392"
         },
         "morimori": {
@@ -17552,7 +17535,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max/"
         },
         "rudeya": {
-          "price": 222000,
+          "price": 223000,
           "url": "https://kaitori-rudeya.com/product/item/7393"
         },
         "morimori": {
@@ -17656,7 +17639,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max/"
         },
         "rudeya": {
-          "price": 221000,
+          "price": 222000,
           "url": "https://kaitori-rudeya.com/product/item/7391"
         },
         "morimori": {
@@ -17864,7 +17847,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-512gb/"
         },
         "rudeya": {
-          "price": 261000,
+          "price": 262500,
           "url": "https://kaitori-rudeya.com/product/item/7396"
         },
         "morimori": {
@@ -17935,7 +17918,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p188"
         },
         "mobilemix": {
-          "price": 262500,
+          "price": 262000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -17968,7 +17951,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-512gb/"
         },
         "rudeya": {
-          "price": 261000,
+          "price": 262500,
           "url": "https://kaitori-rudeya.com/product/item/7397"
         },
         "morimori": {
@@ -18039,7 +18022,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p188"
         },
         "mobilemix": {
-          "price": 262500,
+          "price": 262000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -18072,7 +18055,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-512gb/"
         },
         "rudeya": {
-          "price": 260000,
+          "price": 262500,
           "url": "https://kaitori-rudeya.com/product/item/7395"
         },
         "morimori": {
@@ -18143,7 +18126,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p188"
         },
         "mobilemix": {
-          "price": 265000,
+          "price": 262000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -18176,7 +18159,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-1tb/"
         },
         "rudeya": {
-          "price": 328000,
+          "price": 329000,
           "url": "https://kaitori-rudeya.com/product/item/7403"
         },
         "morimori": {
@@ -18288,7 +18271,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-1tb/"
         },
         "rudeya": {
-          "price": 329000,
+          "price": 331000,
           "url": "https://kaitori-rudeya.com/product/item/7401"
         },
         "morimori": {
@@ -18400,7 +18383,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-1tb/"
         },
         "rudeya": {
-          "price": 329000,
+          "price": 331000,
           "url": "https://kaitori-rudeya.com/product/item/7402"
         },
         "morimori": {
@@ -18508,7 +18491,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-1tb/"
         },
         "rudeya": {
-          "price": 326000,
+          "price": 330000,
           "url": "https://kaitori-rudeya.com/product/item/7399"
         },
         "morimori": {
@@ -18700,7 +18683,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p188"
         },
         "mobilemix": {
-          "price": 393000,
+          "price": 395000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -18813,7 +18796,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p188"
         },
         "mobilemix": {
-          "price": 383000,
+          "price": 385000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -18926,7 +18909,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p188"
         },
         "mobilemix": {
-          "price": 383000,
+          "price": 385000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19039,7 +19022,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p188"
         },
         "mobilemix": {
-          "price": 378000,
+          "price": 380000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19145,7 +19128,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "mobilemix": {
-          "price": 346500,
+          "price": 348000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19247,7 +19230,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "mobilemix": {
-          "price": 348500,
+          "price": 349000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19557,7 +19540,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "mobilemix": {
-          "price": 457000,
+          "price": 458000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19663,7 +19646,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "mobilemix": {
-          "price": 457000,
+          "price": 458000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19900,7 +19883,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6260"
         },
         "morimori": {
-          "price": 179000,
+          "price": 177000,
           "url": "https://www.morimori-kaitori.jp/category/0301065/product/299635"
         },
         "keitaigod": {
@@ -19958,7 +19941,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 183500,
+          "price": 180500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -20008,7 +19991,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6261"
         },
         "morimori": {
-          "price": 179000,
+          "price": 184000,
           "url": "https://www.morimori-kaitori.jp/category/0301065/product/299631"
         },
         "keitaigod": {
@@ -20616,7 +20599,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 228000,
+          "price": 222000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro%e3%80%901tb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -20824,7 +20807,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 228000,
+          "price": 222000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro%e3%80%901tb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -20928,7 +20911,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 182500,
+          "price": 183500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -21036,7 +21019,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 186500,
+          "price": 187500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -21703,7 +21686,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 239000,
+          "price": 238000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%901tb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -24675,7 +24658,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6697"
         },
         "morimori": {
-          "price": 114500,
+          "price": 114000,
           "url": "https://www.morimori-kaitori.jp/category/0301067/product/318763"
         },
         "keitaigod": {
@@ -24873,7 +24856,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6699"
         },
         "morimori": {
-          "price": 121000,
+          "price": 117000,
           "url": "https://www.morimori-kaitori.jp/category/0301067/product/318767"
         },
         "keitaigod": {
@@ -24978,7 +24961,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6700"
         },
         "morimori": {
-          "price": 134200,
+          "price": 117000,
           "url": "https://www.morimori-kaitori.jp/category/0301067/product/318766"
         },
         "keitaigod": {
@@ -25083,7 +25066,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6701"
         },
         "morimori": {
-          "price": 134200,
+          "price": 117000,
           "url": "https://www.morimori-kaitori.jp/category/0301067/product/318768"
         },
         "keitaigod": {
@@ -31089,7 +31072,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/25120"
         },
         "kaikyo": {
-          "price": 168000,
+          "price": 169000,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/25"
         },
         "ichome": {
@@ -31191,7 +31174,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/25119"
         },
         "kaikyo": {
-          "price": 168000,
+          "price": 169000,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/25"
         },
         "ichome": {
@@ -31387,7 +31370,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/25118"
         },
         "kaikyo": {
-          "price": 184000,
+          "price": 184500,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/25"
         },
         "ichome": {
@@ -31489,7 +31472,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/25117"
         },
         "kaikyo": {
-          "price": 184000,
+          "price": 184500,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/25"
         },
         "ichome": {
@@ -44948,7 +44931,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=140&cat2=149&cat3=&page=7"
         },
         "sakumoba": {
-          "price": 120000,
+          "price": 118000,
           "url": "https://sakumoba.jp/tablet/ipad/ipad-air/ipad-air7-13inch/apple-simfree-ipad-air7-13inch/"
         },
         "kaden": {
@@ -44991,7 +44974,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=140&cat2=149&cat3=&page=7"
         },
         "sakumoba": {
-          "price": 120000,
+          "price": 118000,
           "url": "https://sakumoba.jp/tablet/ipad/ipad-air/ipad-air7-13inch/apple-simfree-ipad-air7-13inch/"
         },
         "kaden": {
@@ -45034,7 +45017,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=140&cat2=149&cat3=&page=7"
         },
         "sakumoba": {
-          "price": 120000,
+          "price": 118000,
           "url": "https://sakumoba.jp/tablet/ipad/ipad-air/ipad-air7-13inch/apple-simfree-ipad-air7-13inch/"
         },
         "kaden": {
@@ -45077,7 +45060,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=140&cat2=149&cat3=&page=7"
         },
         "sakumoba": {
-          "price": 120000,
+          "price": 118000,
           "url": "https://sakumoba.jp/tablet/ipad/ipad-air/ipad-air7-13inch/apple-simfree-ipad-air7-13inch/"
         },
         "kaden": {
@@ -48840,7 +48823,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/22936"
         },
         "kaikyo": {
-          "price": 69000,
+          "price": 69500,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/22"
         },
         "ichome": {
@@ -48946,7 +48929,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/22937"
         },
         "kaikyo": {
-          "price": 69000,
+          "price": 69500,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/22"
         },
         "ichome": {
@@ -49052,7 +49035,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/22938"
         },
         "kaikyo": {
-          "price": 69000,
+          "price": 69500,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/22"
         },
         "ichome": {
@@ -49460,7 +49443,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/22940"
         },
         "kaikyo": {
-          "price": 83500,
+          "price": 83800,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/22"
         },
         "ichome": {
@@ -49566,7 +49549,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/22941"
         },
         "kaikyo": {
-          "price": 83500,
+          "price": 83800,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/22"
         },
         "ichome": {
@@ -49672,7 +49655,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/22942"
         },
         "kaikyo": {
-          "price": 83500,
+          "price": 83800,
           "url": "https://www.mobile-ichiban.com/Prod/1/09/22"
         },
         "ichome": {
@@ -54152,7 +54135,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=140&cat2=149&cat3=&page=1"
         },
         "sakumoba": {
-          "price": 102000,
+          "price": 106000,
           "url": "https://sakumoba.jp/tablet/ipad/ipad-mini/ipad-mini8/ipad-mini8-wifi-generation/"
         },
         "aboutec": {
@@ -54160,7 +54143,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1793331606-653967"
         },
         "kaden": {
-          "price": 104000,
+          "price": 103500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3LKVRUHLM"
         },
         "hachi": {
@@ -54230,7 +54213,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=140&cat2=149&cat3=&page=1"
         },
         "sakumoba": {
-          "price": 102000,
+          "price": 106000,
           "url": "https://sakumoba.jp/tablet/ipad/ipad-mini/ipad-mini8/ipad-mini8-wifi-generation/"
         },
         "aboutec": {
@@ -54238,7 +54221,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1793331606-690356"
         },
         "kaden": {
-          "price": 104000,
+          "price": 102500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NZ80YZOD"
         },
         "hachi": {
@@ -54312,7 +54295,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1793331606-693283"
         },
         "kaden": {
-          "price": 117200,
+          "price": 117700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SI5WPAZQ"
         },
         "hachi": {
@@ -54386,7 +54369,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1793331606-695647"
         },
         "kaden": {
-          "price": 117200,
+          "price": 117700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FRJ1VJHW"
         },
         "hachi": {
@@ -54592,7 +54575,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1793331606-697858"
         },
         "kaden": {
-          "price": 148300,
+          "price": 148500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CSMI8ANM"
         },
         "mobax": {
@@ -54658,7 +54641,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1793331606-700591"
         },
         "kaden": {
-          "price": 148300,
+          "price": 148500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33EIYALTY"
         },
         "mobax": {
@@ -69919,7 +69902,7 @@
           "url": "https://www.keitairakuen.com/product/apple%ef%bc%88%e3%82%a2%e3%83%83%e3%83%97%e3%83%ab%ef%bc%89-airpods-5-mkfw4j-a/"
         },
         "dragon": {
-          "price": 19000,
+          "price": 19300,
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=266&cat3=310&page=1"
         },
         "sakumoba": {
@@ -70022,7 +70005,7 @@
           "url": "https://www.keitairakuen.com/product/apple%ef%bc%88%e3%82%a2%e3%83%83%e3%83%97%e3%83%ab%ef%bc%89-airpods-5-%e3%83%af%e3%82%a4%e3%83%a4%e3%83%ac%e3%82%b9%e5%85%85%e9%9b%bb%e3%82%b1%e3%83%bc%e3%82%b9%e4%bb%98%e3%81%8d-mkft4j-a/"
         },
         "dragon": {
-          "price": 22500,
+          "price": 22800,
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=266&cat3=310&page=1"
         },
         "sakumoba": {
@@ -70265,7 +70248,7 @@
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/airpods4/"
         },
         "mobilemix": {
-          "price": 18000,
+          "price": 17000,
           "url": "https://mobile-mix.jp/?category=8"
         }
       }
@@ -101611,7 +101594,7 @@
       },
       "prices": {
         "homura": {
-          "price": 6300,
+          "price": 6400,
           "url": "https://kaitori-homura.com/products/6933"
         },
         "shouten": {
@@ -101644,7 +101627,7 @@
           "url": "https://kaitori-mirai.com/mega-%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A0%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%80-box"
         },
         "guild": {
-          "price": 6300,
+          "price": 6400,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462233"
         },
         "somurie": {
@@ -101652,7 +101635,7 @@
           "url": "https://somurie-kaitori.com/products?category=2&subcategory=7"
         },
         "bluerocket": {
-          "price": 6300,
+          "price": 6400,
           "url": "https://bluerocket-tcg.com/products/1209",
           "mode": "郵送"
         },
@@ -101828,7 +101811,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7000,
+          "price": 7100,
           "url": "https://kaitori-homura.com/products/5443"
         },
         "shouten": {
@@ -101871,11 +101854,11 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 7000,
+          "price": 7100,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329432274"
         },
         "bluerocket": {
-          "price": 7000,
+          "price": 7100,
           "url": "https://bluerocket-tcg.com/products/83",
           "mode": "郵送"
         },
@@ -101904,7 +101887,7 @@
       },
       "prices": {
         "homura": {
-          "price": 10600,
+          "price": 10800,
           "url": "https://kaitori-homura.com/products/3465"
         },
         "shouten": {
@@ -101947,11 +101930,11 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 10600,
+          "price": 10800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431932"
         },
         "bluerocket": {
-          "price": 10600,
+          "price": 10800,
           "url": "https://bluerocket-tcg.com/products/82",
           "mode": "郵送"
         },
@@ -102124,7 +102107,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7400,
+          "price": 7500,
           "url": "https://kaitori-homura.com/products/3462"
         },
         "shouten": {
@@ -102167,11 +102150,11 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 7400,
+          "price": 7500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431185"
         },
         "bluerocket": {
-          "price": 7400,
+          "price": 7500,
           "url": "https://bluerocket-tcg.com/products/79",
           "mode": "郵送"
         },
@@ -102282,7 +102265,7 @@
       },
       "prices": {
         "homura": {
-          "price": 19200,
+          "price": 19500,
           "url": "https://kaitori-homura.com/products/3461"
         },
         "shouten": {
@@ -102321,11 +102304,11 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 19200,
+          "price": 19500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329427768"
         },
         "bluerocket": {
-          "price": 19200,
+          "price": 19500,
           "url": "https://bluerocket-tcg.com/products/78",
           "mode": "郵送"
         },
@@ -102354,7 +102337,7 @@
       },
       "prices": {
         "homura": {
-          "price": 19000,
+          "price": 19200,
           "url": "https://kaitori-homura.com/products/3460"
         },
         "shouten": {
@@ -102393,11 +102376,11 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 19000,
+          "price": 19200,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329427782"
         },
         "bluerocket": {
-          "price": 19000,
+          "price": 19200,
           "url": "https://bluerocket-tcg.com/products/77",
           "mode": "郵送"
         },
@@ -102426,7 +102409,7 @@
       },
       "prices": {
         "homura": {
-          "price": 17400,
+          "price": 17800,
           "url": "https://kaitori-homura.com/products/3457"
         },
         "shouten": {
@@ -102460,11 +102443,11 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 17400,
+          "price": 17800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329374659"
         },
         "bluerocket": {
-          "price": 17400,
+          "price": 17800,
           "url": "https://bluerocket-tcg.com/products/74",
           "mode": "郵送"
         },
@@ -102631,7 +102614,7 @@
       },
       "prices": {
         "homura": {
-          "price": 15500,
+          "price": 16000,
           "url": "https://kaitori-homura.com/products/3454"
         },
         "shouten": {
@@ -102665,11 +102648,11 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 15500,
+          "price": 16000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329362342"
         },
         "bluerocket": {
-          "price": 15500,
+          "price": 16000,
           "url": "https://bluerocket-tcg.com/products/71",
           "mode": "郵送"
         },
@@ -102766,7 +102749,7 @@
       },
       "prices": {
         "homura": {
-          "price": 14500,
+          "price": 14600,
           "url": "https://kaitori-homura.com/products/3452"
         },
         "shouten": {
@@ -102800,11 +102783,11 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 14500,
+          "price": 14600,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329361352"
         },
         "bluerocket": {
-          "price": 14500,
+          "price": 14600,
           "url": "https://bluerocket-tcg.com/products/69",
           "mode": "郵送"
         },
@@ -103102,7 +103085,7 @@
       },
       "prices": {
         "homura": {
-          "price": 10300,
+          "price": 10500,
           "url": "https://kaitori-homura.com/products/3447"
         },
         "shouten": {
@@ -103136,11 +103119,11 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 10300,
+          "price": 10500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329394831"
         },
         "bluerocket": {
-          "price": 10300,
+          "price": 10500,
           "url": "https://bluerocket-tcg.com/products/64",
           "mode": "郵送"
         },
@@ -103236,7 +103219,7 @@
       },
       "prices": {
         "homura": {
-          "price": 15500,
+          "price": 15600,
           "url": "https://kaitori-homura.com/products/3445"
         },
         "shouten": {
@@ -103270,11 +103253,11 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 15500,
+          "price": 15600,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329394824"
         },
         "bluerocket": {
-          "price": 15500,
+          "price": 15600,
           "url": "https://bluerocket-tcg.com/products/62",
           "mode": "郵送"
         },
@@ -103437,7 +103420,7 @@
       },
       "prices": {
         "homura": {
-          "price": 12700,
+          "price": 12800,
           "url": "https://kaitori-homura.com/products/3442"
         },
         "shouten": {
@@ -103471,11 +103454,11 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 12700,
+          "price": 12800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329391397"
         },
         "bluerocket": {
-          "price": 12700,
+          "price": 12800,
           "url": "https://bluerocket-tcg.com/products/59",
           "mode": "郵送"
         },
@@ -103504,7 +103487,7 @@
       },
       "prices": {
         "homura": {
-          "price": 15000,
+          "price": 15500,
           "url": "https://kaitori-homura.com/products/3441"
         },
         "shouten": {
@@ -103543,11 +103526,11 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 15000,
+          "price": 15500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329346014"
         },
         "bluerocket": {
-          "price": 15000,
+          "price": 15500,
           "url": "https://bluerocket-tcg.com/products/58",
           "mode": "郵送"
         },
@@ -103648,7 +103631,7 @@
       },
       "prices": {
         "homura": {
-          "price": 8800,
+          "price": 9000,
           "url": "https://kaitori-homura.com/products/3438"
         },
         "shouten": {
@@ -103682,7 +103665,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "bluerocket": {
-          "price": 8800,
+          "price": 9000,
           "url": "https://bluerocket-tcg.com/products/55",
           "mode": "郵送"
         },
@@ -103836,7 +103819,7 @@
       },
       "prices": {
         "homura": {
-          "price": 14000,
+          "price": 14100,
           "url": "https://kaitori-homura.com/products/3435"
         },
         "shouten": {
@@ -103870,7 +103853,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "bluerocket": {
-          "price": 14000,
+          "price": 14100,
           "url": "https://bluerocket-tcg.com/products/52",
           "mode": "郵送"
         },
@@ -103899,7 +103882,7 @@
       },
       "prices": {
         "homura": {
-          "price": 9200,
+          "price": 9300,
           "url": "https://kaitori-homura.com/products/3434"
         },
         "shouten": {
@@ -103928,7 +103911,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "bluerocket": {
-          "price": 9200,
+          "price": 9300,
           "url": "https://bluerocket-tcg.com/products/51",
           "mode": "郵送"
         },
@@ -103957,7 +103940,7 @@
       },
       "prices": {
         "homura": {
-          "price": 25300,
+          "price": 25600,
           "url": "https://kaitori-homura.com/products/3439"
         },
         "shouten": {
@@ -103995,11 +103978,11 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 25300,
+          "price": 25600,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329373362"
         },
         "bluerocket": {
-          "price": 25300,
+          "price": 25600,
           "url": "https://bluerocket-tcg.com/products/56",
           "mode": "郵送"
         },
@@ -104028,7 +104011,7 @@
       },
       "prices": {
         "homura": {
-          "price": 18400,
+          "price": 18500,
           "url": "https://kaitori-homura.com/products/3433"
         },
         "toban": {
@@ -104049,7 +104032,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "bluerocket": {
-          "price": 18400,
+          "price": 18500,
           "url": "https://bluerocket-tcg.com/products/50",
           "mode": "郵送"
         },
@@ -104331,7 +104314,7 @@
       },
       "prices": {
         "homura": {
-          "price": 14500,
+          "price": 15000,
           "url": "https://kaitori-homura.com/products/3426"
         },
         "toban": {
@@ -104344,7 +104327,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "bluerocket": {
-          "price": 14500,
+          "price": 15000,
           "url": "https://bluerocket-tcg.com/products/43",
           "mode": "郵送"
         },
@@ -104369,7 +104352,7 @@
       },
       "prices": {
         "homura": {
-          "price": 21500,
+          "price": 21600,
           "url": "https://kaitori-homura.com/products/3425"
         },
         "toban": {
@@ -104386,7 +104369,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "bluerocket": {
-          "price": 21500,
+          "price": 21600,
           "url": "https://bluerocket-tcg.com/products/42",
           "mode": "郵送"
         },
@@ -104572,7 +104555,7 @@
       },
       "prices": {
         "homura": {
-          "price": 215000,
+          "price": 216000,
           "url": "https://kaitori-homura.com/products/3420"
         },
         "keitaigod": {
@@ -104585,7 +104568,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "bluerocket": {
-          "price": 215000,
+          "price": 216000,
           "url": "https://bluerocket-tcg.com/products/37",
           "mode": "郵送"
         },
@@ -104610,7 +104593,7 @@
       },
       "prices": {
         "homura": {
-          "price": 114000,
+          "price": 116000,
           "url": "https://kaitori-homura.com/products/3421"
         },
         "keitaigod": {
@@ -104623,7 +104606,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "bluerocket": {
-          "price": 114000,
+          "price": 116000,
           "url": "https://bluerocket-tcg.com/products/38",
           "mode": "郵送"
         },
@@ -104887,7 +104870,7 @@
       },
       "prices": {
         "homura": {
-          "price": 45000,
+          "price": 46000,
           "url": "https://kaitori-homura.com/products/3417"
         },
         "toban": {
@@ -104904,7 +104887,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "bluerocket": {
-          "price": 45000,
+          "price": 46000,
           "url": "https://bluerocket-tcg.com/products/34",
           "mode": "郵送"
         },
@@ -106478,7 +106461,7 @@
       "release": "2026-11-27",
       "prices": {
         "homura": {
-          "price": 6100,
+          "price": 6200,
           "url": "https://kaitori-homura.com/products/10928"
         },
         "toban": {
@@ -108521,7 +108504,7 @@
           "url": "https://www.masai-tcg.com/products/op15"
         },
         "shinsoku": {
-          "price": 7600,
+          "price": 7400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -108623,7 +108606,7 @@
           "url": "https://www.masai-tcg.com/products/op14"
         },
         "shinsoku": {
-          "price": 7900,
+          "price": 7800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -108823,7 +108806,7 @@
           "url": "https://www.masai-tcg.com/products/op09"
         },
         "shinsoku": {
-          "price": 14600,
+          "price": 14500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -160658,7 +160641,7 @@
       },
       "prices": {
         "kaikyo": {
-          "price": 174000,
+          "price": 175000,
           "url": "https://www.mobile-ichiban.com/Prod/2/09"
         },
         "toban": {
