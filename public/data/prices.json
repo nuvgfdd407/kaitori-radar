@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:45:15+09:00",
+  "updated_at": "2026-12-19T14:59:44+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T14:59:44+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T14:59:44+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T14:59:44+09:00"
     },
     {
       "id": "guild",
@@ -370,7 +373,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5796"
         },
         "morimori": {
-          "price": 53600,
+          "price": 53800,
           "url": "https://www.morimori-kaitori.jp/category/0104001/product/295062"
         },
         "keitaigod": {
@@ -14300,7 +14303,7 @@
           "url": "https://kaitoritojo.jp/products/cmwujef4o00ae01mlah7141iu"
         },
         "guild": {
-          "price": 16500,
+          "price": 16900,
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872417525"
         },
         "somurie": {
@@ -14351,7 +14354,7 @@
           "url": "https://kaitoritojo.jp/products/cmwujgaan00ag01mlixuqujvc"
         },
         "guild": {
-          "price": 14800,
+          "price": 15200,
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872417501"
         }
       }
@@ -68200,7 +68203,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1757736500-856118"
         },
         "kaden": {
-          "price": 32800,
+          "price": 32500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QFZ65WXT"
         }
       }
@@ -101642,7 +101645,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 6600,
+          "price": 6400,
           "url": "https://www.masai-tcg.com/products/m6"
         },
         "shinsoku": {
@@ -115923,10 +115926,6 @@
           "price": 160000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 215000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 170000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/059-055-SM9A-B/"
@@ -117165,6 +117164,10 @@
         "shinsoku": {
           "price": 64900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 71500,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 74000,
@@ -127563,6 +127566,10 @@
           "price": 8000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 9100,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 8000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/218-187-SV8A-B/"
@@ -130153,10 +130160,6 @@
         "shinsoku": {
           "price": 960000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 1080000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 900000,
@@ -140391,10 +140394,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 16000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 16000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -155575,7 +155574,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 6500,
+          "price": 6700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FSMVBKUG"
         },
         "mirai": {
@@ -156732,7 +156731,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=game&nowpage=3"
         },
         "kaden": {
-          "price": 3100,
+          "price": 3000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NINWLCXP"
         },
         "mobax": {
