@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:44:40+09:00",
+  "updated_at": "2026-12-19T15:59:48+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T15:59:48+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T15:59:48+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T15:59:48+09:00"
     },
     {
       "id": "guild",
@@ -1787,7 +1790,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 42600,
+          "price": 42400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XFXQIJWW"
         },
         "mirai": {
@@ -12122,7 +12125,7 @@
           "url": "https://sakumoba.jp/accessories/meta-vr/meta-quest-3s/"
         },
         "kaden": {
-          "price": 63200,
+          "price": 60200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3V6OJQ9EW"
         },
         "mirai": {
@@ -15510,7 +15513,7 @@
           "url": "https://kaitori-homura.com/products/6896"
         },
         "kaden": {
-          "price": 4300,
+          "price": 4100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3R0W1OSN5"
         }
       }
@@ -63467,7 +63470,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 231900,
+          "price": 180000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VNIV6ED8"
         }
       }
@@ -90714,7 +90717,7 @@
           "url": "https://www.1-chome.com/productDetail/1232/1495"
         },
         "morimori": {
-          "price": 17000,
+          "price": 18700,
           "url": "https://www.morimori-kaitori.jp/category/0304012/product/303930"
         },
         "keitaigod": {
@@ -101844,7 +101847,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462424"
         },
         "base": {
-          "price": 17500,
+          "price": 17000,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -101941,7 +101944,7 @@
           "url": "https://www.masai-tcg.com/products/m6"
         },
         "shinsoku": {
-          "price": 6600,
+          "price": 6500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -102839,7 +102842,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 17500,
+          "price": 18300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WPSWXVKU",
           "note": "正規代理店の購入証明が必要"
         },
@@ -106496,7 +106499,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XWDWNK0J"
         },
         "guild": {
-          "price": 10000,
+          "price": 9500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462189"
         },
         "somurie": {
@@ -107606,11 +107609,11 @@
       },
       "prices": {
         "homura": {
-          "price": 1700,
+          "price": 1800,
           "url": "https://kaitori-homura.com/products/5633"
         },
         "bluerocket": {
-          "price": 1700,
+          "price": 1800,
           "url": "https://bluerocket-tcg.com/products/160",
           "mode": "郵送"
         }
@@ -109349,7 +109352,7 @@
           "url": "https://kaitori-mirai.com/%E6%9C%AA%E9%96%8B%E5%B0%81box-one-piece-%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%91%E3%83%83%E3%82%AF-%E6%B1%BA%E6%88%A6%E3%81%AE%E5%88%BB-op-16-box"
         },
         "base": {
-          "price": 7400,
+          "price": 7600,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109409,7 +109412,7 @@
           "url": "https://kaitori-mirai.com/%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4bandai-one-piece%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%91%E3%83%83%E3%82%AF-%E7%A5%9E%E3%81%AE%E5%B3%B6%E3%81%AE%E5%86%92%E9%99%BAop-15-box24%E3%83%91%E3%83%83%E3%82%AF%E5%85%A5%E3%82%8A"
         },
         "base": {
-          "price": 8100,
+          "price": 8300,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109470,7 +109473,7 @@
           "url": "https://kaitori-mirai.com/one-piece-%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%88%E3%83%A9%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC-egghead-crisis-%E3%82%A8%E3%83%83%E3%82%B0%E3%83%98%E3%83%83%E3%83%89-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%B7%E3%82%B9-eb-04"
         },
         "base": {
-          "price": 12800,
+          "price": 13300,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109531,7 +109534,7 @@
           "url": "https://kaitori-mirai.com/op-14-%E8%92%BC%E6%B5%B7%E3%81%AE%E4%B8%83%E5%82%91"
         },
         "base": {
-          "price": 8100,
+          "price": 8400,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109592,7 +109595,7 @@
           "url": "https://kaitori-mirai.com/one-piece%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%88%E3%83%A9%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC-one-piece-heroines-editioneb-03"
         },
         "base": {
-          "price": 11000,
+          "price": 11200,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109653,7 +109656,7 @@
           "url": "https://kaitori-mirai.com/op-13-%E5%8F%97%E3%81%91%E7%B6%99%E3%81%8C%E3%82%8C%E3%82%8B%E6%84%8F%E5%BF%97"
         },
         "base": {
-          "price": 15300,
+          "price": 16200,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109714,7 +109717,7 @@
           "url": "https://kaitori-mirai.com/one-piece%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC-one-piece-card-the-best-vol2prb-02"
         },
         "base": {
-          "price": 8800,
+          "price": 9000,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109771,7 +109774,7 @@
           "url": "https://www.morimori-kaitori.jp/category/2403/product/331580"
         },
         "base": {
-          "price": 14200,
+          "price": 14800,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109836,7 +109839,7 @@
           "url": "https://kaitori-mirai.com/one-piece%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-%E7%A5%9E%E9%80%9F%E3%81%AE%E6%8B%B3op-11"
         },
         "base": {
-          "price": 20500,
+          "price": 20000,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109897,7 +109900,7 @@
           "url": "https://kaitori-mirai.com/eb-02-anime-25th-collection"
         },
         "base": {
-          "price": 20100,
+          "price": 20000,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109958,7 +109961,7 @@
           "url": "https://kaitori-mirai.com/op-10-%E7%8E%8B%E6%97%8F%E3%81%AE%E8%A1%80%E7%B5%B1"
         },
         "base": {
-          "price": 11500,
+          "price": 11300,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -110085,7 +110088,7 @@
           "url": "https://kaitori-mirai.com/one-piece%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC-one-piece-card-the-bestprb-01"
         },
         "base": {
-          "price": 18000,
+          "price": 17500,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -110146,7 +110149,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4294"
         },
         "base": {
-          "price": 10000,
+          "price": 10500,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -110211,7 +110214,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GGPCGNKL"
         },
         "base": {
-          "price": 12100,
+          "price": 11100,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -113224,10 +113227,6 @@
           "price": 484000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 520000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 520000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -113905,10 +113904,6 @@
         "shinsoku": {
           "price": 319000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 360000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 305000,
@@ -115094,10 +115089,6 @@
         "shinsoku": {
           "price": 231000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 278000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 270000,
@@ -130475,10 +130466,6 @@
         "lounge": {
           "price": 4600,
           "url": "https://kaitori.toreca-lounge.com/product/5geCBOV2E4lPl4zte7dFO8"
-        },
-        "torecabank_store": {
-          "price": 4800,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -135935,6 +135922,10 @@
         "torecabank": {
           "price": 350000,
           "url": "https://store.torecabank.com/mail_buy_list"
+        },
+        "torecabank_store": {
+          "price": 350000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 315000,
