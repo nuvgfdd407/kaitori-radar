@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:44:47+09:00",
+  "updated_at": "2026-12-19T17:59:43+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-19T17:44:47+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2026-12-19T17:44:47+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -92,8 +90,7 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": false,
-      "failing_since": "2026-12-19T17:44:47+09:00"
+      "ok": true
     },
     {
       "id": "dragon",
@@ -156,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-19T17:44:47+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -530,7 +526,7 @@
           "url": "https://linx-as.co.jp/services/game/nintendoswitch"
         },
         "jcka": {
-          "price": 81500,
+          "price": 81000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-nintendo/"
         },
         "base": {
@@ -20207,7 +20203,7 @@
           "url": "https://www.1-chome.com/productDetail/1374/1936"
         },
         "toban": {
-          "price": 176500,
+          "price": 177500,
           "url": "https://tobansyoji.co.jp/product/iphone-17-pro-256gb/"
         },
         "rudeya": {
@@ -20319,7 +20315,7 @@
           "url": "https://www.1-chome.com/productDetail/1374/1936"
         },
         "toban": {
-          "price": 184000,
+          "price": 185000,
           "url": "https://tobansyoji.co.jp/product/iphone-17-pro-256gb/"
         },
         "rudeya": {
@@ -20436,7 +20432,7 @@
           "url": "https://www.1-chome.com/productDetail/1374/1936"
         },
         "toban": {
-          "price": 182000,
+          "price": 183000,
           "url": "https://tobansyoji.co.jp/product/iphone-17-pro-256gb/"
         },
         "rudeya": {
@@ -23876,7 +23872,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 136000,
+          "price": 137000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -23980,7 +23976,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 136000,
+          "price": 137000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -59962,7 +59958,7 @@
           "url": "https://www.1-chome.com/wineDetail/11227/11263"
         },
         "rudeya": {
-          "price": 686300,
+          "price": 690800,
           "url": "https://kaitori-rudeya.com/product/item/5693"
         },
         "morimori": {
@@ -61482,7 +61478,7 @@
           "url": "https://www.1-chome.com/wineDetail/7506/7536"
         },
         "rudeya": {
-          "price": 96400,
+          "price": 100700,
           "url": "https://kaitori-rudeya.com/product/item/5369"
         },
         "morimori": {
@@ -97535,7 +97531,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7183"
         },
         "morimori": {
-          "price": 55000,
+          "price": 56000,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/306742"
         },
         "keitaigod": {
@@ -106431,7 +106427,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/3/04"
         },
         "toban": {
-          "price": 9000,
+          "price": 8500,
           "url": "https://tobansyoji.co.jp/product/%e6%9d%a5%e5%ba%97%e5%b0%82%e7%94%a8%e3%80%8030th-celebration-%e3%83%97%e3%83%ac%e3%83%9f%e3%82%a2%e3%83%a0%e3%83%87%e3%83%83%e3%82%ad%e3%82%bb%e3%83%83%e3%83%88-%e3%82%a8%e3%83%bc%e3%83%95%e3%82%a3/"
         },
         "rudeya": {
@@ -123581,6 +123577,10 @@
           "price": 30700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 33000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 34000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -123691,10 +123691,6 @@
         "shinsoku": {
           "price": 16700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 19000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 17000,
@@ -161043,7 +161039,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370554564"
         },
         "jcka": {
-          "price": 13200,
+          "price": 13000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-nintendo/"
         }
       }
