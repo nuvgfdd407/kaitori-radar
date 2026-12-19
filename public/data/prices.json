@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:59:27+09:00",
+  "updated_at": "2026-12-19T13:14:49+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T13:14:49+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T13:14:49+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T13:14:49+09:00"
     },
     {
       "id": "guild",
@@ -9885,7 +9888,7 @@
       },
       "prices": {
         "kaikyo": {
-          "price": 79000,
+          "price": 76000,
           "url": "https://www.mobile-ichiban.com/Prod/2/14"
         },
         "ichome": {
@@ -9983,7 +9986,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=2"
         },
         "kaden": {
-          "price": 41100,
+          "price": 40400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VVWZ0NAC",
           "note": "正規代理店の購入証明が必要"
         }
@@ -10025,7 +10028,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=2"
         },
         "kaden": {
-          "price": 51100,
+          "price": 51300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MH4JA2SU",
           "note": "正規代理店の購入証明が必要"
         }
@@ -13414,7 +13417,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6484"
         },
         "kaden": {
-          "price": 8300,
+          "price": 8500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3PY9JBVQ7"
         },
         "mirai": {
@@ -15586,6 +15589,11 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
+        "jcka": {
+          "price": 208500,
+          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
+          "note": "Apple Storeで購入した証明が必要"
+        },
         "onmyplan": {
           "price": 193000,
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
@@ -15697,6 +15705,11 @@
           "price": 195000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
+        },
+        "jcka": {
+          "price": 208500,
+          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
+          "note": "Apple Storeで購入した証明が必要"
         },
         "onmyplan": {
           "price": 193000,
@@ -15810,6 +15823,11 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
+        "jcka": {
+          "price": 207500,
+          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
+          "note": "Apple Storeで購入した証明が必要"
+        },
         "onmyplan": {
           "price": 193000,
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
@@ -15921,6 +15939,11 @@
           "price": 195000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
+        },
+        "jcka": {
+          "price": 207500,
+          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
+          "note": "Apple Storeで購入した証明が必要"
         },
         "onmyplan": {
           "price": 193000,
@@ -21952,7 +21975,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 278000,
+          "price": 278100,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%902tb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22056,7 +22079,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 278000,
+          "price": 278100,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%902tb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22160,7 +22183,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 278000,
+          "price": 278100,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%902tb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -65798,7 +65821,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1789700081-666327"
         },
         "kaden": {
-          "price": 55000,
+          "price": 54500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3X9CQWW2I"
         },
         "hachi": {
@@ -96671,7 +96694,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 55800,
+          "price": 56500,
           "url": "https://www.1-chome.com/productDetail/1419/2021"
         },
         "rudeya": {
@@ -96745,7 +96768,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 55800,
+          "price": 56500,
           "url": "https://www.1-chome.com/productDetail/1419/2021"
         },
         "rudeya": {
@@ -96819,7 +96842,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 55800,
+          "price": 56500,
           "url": "https://www.1-chome.com/productDetail/1419/2021"
         },
         "rudeya": {
@@ -96893,7 +96916,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 55800,
+          "price": 56500,
           "url": "https://www.1-chome.com/productDetail/1419/2021"
         },
         "rudeya": {
@@ -96967,7 +96990,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 55800,
+          "price": 56500,
           "url": "https://www.1-chome.com/productDetail/1419/2021"
         },
         "rudeya": {
@@ -97041,7 +97064,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 55800,
+          "price": 56500,
           "url": "https://www.1-chome.com/productDetail/1419/2021"
         },
         "rudeya": {
@@ -97115,7 +97138,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 65500,
+          "price": 67000,
           "url": "https://www.1-chome.com/productDetail/1420/2022"
         },
         "rudeya": {
@@ -97189,7 +97212,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 66000,
+          "price": 67500,
           "url": "https://www.1-chome.com/productDetail/1420/2022"
         },
         "rudeya": {
@@ -97263,7 +97286,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 66000,
+          "price": 67500,
           "url": "https://www.1-chome.com/productDetail/1420/2022"
         },
         "rudeya": {
@@ -97337,7 +97360,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 66000,
+          "price": 67500,
           "url": "https://www.1-chome.com/productDetail/1420/2022"
         },
         "rudeya": {
@@ -97411,7 +97434,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 66000,
+          "price": 67500,
           "url": "https://www.1-chome.com/productDetail/1420/2022"
         },
         "rudeya": {
@@ -97485,7 +97508,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/02"
         },
         "ichome": {
-          "price": 66000,
+          "price": 67500,
           "url": "https://www.1-chome.com/productDetail/1420/2022"
         },
         "rudeya": {
@@ -114339,7 +114362,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/7dlEzvJwYQyVm0NINny70S"
         },
         "shinsoku": {
-          "price": 152000,
+          "price": 155000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -121236,7 +121259,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 23200,
+          "price": 27500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -131175,7 +131198,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 7300,
+          "price": 8100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -132289,6 +132312,10 @@
         "lounge": {
           "price": 7900,
           "url": "https://kaitori.toreca-lounge.com/product/1TrzRC5uWqNXBSQEaHUgJU"
+        },
+        "torecabank": {
+          "price": 9000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 9800,
@@ -134561,10 +134588,6 @@
         "source": "買取ホムラ"
       },
       "prices": {
-        "torecabank": {
-          "price": 9000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 9000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -135005,12 +135028,7 @@
         "origin": "https://d1a0jozt44u693.cloudfront.net/r4hhxz086jpoq5y24qn3a8klspg6",
         "source": "買取ホムラ"
       },
-      "prices": {
-        "torecabank_store": {
-          "price": 8100,
-          "url": "https://store.torecabank.com/kaitori_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-39e381bf1a",
@@ -143993,7 +144011,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/Q37TggtMea5UGlflI6xx5wOGUNVVwQPeKjRs5O3d.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 16700,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-10cca748d4",
@@ -144068,7 +144091,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/wnTPzdaXTNHLAGxgyIIBRxyW41YUFdk6aoSfH8Rf.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 28000,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-23c5329eaa",
@@ -144081,7 +144109,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/zogdplbrGlvk7HAPCjxrChlw8HG8fyOqv0uLsCKm.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 24800,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-bef8199d44",
@@ -144159,7 +144192,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/C9sSRKwzaGiv0Y4tjFcgrWSC80vEPeYymQRBkPwu.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 10800,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-9e4f0300b3",
@@ -144216,7 +144254,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/swnHgiBEeiLDiJbl7VSA2FpFAnq58UpzIz5c09gp.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 8000,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-78e2f3291b",
@@ -144320,7 +144363,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/zpBBzzS3JPPd5My3MJFtm57qvL3UvNlP2pQB84He.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 8000,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-a4b7cb27bc",
@@ -144398,7 +144446,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/RFtTJLJpp4VrQfIqxy41niEu4zquT9iTxRKgMetY.png",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 6200,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-b08a210903",
@@ -145285,7 +145338,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/twYNN6DxJ3yaPDNA7mDlZC5znwzyWryGuDbGTIUs.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 18200,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-426f9835ac",
@@ -146710,7 +146768,12 @@
         "origin": "https://fexadnveyuqduiujewrc.supabase.co/storage/v1/object/public/cards/b2a5b2b0-0834-4ceb-8b17-21d1e11f2c67.png",
         "source": "トレカバース"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 36800,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-5a06e373a0",
@@ -146736,7 +146799,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/jNlOr7U6pnChJOCTaxVAdFW9RykXsykZIefe7HL6.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 33400,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-ced2d67704",
@@ -146871,7 +146939,12 @@
         "origin": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAO2600000543/20260918/1789672971057-b93df3e4fee0680e.png",
         "source": "シンソク"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 5800,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-0cd4dce0af",
@@ -146897,7 +146970,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/U4oNQ353BUX3WJGdgREYLlI9DPqBi59ibyaA9uKu.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 5600,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-b62d09d315",
@@ -147093,7 +147171,12 @@
         "origin": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAO2400003510/20260827/1787771728538-dabd285cd1a49ba9.png",
         "source": "シンソク"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 8400,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-7371d0ae60",
@@ -147119,7 +147202,12 @@
         "origin": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAO2500000954/20260715/1784070514794-75468fa2e46904a8.png",
         "source": "シンソク"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 5900,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-9067ba3c01",
@@ -147132,7 +147220,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/S14fifHjNr1XP1KtcXEVjKJ0OSbxktQaxp8qpUdQ.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 12900,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-6a424649f6",
@@ -147332,7 +147425,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/FgkHvYDgW6Cjj823Cz5DwK1cdS755AGc68RJvlw2.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 17600,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-8c4e9ab4ba",
@@ -147345,7 +147443,12 @@
         "origin": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAO2300025512/20260827/1787775535612-0e487f3a32bf9d88.png",
         "source": "シンソク"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 21100,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-086d7d7801",
@@ -147454,7 +147557,12 @@
         "origin": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAO2400003509/20260701/1782850381836-7918d03e3cf07f76.png",
         "source": "シンソク"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 11600,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-22e8741d9d",
@@ -147532,7 +147640,12 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/8hkz0QzwiTc98IlF2rAe9PilTDPVFZuj649UVigo.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 6000,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-1721e48938",
@@ -147558,7 +147671,12 @@
         "origin": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAO2300025597/20260823/1787455426365-530c282d4af0d8fe.png",
         "source": "シンソク"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 11900,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-1c91890951",
@@ -147610,7 +147728,12 @@
         "origin": "https://fexadnveyuqduiujewrc.supabase.co/storage/v1/object/public/cards/e9c97778-7c81-4657-9ef4-3c3c442f5b6a.png",
         "source": "トレカバース"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 6000,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-c0c4a3e585",
@@ -147745,7 +147868,12 @@
         "origin": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAO2300025503/20260823/1787436706971-8a2a612f19e4d464.png",
         "source": "シンソク"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 7800,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-84fef64830",
@@ -147810,7 +147938,12 @@
         "origin": "https://storage.googleapis.com/shinsoku-tcg-public/items/IAO2300025613/20260402/1775077190503-6ce5a62b111b15d6.png",
         "source": "シンソク"
       },
-      "prices": {}
+      "prices": {
+        "shinsoku": {
+          "price": 6000,
+          "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        }
+      }
     },
     {
       "jan": "psa-43fbf9a2dc",
@@ -153346,7 +153479,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=260&cat3=&page=2"
         },
         "kaden": {
-          "price": 5400,
+          "price": 5200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JUYQ7WEB"
         },
         "mirai": {
@@ -160358,7 +160491,7 @@
           "url": "https://tobansyoji.co.jp/product/ricoh-wg-80-%e3%82%aa%e3%83%ac%e3%83%b3%e3%82%b8/"
         },
         "kaden": {
-          "price": 34500,
+          "price": 35000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IRWWNUK3"
         }
       }
