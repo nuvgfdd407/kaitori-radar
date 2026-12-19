@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:14:54+09:00",
+  "updated_at": "2026-12-19T19:29:38+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-19T19:14:54+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2026-12-19T19:14:54+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -155,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-19T19:14:54+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -3948,7 +3945,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6169"
         },
         "morimori": {
-          "price": 133000,
+          "price": 134500,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/301671"
         },
         "keitaigod": {
@@ -34178,7 +34175,7 @@
           "url": "https://pocketmall.jp/huaz2/"
         },
         "kaden": {
-          "price": 129000,
+          "price": 131200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BCPUNZIJ"
         },
         "mobax": {
@@ -55315,7 +55312,7 @@
           "url": "https://www.1-chome.com/wineDetail/10776/10812"
         },
         "rudeya": {
-          "price": 193500,
+          "price": 162400,
           "url": "https://kaitori-rudeya.com/product/item/7477"
         },
         "morimori": {
@@ -55361,7 +55358,7 @@
           "url": "https://www.1-chome.com/wineDetail/11203/11239"
         },
         "rudeya": {
-          "price": 228600,
+          "price": 199800,
           "url": "https://kaitori-rudeya.com/product/item/7478"
         },
         "morimori": {
@@ -101836,6 +101833,10 @@
         "code": "llhat_4521329462233"
       },
       "prices": {
+        "homura": {
+          "price": 6600,
+          "url": "https://kaitori-homura.com/products/6933"
+        },
         "shouten": {
           "price": 6000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/26717"
@@ -102286,7 +102287,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 15000,
+          "price": 14800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431529"
         },
         "base": {
@@ -123584,10 +123585,6 @@
           "price": 30700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 33000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 34000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -125214,10 +125211,6 @@
           "price": 14000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 16000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 16000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -125342,10 +125335,6 @@
         "shinsoku": {
           "price": 11100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 13000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 13000,
@@ -135720,10 +135709,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 10000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 10000,
           "url": "https://store.torecabank.com/kaitori_list"
