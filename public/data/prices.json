@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:59:31+09:00",
+  "updated_at": "2026-12-19T19:14:54+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T19:14:54+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T19:14:54+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T19:14:54+09:00"
     },
     {
       "id": "guild",
@@ -7824,7 +7827,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/09"
         },
         "ichome": {
-          "price": 10600,
+          "price": 10500,
           "url": "https://www.1-chome.com/wineDetail/8688/8720"
         },
         "toban": {
@@ -7889,7 +7892,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/09"
         },
         "ichome": {
-          "price": 10600,
+          "price": 10500,
           "url": "https://www.1-chome.com/wineDetail/8684/8716"
         },
         "toban": {
@@ -7954,7 +7957,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/09"
         },
         "ichome": {
-          "price": 10500,
+          "price": 10400,
           "url": "https://www.1-chome.com/wineDetail/8686/8718"
         },
         "toban": {
@@ -8019,7 +8022,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/09"
         },
         "ichome": {
-          "price": 10500,
+          "price": 10300,
           "url": "https://www.1-chome.com/wineDetail/8687/8719"
         },
         "toban": {
@@ -8084,7 +8087,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/09"
         },
         "ichome": {
-          "price": 10600,
+          "price": 10300,
           "url": "https://www.1-chome.com/wineDetail/8685/8717"
         },
         "toban": {
@@ -10085,7 +10088,7 @@
           "url": "https://www.1-chome.com/wineDetail/10447/10480"
         },
         "morimori": {
-          "price": 52700,
+          "price": 67800,
           "url": "https://www.morimori-kaitori.jp/category/0503002/product/339096"
         },
         "kaden": {
@@ -55604,7 +55607,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-441232"
         },
         "kaden": {
-          "price": 363700,
+          "price": 364600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NNFZTHBK"
         }
       }
@@ -55650,7 +55653,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-438196"
         },
         "kaden": {
-          "price": 363700,
+          "price": 364600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ENHG8DIF"
         }
       }
@@ -55696,7 +55699,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-448298"
         },
         "kaden": {
-          "price": 373700,
+          "price": 374600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AQ8PSTFS"
         }
       }
@@ -55742,7 +55745,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-443653"
         },
         "kaden": {
-          "price": 373700,
+          "price": 374600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3W6ZX1XHS"
         }
       }
@@ -56134,7 +56137,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-511108"
         },
         "kaden": {
-          "price": 525700,
+          "price": 526600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3FPESU8A0"
         }
       }
@@ -59962,7 +59965,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5693"
         },
         "morimori": {
-          "price": 690500,
+          "price": 690600,
           "url": "https://www.morimori-kaitori.jp/category/0202/product/288349"
         },
         "quick": {
@@ -61612,7 +61615,7 @@
       },
       "prices": {
         "rudeya": {
-          "price": 142300,
+          "price": 199800,
           "url": "https://kaitori-rudeya.com/product/item/5372"
         },
         "morimori": {
@@ -102243,6 +102246,10 @@
         "code": "noahshoping_4521329431529"
       },
       "prices": {
+        "homura": {
+          "price": 14800,
+          "url": "https://kaitori-homura.com/products/3464"
+        },
         "shouten": {
           "price": 11000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24838"
@@ -102287,7 +102294,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 15000,
+          "price": 14800,
           "url": "https://bluerocket-tcg.com/products/81",
           "mode": "郵送"
         },
@@ -135713,6 +135720,10 @@
         "source": "トレカバンク"
       },
       "prices": {
+        "torecabank": {
+          "price": 10000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 10000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -146777,7 +146788,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 17700,
+          "price": 18400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -147020,7 +147031,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 9500,
+          "price": 9800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -148843,7 +148854,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 107000,
+          "price": 103000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -148973,7 +148984,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 56500,
+          "price": 58500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149009,7 +149020,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 49100,
+          "price": 49300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149058,7 +149069,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 39000,
+          "price": 40200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149094,7 +149105,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 28900,
+          "price": 28500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149112,7 +149123,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 27000,
+          "price": 26700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149130,7 +149141,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 33700,
+          "price": 33600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149202,7 +149213,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 19200,
+          "price": 19100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149274,7 +149285,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 14400,
+          "price": 14500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149292,7 +149303,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 18300,
+          "price": 19100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149431,7 +149442,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 14200,
+          "price": 14100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149631,7 +149642,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 25100,
+          "price": 25900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -149854,7 +149865,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 22000,
+          "price": 22100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
