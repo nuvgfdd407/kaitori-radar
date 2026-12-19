@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:29:33+09:00",
+  "updated_at": "2026-12-19T17:44:47+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T17:44:47+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T17:44:47+09:00"
     },
     {
       "id": "quick",
@@ -90,7 +92,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T17:44:47+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +156,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-19T17:44:47+09:00"
     },
     {
       "id": "guild",
@@ -55942,7 +55946,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-457765"
         },
         "kaden": {
-          "price": 383700,
+          "price": 384600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ILL3OD6R"
         }
       }
@@ -102243,10 +102247,6 @@
         "code": "noahshoping_4521329431529"
       },
       "prices": {
-        "homura": {
-          "price": 15000,
-          "url": "https://kaitori-homura.com/products/3464"
-        },
         "shouten": {
           "price": 11000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24838"
@@ -112434,7 +112434,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/682bX5ilNl8WK0JrGq8Isr"
         },
         "shinsoku": {
-          "price": 575000,
+          "price": 610000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -113355,7 +113355,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/0YSaZeoZuw9QAcvUxrBxvS"
         },
         "shinsoku": {
-          "price": 314000,
+          "price": 339000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -113913,7 +113913,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/01XBpMP5RQuOSUsG4ZrNnh"
         },
         "shinsoku": {
-          "price": 367000,
+          "price": 376000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -114835,7 +114835,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/0SIOSW42W2d8MQszep8j1Q"
         },
         "shinsoku": {
-          "price": 239000,
+          "price": 257000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -117221,7 +117221,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/7RW8BTIT7E7gY7nYz3a8Ew"
         },
         "shinsoku": {
-          "price": 81000,
+          "price": 80000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -117571,7 +117571,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/3oF4XlCnw0xwOJLXWcxWnz"
         },
         "shinsoku": {
-          "price": 101000,
+          "price": 98900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -118599,10 +118599,6 @@
         "shinsoku": {
           "price": 58100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 68000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 60000,
@@ -120977,10 +120973,6 @@
           "price": 26400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 31500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 28000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/262-172-S12A-B/"
@@ -123261,10 +123253,6 @@
           "price": 18400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 23500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 19000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/014-025-S8A-P-B/"
@@ -123592,10 +123580,6 @@
         "shinsoku": {
           "price": 30700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 33000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 34000,
@@ -131913,10 +131897,6 @@
         "torecabank": {
           "price": 5500,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 8500,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -132536,7 +132516,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 198000,
+          "price": 207000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -135052,6 +135032,10 @@
         "lounge": {
           "price": 9000,
           "url": "https://kaitori.toreca-lounge.com/product/1TrzRC5uWqNXBSQEaHUgJU"
+        },
+        "torecabank": {
+          "price": 9000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 9800,
@@ -141660,10 +141644,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 113000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 113000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -158913,7 +158893,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "tojo": {
-          "price": 5700,
+          "price": 5600,
           "url": "https://kaitoritojo.jp/products/cmxmtwrsr003001p804ercbb1"
         }
       }
