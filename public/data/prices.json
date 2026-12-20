@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:59:41+09:00",
+  "updated_at": "2026-12-20T16:14:33+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-20T15:59:41+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2026-12-20T15:59:41+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -92,8 +90,7 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": false,
-      "failing_since": "2026-12-20T15:59:41+09:00"
+      "ok": true
     },
     {
       "id": "dragon",
@@ -156,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-20T15:59:41+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -10971,7 +10967,7 @@
           "url": "https://www.1-chome.com/wineDetail/9675/9708"
         },
         "rudeya": {
-          "price": 82700,
+          "price": 82600,
           "url": "https://kaitori-rudeya.com/product/item/7053"
         },
         "morimori": {
@@ -73117,7 +73113,7 @@
           "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
-          "price": 166700,
+          "price": 158400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31IPKHYED"
         },
         "linxas": {
@@ -101776,7 +101772,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329463872"
         },
         "masai": {
-          "price": 41000,
+          "price": 40000,
           "url": "https://www.masai-tcg.com/products/30th-celebration-futuristic-box"
         },
         "mafia": {
@@ -109244,7 +109240,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/26983"
         },
         "toban": {
-          "price": 7300,
+          "price": 7000,
           "url": "https://tobansyoji.co.jp/product/%e3%80%90op-17%e3%80%91one-piece-cg-%e3%83%96%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc-%e4%b8%96%e7%95%8c%e6%9c%80%e5%bc%b7%e3%81%ae%e6%88%a6%e5%a3%ab/"
         },
         "rudeya": {
@@ -112042,6 +112038,10 @@
           "price": 968000,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
+        "torecabank_store": {
+          "price": 998000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 900000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/287-SM-P/"
@@ -113490,10 +113490,6 @@
           "price": 478000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 527000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 490000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/061-SM-P/"
@@ -113749,10 +113745,6 @@
         "shinsoku": {
           "price": 309000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 357000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 305000,
@@ -115811,7 +115803,7 @@
       },
       "prices": {
         "toban": {
-          "price": 150000,
+          "price": 145000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%82%b7%e3%83%ad%e3%83%8a-070-066/",
           "mode": "郵送"
         },
@@ -116675,7 +116667,7 @@
       },
       "prices": {
         "toban": {
-          "price": 78000,
+          "price": 86000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%94%e3%82%ab%e3%83%81%e3%83%a5%e3%82%a6-206-xy-p/",
           "mode": "郵送"
         },
@@ -117040,10 +117032,6 @@
         "shinsoku": {
           "price": 103000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 121000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 135000,
@@ -120441,10 +120429,6 @@
         "shinsoku": {
           "price": 38600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 46000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 49000,
@@ -126033,10 +126017,6 @@
           "price": 16100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 17000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 17000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/215-172-S12A-B/"
@@ -126817,6 +126797,10 @@
         "shinsoku": {
           "price": 8600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 10500,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 9000,
@@ -128810,10 +128794,6 @@
           "price": 12600,
           "url": "https://kaitori.toreca-lounge.com/product/55sb6GdUnH1pXCO5WPU0lw"
         },
-        "torecabank_store": {
-          "price": 13500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 9000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/062-187-SV8A-BM1/"
@@ -130327,7 +130307,7 @@
       },
       "prices": {
         "toban": {
-          "price": 2040000,
+          "price": 1980000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%a1%e3%82%ac%e3%83%88%e3%82%a6%e3%82%ad%e3%83%a7%e3%83%bc%e3%81%ae%e3%83%94%e3%82%ab%e3%83%81%e3%83%a5%e3%82%a6-204-xy-p/",
           "mode": "郵送"
         },
@@ -134152,7 +134132,7 @@
       },
       "prices": {
         "toban": {
-          "price": 455000,
+          "price": 450000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e6%97%a5%e6%9c%ac%e4%bb%a3%e8%a1%a8%e3%81%ae%e3%83%94%e3%82%ab%e3%83%81%e3%83%a5%e3%82%a6-050-xy-p/",
           "mode": "郵送"
         },
@@ -134197,7 +134177,7 @@
       },
       "prices": {
         "toban": {
-          "price": 365000,
+          "price": 335000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%9d%e3%82%b1%e3%83%86%e3%83%ac%e3%81%aead%e3%83%94%e3%82%ab%e3%83%81%e3%83%a5%e3%82%a6-056-xy-p/",
           "mode": "郵送"
         },
@@ -134386,7 +134366,7 @@
       },
       "prices": {
         "toban": {
-          "price": 76000,
+          "price": 84000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%81%aa%e3%81%bf%e3%81%ae%e3%82%8a%e3%83%94%e3%82%ab%e3%83%81%e3%83%a5%e3%82%a6-264-xy-p/",
           "mode": "郵送"
         },
