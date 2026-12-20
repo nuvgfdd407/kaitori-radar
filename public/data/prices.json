@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:44:36+09:00",
+  "updated_at": "2026-12-20T12:59:51+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-20T12:59:51+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-20T12:59:51+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-20T12:59:51+09:00"
     },
     {
       "id": "guild",
@@ -9334,7 +9337,7 @@
           "url": "https://kaumobile.jp/category/instant-camera/"
         },
         "kaden": {
-          "price": 43700,
+          "price": 45200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HQ1GWRXH"
         }
       }
@@ -58787,7 +58790,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw123ja/"
         },
         "kaden": {
-          "price": 137300,
+          "price": 135600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VSYUUBHU"
         },
         "linxas": {
@@ -101996,7 +101999,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 7000,
+          "price": 7200,
           "url": "https://www.masai-tcg.com/products/item-059302c957"
         },
         "mafia": {
@@ -102081,7 +102084,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 6700,
+          "price": 7100,
           "url": "https://www.masai-tcg.com/products/item-48963dea30"
         },
         "shinsoku": {
@@ -115946,10 +115949,6 @@
           "price": 129000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 157000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 140000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/079-XY-P/"
@@ -117833,10 +117832,6 @@
         "shinsoku": {
           "price": 86500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 92000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 96000,
@@ -125076,6 +125071,10 @@
         "shinsoku": {
           "price": 15000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 16500,
+          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -125657,10 +125656,6 @@
         "shinsoku": {
           "price": 14700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 17500,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 17500,
@@ -127108,10 +127103,6 @@
         "shinsoku": {
           "price": 9800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 11000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 13000,
@@ -133265,10 +133256,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 10000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 10000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -138663,12 +138650,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/AHP2ynvcGBilpQwGCG6kKOqPURS8M2wM1qONamGl.png",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "torecabank_store": {
-          "price": 24000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-6f9fde6383",
@@ -139683,10 +139665,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 27000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 27000,
           "url": "https://store.torecabank.com/kaitori_list"
