@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:45:17+09:00",
+  "updated_at": "2026-12-20T15:59:41+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-20T15:59:41+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-20T15:59:41+09:00"
     },
     {
       "id": "quick",
@@ -90,7 +92,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-20T15:59:41+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +156,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-20T15:59:41+09:00"
     },
     {
       "id": "guild",
@@ -68440,7 +68444,7 @@
         },
         "morimori": {
           "price": 33000,
-          "url": "https://www.morimori-kaitori.jp/category/0303001/product/344603"
+          "url": "https://www.morimori-kaitori.jp/category/0303001/product/344601"
         },
         "keitaigod": {
           "price": 33000,
@@ -106672,7 +106676,7 @@
           "url": "https://kaitori-mirai.com/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%ABbox-%E3%83%92%E3%83%AD%E3%82%B7%E3%83%9E"
         },
         "guild": {
-          "price": 10800,
+          "price": 10500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329427669"
         },
         "bluerocket": {
@@ -106726,7 +106730,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 9200,
+          "price": 9000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431277"
         },
         "bluerocket": {
@@ -106780,7 +106784,7 @@
           "url": "https://kaitori-mirai.com/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%ABbox%E3%83%95%E3%82%AF%E3%82%AA%E3%82%AB"
         },
         "guild": {
-          "price": 9100,
+          "price": 9000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431536"
         },
         "bluerocket": {
@@ -111454,10 +111458,6 @@
           "price": 2571000,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
-        "torecabank_store": {
-          "price": 2650000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 2550000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/208-XY-P/"
@@ -112041,10 +112041,6 @@
         "torecabank": {
           "price": 968000,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 998000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 900000,
@@ -114055,6 +114051,10 @@
           "price": 276000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 315000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 300000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/209-150-SM8B-B/"
@@ -115272,10 +115272,6 @@
         "shinsoku": {
           "price": 166000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 188000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 180000,
@@ -117088,10 +117084,6 @@
         "shinsoku": {
           "price": 90200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 108000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 92000,
@@ -121500,6 +121492,10 @@
         "shinsoku": {
           "price": 23700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 26500,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 24000,
@@ -126173,10 +126169,6 @@
         "shinsoku": {
           "price": 11000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 14500,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -126592,6 +126584,10 @@
         "shinsoku": {
           "price": 14400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 18000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 15000,
@@ -129470,10 +129466,6 @@
           "price": 6600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 8500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 7000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/207-187-SV8A-B/"
@@ -130057,10 +130049,6 @@
         "torecabank": {
           "price": 4800,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 4800,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -133420,6 +133408,10 @@
         "source": "トレカバンク"
       },
       "prices": {
+        "torecabank": {
+          "price": 10000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 10000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -146336,8 +146328,8 @@
       },
       "prices": {
         "lounge": {
-          "price": 875700,
-          "url": "https://kaitori.toreca-lounge.com/product/1Ed902WI0jFTDVLb8eiKug"
+          "price": 155000,
+          "url": "https://kaitori.toreca-lounge.com/product/50whcONlsGhDtdLxpOOpCs"
         },
         "shinsoku": {
           "price": 855000,
@@ -146969,7 +146961,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 355000,
+          "price": 360000,
           "url": "https://kaitori.toreca-lounge.com/product/6Sd3yqGvobfEXy7mCaShst"
         },
         "shinsoku": {
@@ -147082,7 +147074,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 161000,
+          "price": 195000,
           "url": "https://kaitori.toreca-lounge.com/product/5dI3c5y1JkjYaMxmpIFgyb"
         },
         "shinsoku": {
@@ -147104,7 +147096,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 170000,
+          "price": 205000,
           "url": "https://kaitori.toreca-lounge.com/product/2UNRAccHsja9CJu3Sc4Qmp"
         },
         "shinsoku": {
@@ -147178,7 +147170,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 98000,
+          "price": 100000,
           "url": "https://kaitori.toreca-lounge.com/product/5LFPD5L28cWfdcfZgZieNT"
         },
         "shinsoku": {
@@ -147252,7 +147244,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 91000,
+          "price": 105000,
           "url": "https://kaitori.toreca-lounge.com/product/465DOVpw7eXmzNG7GrKoo9"
         },
         "shinsoku": {
@@ -147287,7 +147279,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 88600,
+          "price": 100000,
           "url": "https://kaitori.toreca-lounge.com/product/6xvwHMEpi3ZaJhn0TxdC70"
         },
         "shinsoku": {
@@ -147379,7 +147371,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 74000,
+          "price": 80000,
           "url": "https://kaitori.toreca-lounge.com/product/68qDDmYSGQt4PkS0DENK07"
         },
         "shinsoku": {
@@ -148223,7 +148215,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 140000,
+          "price": 150000,
           "url": "https://kaitori.toreca-lounge.com/product/0nPOFN38dc7P59i9b3qZ7M"
         },
         "shinsoku": {
@@ -148335,7 +148327,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 121000,
+          "price": 123000,
           "url": "https://kaitori.toreca-lounge.com/product/6k2gu69UfPTuqjttzemsfd"
         },
         "shinsoku": {
@@ -149081,12 +149073,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/jNlOr7U6pnChJOCTaxVAdFW9RykXsykZIefe7HL6.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 32500,
-          "url": "https://kaitori.toreca-lounge.com/product/3NE5JzAziHnBl4EDJybneG"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-ced2d67704",
@@ -149389,7 +149376,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 155000,
+          "price": 130000,
           "url": "https://kaitori.toreca-lounge.com/product/4bGeM2eExRNhOZKn6FzXwW"
         },
         "shinsoku": {
@@ -149789,7 +149776,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 150000,
+          "price": 165000,
           "url": "https://kaitori.toreca-lounge.com/product/4UbU8NfoRpnasKButZYhWK"
         }
       }
@@ -150315,7 +150302,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 550000,
+          "price": 600000,
           "url": "https://kaitori.toreca-lounge.com/product/5umLutyE2wJL75xNYQXmXy"
         }
       }
@@ -150583,12 +150570,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/eWRolbzDb7NhlZ9cWZc7HJvpDkcBGUjiiRLkEazw.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 361000,
-          "url": "https://kaitori.toreca-lounge.com/product/4r1Hp540Oixlq92wJq65yT"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-4001b7e4e1",
@@ -152005,12 +151987,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/Xxo58enkl9dU17nqm1Wz0SGTUo5CaGSUZgzMN6HS.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 127000,
-          "url": "https://kaitori.toreca-lounge.com/product/5twMNQspyguf7JvnFfNCeb"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-164fb74d31",
@@ -152049,12 +152026,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/L4BKMQGceonDB2aBMGItHVFXQS9kyTzVNVhpowM8.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 51000,
-          "url": "https://kaitori.toreca-lounge.com/product/5BV7IcmmH33PdscKb3cIRz"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-14cc8d86ff",
@@ -152184,12 +152156,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/6kMesjN3dArjYgpsXxE8ry7nVBp3l4Rb99Q2lDG7.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 32100,
-          "url": "https://kaitori.toreca-lounge.com/product/0eR4o4y0mWV0XAG86Sv4X7"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-218fbc679b",
@@ -153255,12 +153222,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/0hfhdkBp6XnEQGsfaz9O5bnf5jXBZpJmZpQW5cEo.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 12700,
-          "url": "https://kaitori.toreca-lounge.com/product/68wrt3ThCPpEvhkEAcOq9V"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-b541f9f432",
@@ -154586,12 +154548,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/i9NXDsCZdL6rZ5f3DKJ6r69MmlDtqwXiT4Pn6fFc.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 156000,
-          "url": "https://kaitori.toreca-lounge.com/product/35wTBmSAE1qXnj6edOkoYZ"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-db6d053877",
@@ -154604,12 +154561,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/sAaG6qSWQ4vpXl3QHgGXkDts73QmeO30y5POFGFv.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 115000,
-          "url": "https://kaitori.toreca-lounge.com/product/4oHInPRrFxWoceJmB0UzaQ"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-1c82383e2d",
@@ -154622,12 +154574,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/WOitEzGumncXjinofwWOiF6nuDFojbD81K2tXGqV.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 297000,
-          "url": "https://kaitori.toreca-lounge.com/product/1Vr9Xq8M1cAHJ31KQFj6jG"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-669f2570d6",
@@ -154679,12 +154626,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/ZTHLlSjNML0xzrKlMco6MoUNFvQOwrZdatkoMlr4.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 31800,
-          "url": "https://kaitori.toreca-lounge.com/product/6a0XJU28cfjsqPMrw8RR8H"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-ad39643e65",
@@ -154749,12 +154691,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/mWRGqgxDdYy3Sj5EYa968yWGZAjAh9AJF7isHx3B.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 11200,
-          "url": "https://kaitori.toreca-lounge.com/product/36U763Nt4iJE0ULR7EuXyt"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-2f8e7e04cf",
@@ -154884,12 +154821,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/CmxvNjJCpaHnoWwxngqtRrRwd5lmxuw7odjDyyeh.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 27100,
-          "url": "https://kaitori.toreca-lounge.com/product/4sE9o20H1VtjKrRtMJJj41"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-c5c26a8a3c",
@@ -154915,12 +154847,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/y3eOsXA9guuh5XI5i1jLwsxn8kkpQeEuvzPmdN67.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 154000,
-          "url": "https://kaitori.toreca-lounge.com/product/5kTkPIuX19oK6cfBI6876V"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-101e92ae46",
@@ -154933,12 +154860,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/sL6nxmHj9FnktSzCwS72yJRJtBvKRuFMpSCcVH1r.png",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 23800,
-          "url": "https://kaitori.toreca-lounge.com/product/3T5lcD80DubQ1ulLqh2hhE"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-1e7271afae",
@@ -154951,12 +154873,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/NmNCROmHCX9C9Y2vN3VZDU4H05pDlREG7d87mrgO.png",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 14800,
-          "url": "https://kaitori.toreca-lounge.com/product/5nltviFJwAoFJdxrgfpgw2"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-8d3655377d",
@@ -154969,12 +154886,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/7VDvZwnFTmDvASKhx5vR1E4L6yqoQMRCES1JH4gL.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 106000,
-          "url": "https://kaitori.toreca-lounge.com/product/4fremRfYpZWlMA4JfnEFJr"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-1ddf3ab17f",
@@ -155000,12 +154912,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/SlpxjYWzyVliRfG5Wq06mxKvxMmhbkgW2pBW0Q58.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 25500,
-          "url": "https://kaitori.toreca-lounge.com/product/50kRhjtP9sP38uPUREaCiu"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-c597b3821f",
@@ -155031,12 +154938,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/HqycrPTiFSTOsgnGRnPObKaAIsuRkJqEtD4PxsKR.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 17300,
-          "url": "https://kaitori.toreca-lounge.com/product/5LLHGznlgYG459wcoYsBsC"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-faf3d55101",
@@ -155049,12 +154951,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/MMbZXjXsvnx27CM7GnewnqQxXk7ZcRFoPOyP03CA.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 365000,
-          "url": "https://kaitori.toreca-lounge.com/product/6fnaviPPdPrBPQbiwTI0Py"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-dae0eec8da",
@@ -155080,12 +154977,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/U7Bj7CLCCEJoYqbSTEBNOFJx14DVKmo6DWmTlU6T.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 9300,
-          "url": "https://kaitori.toreca-lounge.com/product/5yHn6uO7qjq4E15xtCGUfN"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-ca9fa58032",
