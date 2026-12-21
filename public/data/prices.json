@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:44:27+09:00",
+  "updated_at": "2026-12-21T10:59:51+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-21T10:59:51+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-21T10:59:51+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-21T10:59:51+09:00"
     },
     {
       "id": "guild",
@@ -353,7 +356,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/11"
         },
         "ichome": {
-          "price": 54800,
+          "price": 54600,
           "url": "https://www.1-chome.com/wineDetail/7048/7078"
         },
         "toban": {
@@ -621,7 +624,7 @@
           "url": "https://mobax-ohsu.com/p-3297/"
         },
         "jcka": {
-          "price": 56900,
+          "price": 57100,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-nintendo/"
         },
         "base": {
@@ -1302,7 +1305,7 @@
           "note": "2025年以降の製造品のみ"
         },
         "tojo": {
-          "price": 42700,
+          "price": 42900,
           "url": "https://kaitoritojo.jp/products/cmpuxlxs0001g01r433typ1pv",
           "note": "2025年以降の製造品のみ"
         },
@@ -2278,7 +2281,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt0w00te01r48mx5rpi0"
         },
         "guild": {
-          "price": 29550,
+          "price": 29400,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370542929"
         },
         "mobax": {
@@ -2410,7 +2413,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/4704"
         },
         "kaikyo": {
-          "price": 28800,
+          "price": 28600,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/01"
         },
         "ichome": {
@@ -2560,7 +2563,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt1l00ti01r4wr9edsak"
         },
         "guild": {
-          "price": 29550,
+          "price": 29400,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370545302"
         },
         "mobax": {
@@ -3233,7 +3236,7 @@
         "kaden": {
           "price": 57600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XIQSNWFD",
-          "note": "2026年10月以降製造は-4,000円"
+          "note": "2026年10月以降製造は-5,000円"
         },
         "mirai": {
           "price": 57000,
@@ -3255,7 +3258,7 @@
           "note": "26年9月以前製造 54,300円 26年10月以降製造 48,300円"
         },
         "jcka": {
-          "price": 52000,
+          "price": 51600,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         },
         "base": {
@@ -3302,7 +3305,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6511"
         },
         "morimori": {
-          "price": 257200,
+          "price": 257700,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/307430"
         },
         "panda": {
@@ -3350,7 +3353,7 @@
           "url": "https://somurie-kaitori.com/products?category=7&subcategory=52"
         },
         "jcka": {
-          "price": 256000,
+          "price": 257000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         }
       }
@@ -3385,7 +3388,7 @@
           "url": "https://kaitori-rudeya.com/product/item/4845"
         },
         "morimori": {
-          "price": 257200,
+          "price": 257700,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/278515"
         },
         "guest": {
@@ -3425,7 +3428,7 @@
           "url": "https://linx-as.co.jp/services/game/playstation"
         },
         "jcka": {
-          "price": 256000,
+          "price": 257000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         },
         "base": {
@@ -4909,7 +4912,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7624"
         },
         "morimori": {
-          "price": 55600,
+          "price": 55800,
           "url": "https://www.morimori-kaitori.jp/category/0101001/product/350642"
         },
         "keitaigod": {
@@ -4962,7 +4965,7 @@
           "note": "26年9月以前製造 52,300円 26年10月以降製造 52,300円"
         },
         "jcka": {
-          "price": 56000,
+          "price": 57000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-sony-2/"
         },
         "base": {
@@ -5029,7 +5032,7 @@
           "url": "https://kaitori-mirai.com/xbox-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-x-%E6%9C%AC%E4%BD%93-1tb-7"
         },
         "tojo": {
-          "price": 134700,
+          "price": 134800,
           "url": "https://kaitoritojo.jp/products/cmpv89hrw00vj01r40305y8zy"
         },
         "guild": {
@@ -5079,7 +5082,7 @@
           "url": "https://kaitori-mirai.com/xbox-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-x-%E6%9C%AC%E4%BD%93-1tb-7"
         },
         "tojo": {
-          "price": 134700,
+          "price": 134800,
           "url": "https://kaitoritojo.jp/products/cmrmzax7n00i401m8vdvhx2d1"
         },
         "mobax": {
@@ -11222,7 +11225,7 @@
           "url": "https://kaitori-mirai.com/steam-deck-%E6%9C%89%E6%A9%9Fel-512gb-7"
         },
         "tojo": {
-          "price": 136300,
+          "price": 135300,
           "url": "https://kaitoritojo.jp/products/cmrepabfs001i01qub2pne03f"
         },
         "guild": {
@@ -11295,7 +11298,7 @@
           "url": "https://kaitori-mirai.com/steam-deck-%E6%9C%89%E6%A9%9Fel-1tb-7"
         },
         "tojo": {
-          "price": 163300,
+          "price": 162300,
           "url": "https://kaitoritojo.jp/products/cmrepfb3o001o01qussmkoezh"
         },
         "guild": {
@@ -12315,7 +12318,7 @@
           "url": "https://game.sakumoba.jp/playstation/playstation5/sony-playstation5-cfij-17000/"
         },
         "kaden": {
-          "price": 47700,
+          "price": 47320,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3SN8GTVHG"
         },
         "mirai": {
@@ -12401,7 +12404,7 @@
           "url": "https://game.sakumoba.jp/playstation/playstation5/sony-playstation5-cfij-17001/"
         },
         "kaden": {
-          "price": 48000,
+          "price": 47200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CPZI3H9M"
         },
         "mirai": {
@@ -15743,7 +15746,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 208500,
+          "price": 207500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -15752,7 +15755,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 207000,
+          "price": 208000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -15856,7 +15859,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 208500,
+          "price": 207500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -15865,7 +15868,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 208000,
+          "price": 209000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -15969,7 +15972,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 207500,
+          "price": 206500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -15978,7 +15981,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 208000,
+          "price": 209000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16082,7 +16085,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 207500,
+          "price": 206500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -16091,7 +16094,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 207000,
+          "price": 208000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16199,7 +16202,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 241500,
+          "price": 242000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16307,7 +16310,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 241500,
+          "price": 242000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16415,7 +16418,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 241500,
+          "price": 242000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16527,7 +16530,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p187"
         },
         "mobilemix": {
-          "price": 236500,
+          "price": 237000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -16627,7 +16630,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 302000,
+          "price": 301000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-1tb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -16744,7 +16747,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 297000,
+          "price": 296000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-1tb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -16861,7 +16864,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 297000,
+          "price": 296000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-1tb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -16978,7 +16981,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 297000,
+          "price": 296000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-1tb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -17099,7 +17102,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 376000,
+          "price": 375000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro2tb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -17212,7 +17215,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 366000,
+          "price": 365000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro2tb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -17325,7 +17328,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 366000,
+          "price": 365000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro2tb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -17438,7 +17441,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 366000,
+          "price": 365000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro2tb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -19320,7 +19323,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 346000,
+          "price": 343000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone16pro-128gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -19426,7 +19429,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 348000,
+          "price": 345000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone16pro-128gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -19490,7 +19493,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=140&cat2=144&cat3=&page=1"
         },
         "sakumoba": {
-          "price": 379000,
+          "price": 378000,
           "url": "https://sakumoba.jp/smartphone/iphone/iphone-duo/apple-store-iphone-duo/"
         },
         "aboutec": {
@@ -19528,7 +19531,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 381000,
+          "price": 378000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone16pro-256gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -19596,7 +19599,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=140&cat2=144&cat3=&page=1"
         },
         "sakumoba": {
-          "price": 381000,
+          "price": 380000,
           "url": "https://sakumoba.jp/smartphone/iphone/iphone-duo/apple-store-iphone-duo/"
         },
         "aboutec": {
@@ -19634,7 +19637,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 383000,
+          "price": 380000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone16pro-256gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -19749,7 +19752,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 457000,
+          "price": 458000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -20162,7 +20165,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 179000,
+          "price": 177000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -20175,7 +20178,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p176"
         },
         "mobilemix": {
-          "price": 176000,
+          "price": 180000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -20279,7 +20282,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 184000,
+          "price": 182000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -20292,7 +20295,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p176"
         },
         "mobilemix": {
-          "price": 180000,
+          "price": 184000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -20396,7 +20399,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 184000,
+          "price": 182000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -20409,7 +20412,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p176"
         },
         "mobilemix": {
-          "price": 180000,
+          "price": 184000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -20508,7 +20511,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 204000,
+          "price": 199000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro%e3%80%90512gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -20625,7 +20628,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 210000,
+          "price": 205000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro%e3%80%90512gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -20742,7 +20745,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 212000,
+          "price": 207000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro%e3%80%90512gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -21178,7 +21181,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 183500,
+          "price": 183000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -21290,7 +21293,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 187500,
+          "price": 187000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -21406,7 +21409,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 196500,
+          "price": 196000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22200,7 +22203,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 278100,
+          "price": 272000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%902tb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22308,7 +22311,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 278100,
+          "price": 272000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%902tb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22416,7 +22419,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 278100,
+          "price": 272000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17pro-max%e3%80%902tb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22529,7 +22532,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 146500,
+          "price": 143000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22646,7 +22649,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 144000,
+          "price": 143000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22763,7 +22766,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 146500,
+          "price": 143000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22880,7 +22883,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 146500,
+          "price": 143000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -22997,7 +23000,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 146500,
+          "price": 143000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -23661,7 +23664,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 135000,
+          "price": 134000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -23765,7 +23768,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 137000,
+          "price": 136000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -23869,7 +23872,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 137000,
+          "price": 136000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -23973,7 +23976,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 136000,
+          "price": 135000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -24918,7 +24921,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 117700,
+          "price": 116000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17e%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -25019,7 +25022,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 117700,
+          "price": 116000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17e%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -25116,7 +25119,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 117700,
+          "price": 116000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17e%e3%80%90256gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -25221,7 +25224,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 136000,
+          "price": 130000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17e%e3%80%90512gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -25330,7 +25333,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 136000,
+          "price": 130000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17e%e3%80%90512gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -25384,7 +25387,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6701"
         },
         "morimori": {
-          "price": 117000,
+          "price": 134200,
           "url": "https://www.morimori-kaitori.jp/category/0301067/product/318768"
         },
         "keitaigod": {
@@ -25439,7 +25442,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 136000,
+          "price": 130000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17e%e3%80%90512gb%e3%80%91/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -30882,7 +30885,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 107000,
+          "price": 105000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphonese4-64gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -30979,7 +30982,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 107000,
+          "price": 105000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphonese4-64gb/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -68225,7 +68228,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6241"
         },
         "morimori": {
-          "price": 32300,
+          "price": 32400,
           "url": "https://www.morimori-kaitori.jp/category/0303001/product/303735"
         },
         "keitaigod": {
@@ -68294,7 +68297,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6243"
         },
         "morimori": {
-          "price": 33000,
+          "price": 33100,
           "url": "https://www.morimori-kaitori.jp/category/0303001/product/303734"
         },
         "keitaigod": {
@@ -69805,7 +69808,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7473"
         },
         "morimori": {
-          "price": 19000,
+          "price": 19100,
           "url": "https://www.morimori-kaitori.jp/category/0602001/product/344344"
         },
         "keitaigod": {
@@ -69904,7 +69907,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7474"
         },
         "morimori": {
-          "price": 22200,
+          "price": 22300,
           "url": "https://www.morimori-kaitori.jp/category/0602001/product/344345"
         },
         "keitaigod": {
@@ -70193,7 +70196,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6940"
         },
         "morimori": {
-          "price": 61500,
+          "price": 62000,
           "url": "https://www.morimori-kaitori.jp/category/0602001/product/331591"
         },
         "keitaigod": {
@@ -70477,7 +70480,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6943"
         },
         "morimori": {
-          "price": 63800,
+          "price": 64300,
           "url": "https://www.morimori-kaitori.jp/category/0602001/product/331595"
         },
         "keitaigod": {
@@ -71610,7 +71613,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 117000,
+          "price": 118000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -71687,7 +71690,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 117000,
+          "price": 118000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -71764,7 +71767,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 117000,
+          "price": 118000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -71841,7 +71844,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 117000,
+          "price": 118000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -71918,7 +71921,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 130000,
+          "price": 131000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -71995,7 +71998,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 130000,
+          "price": 131000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -72072,7 +72075,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 130000,
+          "price": 131000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -72149,7 +72152,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 130000,
+          "price": 131000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -72599,7 +72602,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 141000,
+          "price": 142000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -72676,7 +72679,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 141000,
+          "price": 142000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -72753,7 +72756,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 141000,
+          "price": 142000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -72830,7 +72833,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 141000,
+          "price": 142000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -72907,7 +72910,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 168000,
+          "price": 169000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -72984,7 +72987,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 168000,
+          "price": 169000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -73061,7 +73064,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 168000,
+          "price": 169000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -73138,7 +73141,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 168000,
+          "price": 169000,
           "url": "https://mobile-mix.jp/?category=4"
         }
       }
@@ -82297,7 +82300,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/22282"
         },
         "morimori": {
-          "price": 143000,
+          "price": 138000,
           "url": "https://www.morimori-kaitori.jp/category/0304012/product/290808"
         },
         "quick": {
@@ -82541,7 +82544,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/22290"
         },
         "morimori": {
-          "price": 156000,
+          "price": 146000,
           "url": "https://www.morimori-kaitori.jp/category/0304012/product/290811"
         },
         "quick": {
@@ -101689,7 +101692,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462424"
         },
         "base": {
-          "price": 17000,
+          "price": 17300,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -101722,7 +101725,7 @@
       },
       "prices": {
         "homura": {
-          "price": 6400,
+          "price": 6300,
           "url": "https://kaitori-homura.com/products/6933"
         },
         "shouten": {
@@ -101755,7 +101758,7 @@
           "url": "https://kaitori-mirai.com/mega-%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A0%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%80-box"
         },
         "guild": {
-          "price": 6400,
+          "price": 6300,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462233"
         },
         "somurie": {
@@ -101767,7 +101770,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 6400,
+          "price": 6300,
           "url": "https://bluerocket-tcg.com/products/1209",
           "mode": "郵送"
         },
@@ -101843,7 +101846,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462127"
         },
         "base": {
-          "price": 7700,
+          "price": 7400,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -101928,7 +101931,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329432786"
         },
         "base": {
-          "price": 7800,
+          "price": 7500,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -101961,7 +101964,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7000,
+          "price": 6800,
           "url": "https://kaitori-homura.com/products/5443"
         },
         "shouten": {
@@ -102004,7 +102007,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 7000,
+          "price": 6800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329432274"
         },
         "base": {
@@ -102012,7 +102015,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 7000,
+          "price": 6800,
           "url": "https://bluerocket-tcg.com/products/83",
           "mode": "郵送"
         },
@@ -102046,7 +102049,7 @@
       },
       "prices": {
         "homura": {
-          "price": 11000,
+          "price": 10800,
           "url": "https://kaitori-homura.com/products/3465"
         },
         "shouten": {
@@ -102089,15 +102092,15 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 11000,
+          "price": 10800,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431932"
         },
         "base": {
-          "price": 11200,
+          "price": 11100,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 11000,
+          "price": 10800,
           "url": "https://bluerocket-tcg.com/products/82",
           "mode": "郵送"
         },
@@ -102131,7 +102134,7 @@
       },
       "prices": {
         "homura": {
-          "price": 13800,
+          "price": 13600,
           "url": "https://kaitori-homura.com/products/3464"
         },
         "shouten": {
@@ -102170,7 +102173,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 13800,
+          "price": 13600,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431529"
         },
         "base": {
@@ -102178,7 +102181,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 13800,
+          "price": 13600,
           "url": "https://bluerocket-tcg.com/products/81",
           "mode": "郵送"
         },
@@ -102259,7 +102262,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431161"
         },
         "base": {
-          "price": 8400,
+          "price": 8200,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -102297,7 +102300,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7600,
+          "price": 7400,
           "url": "https://kaitori-homura.com/products/3462"
         },
         "shouten": {
@@ -102340,15 +102343,15 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 7600,
+          "price": 7400,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431185"
         },
         "base": {
-          "price": 7800,
+          "price": 7700,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 7600,
+          "price": 7400,
           "url": "https://bluerocket-tcg.com/products/79",
           "mode": "郵送"
         },
@@ -102381,7 +102384,7 @@
       },
       "prices": {
         "homura": {
-          "price": 21600,
+          "price": 22000,
           "url": "https://kaitori-homura.com/products/3459"
         },
         "shouten": {
@@ -102411,11 +102414,11 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 21600,
+          "price": 22000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329427300"
         },
         "bluerocket": {
-          "price": 21600,
+          "price": 22000,
           "url": "https://bluerocket-tcg.com/products/76",
           "mode": "郵送"
         },
@@ -102572,7 +102575,7 @@
       },
       "prices": {
         "homura": {
-          "price": 19800,
+          "price": 20000,
           "url": "https://kaitori-homura.com/products/3460"
         },
         "shouten": {
@@ -102611,7 +102614,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 19800,
+          "price": 20000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329427782"
         },
         "base": {
@@ -102619,7 +102622,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 19800,
+          "price": 20000,
           "url": "https://bluerocket-tcg.com/products/77",
           "mode": "郵送"
         },
@@ -103008,7 +103011,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329361505"
         },
         "base": {
-          "price": 20000,
+          "price": 21000,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -103236,7 +103239,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329362496"
         },
         "base": {
-          "price": 9600,
+          "price": 9500,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -103541,7 +103544,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329394848"
         },
         "base": {
-          "price": 9000,
+          "price": 8600,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -103845,7 +103848,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329391397"
         },
         "base": {
-          "price": 12700,
+          "price": 12500,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -104155,7 +104158,7 @@
           "url": "https://somurie-kaitori.com/products?category=2&subcategory=7"
         },
         "base": {
-          "price": 9700,
+          "price": 9600,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -104361,7 +104364,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "base": {
-          "price": 9200,
+          "price": 9000,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -105459,7 +105462,7 @@
           "url": "https://www.morimori-kaitori.jp/category/2401002/product/209464"
         },
         "base": {
-          "price": 21500,
+          "price": 21000,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -106527,7 +106530,7 @@
           "url": "https://kaitori-mirai.com/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%ABbox-%E3%83%92%E3%83%AD%E3%82%B7%E3%83%9E"
         },
         "guild": {
-          "price": 10300,
+          "price": 10200,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329427669"
         },
         "bluerocket": {
@@ -106581,7 +106584,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "guild": {
-          "price": 8800,
+          "price": 8500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431277"
         },
         "bluerocket": {
@@ -106635,7 +106638,7 @@
           "url": "https://kaitori-mirai.com/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%ABbox%E3%83%95%E3%82%AF%E3%82%AA%E3%82%AB"
         },
         "guild": {
-          "price": 8800,
+          "price": 8600,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431536"
         },
         "bluerocket": {
@@ -109106,7 +109109,7 @@
           "url": "https://kaitori-mirai.com/op-17%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%B7%E3%81%AE%E6%88%A6%E5%A3%AB"
         },
         "base": {
-          "price": 8600,
+          "price": 8400,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109115,7 +109118,7 @@
           "url": "https://www.masai-tcg.com/products/op-17"
         },
         "shinsoku": {
-          "price": 7600,
+          "price": 7500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -109450,7 +109453,7 @@
           "url": "https://www.masai-tcg.com/products/op13"
         },
         "shinsoku": {
-          "price": 15900,
+          "price": 15500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -109716,7 +109719,7 @@
           "url": "https://kaitori-mirai.com/op-10-%E7%8E%8B%E6%97%8F%E3%81%AE%E8%A1%80%E7%B5%B1"
         },
         "base": {
-          "price": 11300,
+          "price": 11000,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -110126,7 +110129,7 @@
           "url": "https://www.masai-tcg.com/products/op05"
         },
         "shinsoku": {
-          "price": 36500,
+          "price": 35600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -110358,7 +110361,7 @@
           "url": "https://www.masai-tcg.com/products/heroines-edition-vol-2-eb-05"
         },
         "shinsoku": {
-          "price": 7700,
+          "price": 7800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -119174,10 +119177,6 @@
         "shinsoku": {
           "price": 42100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 49500,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 49500,
@@ -130245,6 +130244,10 @@
           "price": 4100,
           "url": "https://kaitori.toreca-lounge.com/product/5ad8GHLjXeQgbUIiuhgAaY"
         },
+        "torecabank": {
+          "price": 5000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 5000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -131743,6 +131746,10 @@
         "lounge": {
           "price": 4100,
           "url": "https://kaitori.toreca-lounge.com/product/2SuTQeR09NcpXbhLGPKfII"
+        },
+        "torecabank": {
+          "price": 5000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 5000,
@@ -155194,7 +155201,7 @@
           "url": "https://kaitori-mirai.com/switch2-%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%83%BC%E3%82%A8%E3%83%A0%E3%83%96%E3%83%AC%E3%83%A0%E4%B8%87%E7%B4%AB%E5%8D%83%E7%B4%85"
         },
         "tojo": {
-          "price": 7500,
+          "price": 7400,
           "url": "https://kaitoritojo.jp/products/cmu23r3cw00dq01qy2znwxswf"
         },
         "guild": {
@@ -155268,7 +155275,7 @@
           "url": "https://kaitori-mirai.com/%E3%83%9E%E3%83%AA%E3%82%AA%E3%82%AB%E3%83%BC%E3%83%88-%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89-nintendo-switch-2-%E5%B0%82%E7%94%A8"
         },
         "tojo": {
-          "price": 8000,
+          "price": 7800,
           "url": "https://kaitoritojo.jp/products/cmpv6gruq008c01r43cvnhhzq"
         },
         "guild": {
@@ -155555,7 +155562,7 @@
           "url": "https://kaitori-mirai.com/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC-%E3%83%9E%E3%83%AA%E3%82%AA%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3-%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%E3%83%AA%E3%83%BC-nintendo-switch-2-edition-%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%E3%83%AA%E3%83%BCtv"
         },
         "tojo": {
-          "price": 6800,
+          "price": 6700,
           "url": "https://kaitoritojo.jp/products/cmpv6grwt008i01r49ju7cnf4"
         },
         "mobax": {
@@ -157434,7 +157441,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 5400,
+          "price": 5600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WVRGMZUV"
         },
         "mirai": {
@@ -157765,7 +157772,7 @@
           "url": "https://kaitori-mirai.com/ns2%E3%81%82%E3%81%A4%E3%81%BE%E3%82%8C%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E6%A3%AE-nintendo-switch-2-edition"
         },
         "tojo": {
-          "price": 5550,
+          "price": 5500,
           "url": "https://kaitoritojo.jp/products/cmpv6grxi008k01r4bg8b43u8"
         },
         "mobax": {
@@ -158955,7 +158962,7 @@
           "url": "https://kaitori-mirai.com/switch2-hades-ii-nintendo-switch-2-edition"
         },
         "tojo": {
-          "price": 5000,
+          "price": 5050,
           "url": "https://kaitoritojo.jp/products/cmpv6gryj008n01r4km0z1kwf"
         },
         "mobax": {
@@ -159986,7 +159993,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "tojo": {
-          "price": 4400,
+          "price": 4200,
           "url": "https://kaitoritojo.jp/products/cmxmsye0w002r01p8sd7mcax7"
         },
         "mobax": {
