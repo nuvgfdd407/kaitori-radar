@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:59:29+09:00",
+  "updated_at": "2026-12-22T19:14:32+09:00",
   "shops": [
     {
       "id": "homura",
@@ -239,7 +239,8 @@
       "name": "買取マッチョ",
       "short": "マッチョ",
       "url": "https://kaitori.alc-japan.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-22T19:14:32+09:00"
     },
     {
       "id": "hokusai",
@@ -652,7 +653,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27041"
         },
         "kaikyo": {
-          "price": 54500,
+          "price": 55000,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/11"
         },
         "ichome": {
@@ -11628,10 +11629,6 @@
         "origin": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/1629446/e4f80228505d6d799fadca782f55e9104562ffd3/header.jpg?t=1782235032"
       },
       "prices": {
-        "homura": {
-          "price": 220000,
-          "url": "https://kaitori-homura.com/products/6981"
-        },
         "kaikyo": {
           "price": 230000,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/07"
@@ -14919,7 +14916,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=257&cat3=&page=1"
         },
         "kaden": {
-          "price": 24500,
+          "price": 25500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GLVTNE73"
         },
         "mirai": {
@@ -103635,7 +103632,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 13200,
+          "price": 13800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3B4JQMZTM",
           "note": "正規代理店の購入証明が必要"
         },
@@ -104370,7 +104367,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 14000,
+          "price": 14700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YXRM7R6M",
           "note": "正規代理店の購入証明が必要"
         },
@@ -108003,10 +108000,6 @@
         "toban": {
           "price": 5500,
           "url": "https://tobansyoji.co.jp/product/%e9%83%b5%e9%80%81%e5%b0%82%e7%94%a8%e3%80%90m7%e3%80%91%e3%80%80%e3%83%8f%e3%83%89%e3%82%a6%e3%82%b7%e3%83%bc%e3%82%ab%e3%83%bc/"
-        },
-        "somurie": {
-          "price": 5800,
-          "url": "https://somurie-kaitori.com/products?category=2&subcategory=7"
         },
         "base": {
           "price": 5600,
@@ -136826,10 +136819,6 @@
           "price": 4200,
           "url": "https://kaitori.toreca-lounge.com/product/3tlbcAzAaMk2NxooYTYhl5"
         },
-        "torecabank": {
-          "price": 4500,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 7200,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -158988,7 +158977,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=game&nowpage=3"
         },
         "kaden": {
-          "price": 4600,
+          "price": 4500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZTSKE6OX"
         },
         "mirai": {
