@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:29:29+09:00",
+  "updated_at": "2026-12-22T10:44:36+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-22T10:14:38+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2026-12-22T10:14:38+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -113,7 +111,8 @@
       "name": "カウモバイル",
       "short": "カウモバ",
       "url": "https://kaumobile.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-22T10:44:36+09:00"
     },
     {
       "id": "aboutec",
@@ -127,7 +126,8 @@
       "name": "買取ポケット",
       "short": "ポケット",
       "url": "https://pocketmall.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-22T10:44:36+09:00"
     },
     {
       "id": "kaden",
@@ -155,8 +155,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-22T10:14:38+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -345,7 +344,7 @@
       },
       "prices": {
         "homura": {
-          "price": 55500,
+          "price": 55300,
           "url": "https://kaitori-homura.com/products/5148"
         },
         "shouten": {
@@ -361,7 +360,7 @@
           "url": "https://www.1-chome.com/wineDetail/7048/7078"
         },
         "toban": {
-          "price": 54000,
+          "price": 53500,
           "url": "https://tobansyoji.co.jp/product/nintendo-switch-2-%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%83%bb%e5%9b%bd%e5%86%85%e5%b0%82%e7%94%a8/"
         },
         "rudeya": {
@@ -405,7 +404,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 54000,
+          "price": 54500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CBESS2RW"
         },
         "mirai": {
@@ -421,7 +420,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370553024"
         },
         "mobax": {
-          "price": 51000,
+          "price": 51300,
           "url": "https://mobax-ohsu.com/p-3297/"
         },
         "linxas": {
@@ -459,7 +458,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/23171"
         },
         "kaikyo": {
-          "price": 81000,
+          "price": 80500,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/11"
         },
         "ichome": {
@@ -1017,7 +1016,7 @@
       },
       "prices": {
         "homura": {
-          "price": 7800,
+          "price": 8000,
           "url": "https://kaitori-homura.com/products/11045"
         },
         "shouten": {
@@ -1069,7 +1068,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4523052030185"
         },
         "mobax": {
-          "price": 6900,
+          "price": 7000,
           "url": "https://mobax-ohsu.com/p-3297/"
         }
       }
@@ -1222,9 +1221,9 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XPHPHSVG"
         },
         "mobax": {
-          "price": 53000,
+          "price": 54000,
           "url": "https://mobax-ohsu.com/p-3297/",
-          "note": "53,000円 引換券なし -8000円"
+          "note": "54,000円 引換券なし -8000円"
         },
         "jcka": {
           "price": 57400,
@@ -1316,7 +1315,7 @@
           "note": "2026年以降の製造品のみ"
         },
         "mobax": {
-          "price": 40700,
+          "price": 40900,
           "url": "https://mobax-ohsu.com/p-3297/"
         },
         "linxas": {
@@ -2218,7 +2217,7 @@
       },
       "prices": {
         "homura": {
-          "price": 29000,
+          "price": 29100,
           "url": "https://kaitori-homura.com/products/5132"
         },
         "shouten": {
@@ -2270,7 +2269,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 29300,
+          "price": 29200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z342MYSHVH"
         },
         "mirai": {
@@ -2406,7 +2405,7 @@
       },
       "prices": {
         "homura": {
-          "price": 28500,
+          "price": 28600,
           "url": "https://kaitori-homura.com/products/5136"
         },
         "shouten": {
@@ -2414,11 +2413,11 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/4704"
         },
         "kaikyo": {
-          "price": 28300,
+          "price": 28000,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/01"
         },
         "ichome": {
-          "price": 28600,
+          "price": 28200,
           "url": "https://www.1-chome.com/wineDetail/1118/1118"
         },
         "toban": {
@@ -2458,7 +2457,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 28900,
+          "price": 28300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WTBDNSZZ"
         },
         "mirai": {
@@ -2474,7 +2473,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370542943"
         },
         "mobax": {
-          "price": 27800,
+          "price": 27300,
           "url": "https://mobax-ohsu.com/p-3297/"
         },
         "jcka": {
@@ -2500,7 +2499,7 @@
       },
       "prices": {
         "homura": {
-          "price": 29000,
+          "price": 29300,
           "url": "https://kaitori-homura.com/products/5135"
         },
         "shouten": {
@@ -3171,7 +3170,7 @@
       },
       "prices": {
         "homura": {
-          "price": 57800,
+          "price": 57700,
           "url": "https://kaitori-homura.com/products/5458"
         },
         "shouten": {
@@ -3246,9 +3245,9 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872417419"
         },
         "mobax": {
-          "price": 54300,
+          "price": 54400,
           "url": "https://mobax-ohsu.com/p-3305/",
-          "note": "26年9月以前製造 54,300円 26年10月以降製造 48,300円"
+          "note": "26年9月以前製造 54,400円 26年10月以降製造 48,400円"
         },
         "jcka": {
           "price": 52000,
@@ -3322,7 +3321,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1768624649-168755"
         },
         "kaden": {
-          "price": 257200,
+          "price": 258000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CNN0TIFW"
         },
         "mirai": {
@@ -3338,7 +3337,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872417075"
         },
         "mobax": {
-          "price": 253700,
+          "price": 254000,
           "url": "https://mobax-ohsu.com/p-3305/"
         },
         "somurie": {
@@ -3393,7 +3392,7 @@
           "url": "https://game.sakumoba.jp/playstation/playstation5-pro/playstation5-pro-cfi-7000b01/"
         },
         "kaden": {
-          "price": 257200,
+          "price": 258000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3EXMUHQ4B"
         },
         "mirai": {
@@ -3409,7 +3408,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872416320"
         },
         "mobax": {
-          "price": 253700,
+          "price": 254000,
           "url": "https://mobax-ohsu.com/p-3305/"
         },
         "somurie": {
@@ -4953,9 +4952,9 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872418249"
         },
         "mobax": {
-          "price": 52300,
+          "price": 52500,
           "url": "https://mobax-ohsu.com/p-3305/",
-          "note": "26年9月以前製造 52,300円 26年10月以降製造 52,300円"
+          "note": "26年9月以前製造 52,500円 26年10月以降製造 52,500円"
         },
         "jcka": {
           "price": 57000,
@@ -5083,7 +5082,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4549576275383"
         },
         "mobax": {
-          "price": 131500,
+          "price": 132500,
           "url": "https://mobax-ohsu.com/p-3307/"
         }
       }
@@ -5157,7 +5156,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4549576247038"
         },
         "mobax": {
-          "price": 122000,
+          "price": 123000,
           "url": "https://mobax-ohsu.com/p-3307/"
         },
         "base": {
@@ -12001,7 +12000,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=0815820024170"
         },
         "mobax": {
-          "price": 90700,
+          "price": 91000,
           "url": "https://mobax-ohsu.com/p-3309/"
         },
         "somurie": {
@@ -12192,7 +12191,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=0815820025238"
         },
         "mobax": {
-          "price": 46600,
+          "price": 46900,
           "url": "https://mobax-ohsu.com/p-3309/"
         },
         "somurie": {
@@ -15649,7 +15648,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=2"
         },
         "rakuen": {
-          "price": 207500,
+          "price": 208000,
           "url": "https://www.keitairakuen.com/product/iphone-18-pro-256gb-4/"
         },
         "quick": {
@@ -15757,7 +15756,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=2"
         },
         "rakuen": {
-          "price": 208500,
+          "price": 209000,
           "url": "https://www.keitairakuen.com/product/iphone-18-pro-256gb-4/"
         },
         "quick": {
@@ -15865,7 +15864,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=2"
         },
         "rakuen": {
-          "price": 208500,
+          "price": 209000,
           "url": "https://www.keitairakuen.com/product/iphone-18-pro-256gb-4/"
         },
         "quick": {
@@ -15973,7 +15972,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=2"
         },
         "rakuen": {
-          "price": 207500,
+          "price": 208000,
           "url": "https://www.keitairakuen.com/product/iphone-18-pro-256gb-4/"
         },
         "quick": {
@@ -16077,7 +16076,7 @@
           "url": "https://www.guestmobile.jp/iphone%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "rakuen": {
-          "price": 241500,
+          "price": 242000,
           "url": "https://www.keitairakuen.com/product/iphone-18-pro-512gb/"
         },
         "quick": {
@@ -16189,7 +16188,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=2"
         },
         "rakuen": {
-          "price": 241500,
+          "price": 242000,
           "url": "https://www.keitairakuen.com/product/iphone-18-pro-512gb/"
         },
         "quick": {
@@ -16297,7 +16296,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=2"
         },
         "rakuen": {
-          "price": 241500,
+          "price": 242000,
           "url": "https://www.keitairakuen.com/product/iphone-18-pro-512gb/"
         },
         "quick": {
@@ -16409,7 +16408,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=2"
         },
         "rakuen": {
-          "price": 238000,
+          "price": 239000,
           "url": "https://www.keitairakuen.com/product/iphone-18-pro-512gb/"
         },
         "quick": {
@@ -17441,7 +17440,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone"
         },
         "rakuen": {
-          "price": 228500,
+          "price": 229000,
           "url": "https://www.keitairakuen.com/product/iphone-18-promax-256gb/"
         },
         "quick": {
@@ -17927,7 +17926,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p188"
         },
         "mobilemix": {
-          "price": 259000,
+          "price": 260500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -18405,7 +18404,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone"
         },
         "rakuen": {
-          "price": 330500,
+          "price": 331000,
           "url": "https://www.keitairakuen.com/product/iphone-18-promax-1tb/"
         },
         "quick": {
@@ -18517,7 +18516,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone"
         },
         "rakuen": {
-          "price": 330500,
+          "price": 331000,
           "url": "https://www.keitairakuen.com/product/iphone-18-promax-1tb/"
         },
         "quick": {
@@ -18629,7 +18628,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone"
         },
         "rakuen": {
-          "price": 329500,
+          "price": 330000,
           "url": "https://www.keitairakuen.com/product/iphone-18-promax-1tb/"
         },
         "quick": {
@@ -19185,7 +19184,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-256gb/"
         },
         "rudeya": {
-          "price": 347000,
+          "price": 348000,
           "url": "https://kaitori-rudeya.com/product/item/7426"
         },
         "morimori": {
@@ -19261,7 +19260,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "mobilemix": {
-          "price": 349000,
+          "price": 350000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19291,7 +19290,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-256gb/"
         },
         "rudeya": {
-          "price": 349000,
+          "price": 350000,
           "url": "https://kaitori-rudeya.com/product/item/7427"
         },
         "morimori": {
@@ -19469,7 +19468,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "mobilemix": {
-          "price": 385000,
+          "price": 385500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19575,7 +19574,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "mobilemix": {
-          "price": 387000,
+          "price": 387500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19685,7 +19684,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 459000,
+          "price": 459200,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19795,7 +19794,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 459000,
+          "price": 459200,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -20115,7 +20114,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p176"
         },
         "mobilemix": {
-          "price": 180000,
+          "price": 179000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -20173,7 +20172,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=4"
         },
         "rakuen": {
-          "price": 180000,
+          "price": 181000,
           "url": "https://www.keitairakuen.com/product/iphone17-pro-256gb/"
         },
         "quick": {
@@ -20293,7 +20292,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=4"
         },
         "rakuen": {
-          "price": 180000,
+          "price": 181000,
           "url": "https://www.keitairakuen.com/product/iphone17-pro-256gb/"
         },
         "quick": {
@@ -20989,7 +20988,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=4"
         },
         "rakuen": {
-          "price": 205000,
+          "price": 206000,
           "url": "https://www.keitairakuen.com/product/iphone17-pro-1tb/"
         },
         "quick": {
@@ -21159,7 +21158,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p180"
         },
         "mobilemix": {
-          "price": 179000,
+          "price": 183000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -21279,7 +21278,7 @@
           "url": "https://onmyplan.jp/price/?cid=1&pid=p180"
         },
         "mobilemix": {
-          "price": 184000,
+          "price": 185000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -21337,7 +21336,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=5"
         },
         "rakuen": {
-          "price": 193000,
+          "price": 196000,
           "url": "https://www.keitairakuen.com/product/iphone17-pro-max-256gb/"
         },
         "quick": {
@@ -22477,7 +22476,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 141500,
+          "price": 141000,
           "url": "https://www.keitairakuen.com/product/iphone17-256gb/"
         },
         "quick": {
@@ -22598,7 +22597,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 141500,
+          "price": 141000,
           "url": "https://www.keitairakuen.com/product/iphone17-256gb/"
         },
         "quick": {
@@ -22719,7 +22718,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 141500,
+          "price": 141000,
           "url": "https://www.keitairakuen.com/product/iphone17-256gb/"
         },
         "quick": {
@@ -22840,7 +22839,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 141500,
+          "price": 141000,
           "url": "https://www.keitairakuen.com/product/iphone17-256gb/"
         },
         "quick": {
@@ -22961,7 +22960,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 141500,
+          "price": 141000,
           "url": "https://www.keitairakuen.com/product/iphone17-256gb/"
         },
         "quick": {
@@ -23658,7 +23657,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 133000,
+          "price": 133500,
           "url": "https://www.keitairakuen.com/product/iphone17-air-256gb/"
         },
         "quick": {
@@ -23762,7 +23761,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 135000,
+          "price": 135500,
           "url": "https://www.keitairakuen.com/product/iphone17-air-256gb/"
         },
         "quick": {
@@ -23870,7 +23869,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 135000,
+          "price": 135500,
           "url": "https://www.keitairakuen.com/product/iphone17-air-256gb/"
         },
         "quick": {
@@ -23978,7 +23977,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 135000,
+          "price": 135500,
           "url": "https://www.keitairakuen.com/product/iphone17-air-256gb/"
         },
         "quick": {
@@ -24090,7 +24089,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 139000,
+          "price": 141500,
           "url": "https://www.keitairakuen.com/product/iphone17-air-512gb/"
         },
         "quick": {
@@ -24198,7 +24197,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=3"
         },
         "rakuen": {
-          "price": 142000,
+          "price": 143000,
           "url": "https://www.keitairakuen.com/product/iphone17-air-512gb/"
         },
         "quick": {
@@ -28028,7 +28027,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=6"
         },
         "rakuen": {
-          "price": 113500,
+          "price": 113000,
           "url": "https://www.keitairakuen.com/product/iphone16-128gb-2/"
         },
         "quick": {
@@ -28132,7 +28131,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=5"
         },
         "rakuen": {
-          "price": 113500,
+          "price": 113000,
           "url": "https://www.keitairakuen.com/product/iphone16-128gb-2/"
         },
         "quick": {
@@ -28236,7 +28235,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=5"
         },
         "rakuen": {
-          "price": 113500,
+          "price": 113000,
           "url": "https://www.keitairakuen.com/product/iphone16-128gb-2/"
         },
         "quick": {
@@ -28340,7 +28339,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=6"
         },
         "rakuen": {
-          "price": 113500,
+          "price": 113000,
           "url": "https://www.keitairakuen.com/product/iphone16-128gb-2/"
         },
         "quick": {
@@ -28444,7 +28443,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone&nowpage=5"
         },
         "rakuen": {
-          "price": 113500,
+          "price": 113000,
           "url": "https://www.keitairakuen.com/product/iphone16-128gb-2/"
         },
         "quick": {
@@ -38175,7 +38174,7 @@
           "url": "https://www.guestmobile.jp/%e3%82%bf%e3%83%96%e3%83%ac%e3%83%83%e3%83%88%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "rakuen": {
-          "price": 104000,
+          "price": 104500,
           "url": "https://www.keitairakuen.com/product/2026%e5%b9%b4-ipad-air-m4-11%e3%82%a4%e3%83%b3%e3%83%81-wi-fi-128gb-%e3%82%b9%e3%83%9a%e3%83%bc%e3%82%b9%e3%82%b0%e3%83%ac%e3%82%a4-mh304j-a/"
         },
         "quick": {
@@ -38269,7 +38268,7 @@
           "url": "https://www.guestmobile.jp/%e3%82%bf%e3%83%96%e3%83%ac%e3%83%83%e3%83%88%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "rakuen": {
-          "price": 104000,
+          "price": 104500,
           "url": "https://www.keitairakuen.com/product/2026%e5%b9%b4-ipad-air-m4-11%e3%82%a4%e3%83%b3%e3%83%81-wi-fi-128gb-%e3%83%96%e3%83%ab%e3%83%bc-mh314j-a/"
         },
         "quick": {
@@ -38363,7 +38362,7 @@
           "url": "https://www.guestmobile.jp/%e3%82%bf%e3%83%96%e3%83%ac%e3%83%83%e3%83%88%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "rakuen": {
-          "price": 104000,
+          "price": 104500,
           "url": "https://www.keitairakuen.com/product/2026%e5%b9%b4-ipad-air-m4-11%e3%82%a4%e3%83%b3%e3%83%81-wi-fi-128gb-%e3%83%91%e3%83%bc%e3%83%97%e3%83%ab-mh344j-a/"
         },
         "quick": {
@@ -38457,7 +38456,7 @@
           "url": "https://www.guestmobile.jp/%e3%82%bf%e3%83%96%e3%83%ac%e3%83%83%e3%83%88%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "rakuen": {
-          "price": 104000,
+          "price": 104500,
           "url": "https://www.keitairakuen.com/product/2026%e5%b9%b4-ipad-air-m4-11%e3%82%a4%e3%83%b3%e3%83%81-wi-fi-128gb-%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%a9%e3%82%a4%e3%83%88-mh334j-a/"
         },
         "quick": {
@@ -49243,7 +49242,7 @@
           "url": "https://www.guestmobile.jp/%e3%82%bf%e3%83%96%e3%83%ac%e3%83%83%e3%83%88%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "rakuen": {
-          "price": 70000,
+          "price": 70200,
           "url": "https://www.keitairakuen.com/product/2025%e5%b9%b4-ipad-11%e3%82%a4%e3%83%b3%e3%83%81-wi-fi-128gb-%e3%82%b7%e3%83%ab%e3%83%90%e3%83%bc%e3%80%90md3y4j-a%e3%80%91/"
         },
         "quick": {
@@ -49349,7 +49348,7 @@
           "url": "https://www.guestmobile.jp/%e3%82%bf%e3%83%96%e3%83%ac%e3%83%83%e3%83%88%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "rakuen": {
-          "price": 70000,
+          "price": 70200,
           "url": "https://www.keitairakuen.com/product/2025%e5%b9%b4-ipad-11%e3%82%a4%e3%83%b3%e3%83%81-wi-fi-128gb-%e3%83%96%e3%83%ab%e3%83%bc%e3%80%90md4a4j-a%e3%80%91/"
         },
         "quick": {
@@ -49455,7 +49454,7 @@
           "url": "https://www.guestmobile.jp/%e3%82%bf%e3%83%96%e3%83%ac%e3%83%83%e3%83%88%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "rakuen": {
-          "price": 69500,
+          "price": 70000,
           "url": "https://www.keitairakuen.com/product/2025%e5%b9%b4-ipad-11%e3%82%a4%e3%83%b3%e3%83%81-wi-fi-128gb-%e3%83%94%e3%83%b3%e3%82%af%e3%80%90md4e4j-a%e3%80%91/"
         },
         "quick": {
@@ -49561,7 +49560,7 @@
           "url": "https://www.guestmobile.jp/%e3%82%bf%e3%83%96%e3%83%ac%e3%83%83%e3%83%88%e8%b2%b7%e5%8f%96%e4%be%a1%e6%a0%bc/"
         },
         "rakuen": {
-          "price": 69500,
+          "price": 70000,
           "url": "https://www.keitairakuen.com/product/2025%e5%b9%b4-ipad-11%e3%82%a4%e3%83%b3%e3%83%81-wi-fi-128gb-%e3%82%a4%e3%82%a8%e3%83%ad%e3%83%bc%e3%80%90md4d4j-a%e3%80%91/"
         },
         "quick": {
@@ -55855,7 +55854,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-460362"
         },
         "kaden": {
-          "price": 384900,
+          "price": 385000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KHCPTMJ8"
         }
       }
@@ -55909,7 +55908,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-457765"
         },
         "kaden": {
-          "price": 383700,
+          "price": 385000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ILL3OD6R"
         }
       }
@@ -57299,7 +57298,7 @@
           "url": "https://www.1-chome.com/wineDetail/9728/9761"
         },
         "rudeya": {
-          "price": 185100,
+          "price": 243400,
           "url": "https://kaitori-rudeya.com/product/item/6769"
         },
         "morimori": {
@@ -57403,7 +57402,7 @@
           "url": "https://www.1-chome.com/wineDetail/9729/9762"
         },
         "rudeya": {
-          "price": 188200,
+          "price": 243500,
           "url": "https://kaitori-rudeya.com/product/item/6767"
         },
         "morimori": {
@@ -57453,7 +57452,7 @@
           "url": "https://www.1-chome.com/wineDetail/9730/9763"
         },
         "rudeya": {
-          "price": 188300,
+          "price": 243800,
           "url": "https://kaitori-rudeya.com/product/item/6768"
         },
         "morimori": {
@@ -57511,7 +57510,7 @@
           "url": "https://www.1-chome.com/wineDetail/9591/9624"
         },
         "rudeya": {
-          "price": 145500,
+          "price": 200700,
           "url": "https://kaitori-rudeya.com/product/item/6765"
         },
         "morimori": {
@@ -57539,7 +57538,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-036858"
         },
         "kaden": {
-          "price": 213200,
+          "price": 215700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YVLHHZ5M"
         }
       }
@@ -57597,7 +57596,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-104879"
         },
         "kaden": {
-          "price": 214300,
+          "price": 215700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YOBN9V4W"
         }
       }
@@ -57717,7 +57716,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-335800"
         },
         "kaden": {
-          "price": 214100,
+          "price": 215700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3G7LRS38I"
         }
       }
@@ -75568,7 +75567,7 @@
           "url": "https://tobansyoji.co.jp/product/google-pixel-10a-256gb/"
         },
         "rudeya": {
-          "price": 80000,
+          "price": 86000,
           "url": "https://kaitori-rudeya.com/product/item/6913"
         },
         "morimori": {
@@ -75655,7 +75654,7 @@
           "url": "https://tobansyoji.co.jp/product/google-pixel-10a-256gb/"
         },
         "rudeya": {
-          "price": 80000,
+          "price": 86000,
           "url": "https://kaitori-rudeya.com/product/item/6912"
         },
         "morimori": {
@@ -75742,7 +75741,7 @@
           "url": "https://tobansyoji.co.jp/product/google-pixel-10a-256gb/"
         },
         "rudeya": {
-          "price": 80000,
+          "price": 86000,
           "url": "https://kaitori-rudeya.com/product/item/6911"
         },
         "morimori": {
@@ -75829,7 +75828,7 @@
           "url": "https://tobansyoji.co.jp/product/google-pixel-10a-256gb/"
         },
         "rudeya": {
-          "price": 80000,
+          "price": 82000,
           "url": "https://kaitori-rudeya.com/product/item/6910"
         },
         "morimori": {
@@ -101925,10 +101924,6 @@
         "code": "otakara-machida_0320260904101"
       },
       "prices": {
-        "homura": {
-          "price": 16800,
-          "url": "https://kaitori-homura.com/products/7237"
-        },
         "shouten": {
           "price": 14000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27142"
@@ -101967,11 +101962,11 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462424"
         },
         "base": {
-          "price": 17500,
+          "price": 17300,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 16800,
+          "price": 16600,
           "url": "https://bluerocket-tcg.com/products/1274",
           "mode": "郵送"
         },
@@ -101999,10 +101994,6 @@
         "code": "llhat_4521329462233"
       },
       "prices": {
-        "homura": {
-          "price": 6100,
-          "url": "https://kaitori-homura.com/products/6933"
-        },
         "shouten": {
           "price": 6000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/26717"
@@ -102041,7 +102032,7 @@
           "url": "https://somurie-kaitori.com/products?category=2&subcategory=7"
         },
         "base": {
-          "price": 6600,
+          "price": 6500,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -102286,7 +102277,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329432274"
         },
         "base": {
-          "price": 7100,
+          "price": 7000,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -102452,7 +102443,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431529"
         },
         "base": {
-          "price": 14000,
+          "price": 13900,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -102537,7 +102528,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431161"
         },
         "base": {
-          "price": 8200,
+          "price": 8100,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -102893,7 +102884,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329427782"
         },
         "base": {
-          "price": 19000,
+          "price": 19500,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -103023,7 +103014,7 @@
           "url": "https://tobansyoji.co.jp/product/%e3%80%90sv9a%e3%80%91%e7%86%b1%e9%a2%a8%e3%81%ae%e3%82%a2%e3%83%aa%e3%83%bc%e3%83%8a/"
         },
         "rudeya": {
-          "price": 16000,
+          "price": 15000,
           "url": "https://kaitori-rudeya.com/product/item/6414"
         },
         "morimori": {
@@ -105131,7 +105122,7 @@
           "note": "正規代理店の購入証明が必要"
         },
         "base": {
-          "price": 14500,
+          "price": 14000,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -105737,7 +105728,7 @@
           "url": "https://www.morimori-kaitori.jp/category/2401002/product/209464"
         },
         "base": {
-          "price": 21000,
+          "price": 20500,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -107467,10 +107458,6 @@
       "msrp": 6000,
       "release": "2026-11-27",
       "prices": {
-        "homura": {
-          "price": 5600,
-          "url": "https://kaitori-homura.com/products/10928"
-        },
         "toban": {
           "price": 5600,
           "url": "https://tobansyoji.co.jp/product/%e9%83%b5%e9%80%81%e5%b0%82%e7%94%a8%e3%80%90m7%e3%80%91%e3%80%80%e3%83%8f%e3%83%89%e3%82%a6%e3%82%b7%e3%83%bc%e3%82%ab%e3%83%bc/"
@@ -121467,7 +121454,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/5h99eNBbObDt2T5rkl8KTq"
         },
         "shinsoku": {
-          "price": 24200,
+          "price": 23600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -124734,10 +124721,6 @@
         "shinsoku": {
           "price": 13700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 14000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 18000,
@@ -155174,7 +155157,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370553321"
         },
         "mobax": {
-          "price": 6000,
+          "price": 5900,
           "url": "https://mobax-ohsu.com/p-3297/"
         }
       }
@@ -160653,7 +160636,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370552744"
         },
         "mobax": {
-          "price": 7200,
+          "price": 7400,
           "url": "https://mobax-ohsu.com/p-3297/"
         }
       }
@@ -160789,7 +160772,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370554205"
         },
         "mobax": {
-          "price": 7400,
+          "price": 7500,
           "url": "https://mobax-ohsu.com/p-3297/"
         }
       }
@@ -162413,7 +162396,7 @@
           "url": "https://www.keitairakuen.com/product/new-product-19/"
         },
         "kaden": {
-          "price": 148000,
+          "price": 147000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TJKUANUG"
         }
       }
@@ -162496,11 +162479,11 @@
           "url": "https://tobansyoji.co.jp/product/powershot-sx740-hs%e3%80%80%e3%83%96%e3%83%a9%e3%83%83%e3%82%af/"
         },
         "rakuen": {
-          "price": 69500,
+          "price": 69000,
           "url": "https://www.keitairakuen.com/product/new-product-24/"
         },
         "kaden": {
-          "price": 70700,
+          "price": 69000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NC9AZNA9"
         },
         "guild": {
@@ -162529,7 +162512,7 @@
           "url": "https://tobansyoji.co.jp/product/powershot-sx740-hs%e3%80%80%e3%82%b7%e3%83%ab%e3%83%90%e3%83%bc/"
         },
         "rakuen": {
-          "price": 66000,
+          "price": 65500,
           "url": "https://www.keitairakuen.com/product/new-product-23/"
         },
         "kaden": {
