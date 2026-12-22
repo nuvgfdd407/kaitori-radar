@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:59:33+09:00",
+  "updated_at": "2026-12-22T17:14:56+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-22T17:14:56+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-22T17:14:56+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-22T17:14:56+09:00"
     },
     {
       "id": "guild",
@@ -345,7 +348,7 @@
           "url": "https://kaitori-homura.com/products/5148"
         },
         "shouten": {
-          "price": 53800,
+          "price": 53500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/23170"
         },
         "kaikyo": {
@@ -451,7 +454,7 @@
           "url": "https://kaitori-homura.com/products/5145"
         },
         "shouten": {
-          "price": 81000,
+          "price": 80000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/23171"
         },
         "kaikyo": {
@@ -549,7 +552,7 @@
           "url": "https://kaitori-homura.com/products/6834"
         },
         "shouten": {
-          "price": 56700,
+          "price": 56000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/26635"
         },
         "kaikyo": {
@@ -648,7 +651,7 @@
           "url": "https://kaitori-homura.com/products/7305"
         },
         "shouten": {
-          "price": 55500,
+          "price": 55000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27041"
         },
         "kaikyo": {
@@ -825,7 +828,7 @@
           "url": "https://kaitori-homura.com/products/5147"
         },
         "shouten": {
-          "price": 58700,
+          "price": 58500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/23169"
         },
         "kaikyo": {
@@ -927,7 +930,7 @@
           "url": "https://kaitori-homura.com/products/5146"
         },
         "shouten": {
-          "price": 56400,
+          "price": 56200,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24541"
         },
         "kaikyo": {
@@ -1021,7 +1024,7 @@
           "url": "https://kaitori-homura.com/products/11045"
         },
         "shouten": {
-          "price": 8000,
+          "price": 8050,
           "url": "https://www.kaitorishouten-co.jp/products/detail/23950"
         },
         "kaikyo": {
@@ -1186,7 +1189,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 57300,
+          "price": 57000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27313"
         },
         "kaikyo": {
@@ -1249,15 +1252,15 @@
           "url": "https://kaitori-homura.com/products/5144"
         },
         "shouten": {
-          "price": 42900,
+          "price": 42500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/11011"
         },
         "kaikyo": {
-          "price": 42900,
+          "price": 42500,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/01"
         },
         "ichome": {
-          "price": 42900,
+          "price": 42500,
           "url": "https://www.1-chome.com/wineDetail/1827/1827"
         },
         "toban": {
@@ -1306,7 +1309,7 @@
           "note": "2025年以降の製造品のみ"
         },
         "tojo": {
-          "price": 42900,
+          "price": 42500,
           "url": "https://kaitoritojo.jp/products/cmpuxlxs0001g01r433typ1pv",
           "note": "2025年以降の製造品のみ"
         },
@@ -1740,7 +1743,7 @@
           "url": "https://kaitori-homura.com/products/5138"
         },
         "shouten": {
-          "price": 42400,
+          "price": 42200,
           "url": "https://www.kaitorishouten-co.jp/products/detail/15486"
         },
         "kaikyo": {
@@ -2222,7 +2225,7 @@
           "url": "https://kaitori-homura.com/products/5132"
         },
         "shouten": {
-          "price": 29100,
+          "price": 28800,
           "url": "https://www.kaitorishouten-co.jp/products/detail/4702"
         },
         "kaikyo": {
@@ -2410,7 +2413,7 @@
           "url": "https://kaitori-homura.com/products/5136"
         },
         "shouten": {
-          "price": 28600,
+          "price": 28000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/4704"
         },
         "kaikyo": {
@@ -2504,7 +2507,7 @@
           "url": "https://kaitori-homura.com/products/5135"
         },
         "shouten": {
-          "price": 29100,
+          "price": 28800,
           "url": "https://www.kaitorishouten-co.jp/products/detail/4705"
         },
         "kaikyo": {
@@ -3175,7 +3178,7 @@
           "url": "https://kaitori-homura.com/products/5458"
         },
         "shouten": {
-          "price": 57400,
+          "price": 57700,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25239"
         },
         "kaikyo": {
@@ -3274,11 +3277,11 @@
       },
       "prices": {
         "homura": {
-          "price": 259800,
+          "price": 260300,
           "url": "https://kaitori-homura.com/products/5104"
         },
         "shouten": {
-          "price": 257400,
+          "price": 258600,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25543"
         },
         "kaikyo": {
@@ -3369,7 +3372,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 257400,
+          "price": 258600,
           "url": "https://www.kaitorishouten-co.jp/products/detail/21060"
         },
         "kaikyo": {
@@ -4885,7 +4888,7 @@
           "url": "https://kaitori-homura.com/products/11602"
         },
         "shouten": {
-          "price": 55500,
+          "price": 55900,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27351"
         },
         "kaikyo": {
@@ -4981,7 +4984,7 @@
       },
       "prices": {
         "homura": {
-          "price": 135600,
+          "price": 135800,
           "url": "https://kaitori-homura.com/products/5056"
         },
         "kaikyo": {
@@ -5051,7 +5054,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 135500,
+          "price": 135800,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25777"
         },
         "kaikyo": {
@@ -5101,11 +5104,11 @@
       },
       "prices": {
         "homura": {
-          "price": 126300,
+          "price": 126500,
           "url": "https://kaitori-homura.com/products/5055"
         },
         "shouten": {
-          "price": 126000,
+          "price": 126500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/20715"
         },
         "kaikyo": {
@@ -5449,7 +5452,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=258&cat3=&page=1"
         },
         "kaden": {
-          "price": 85600,
+          "price": 84800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33GX5LSB7"
         },
         "mirai": {
@@ -8425,7 +8428,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 51000,
+          "price": 50000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/22227"
         },
         "kaikyo": {
@@ -11274,7 +11277,7 @@
           "url": "https://kaitori-homura.com/products/5026"
         },
         "shouten": {
-          "price": 135000,
+          "price": 134000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24832"
         },
         "kaikyo": {
@@ -11351,7 +11354,7 @@
           "url": "https://kaitori-homura.com/products/5025"
         },
         "shouten": {
-          "price": 162000,
+          "price": 161000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24555"
         },
         "kaikyo": {
@@ -11511,7 +11514,7 @@
           "url": "https://kaitori-homura.com/products/6982"
         },
         "shouten": {
-          "price": 169000,
+          "price": 168000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/26680"
         },
         "kaikyo": {
@@ -11572,7 +11575,7 @@
           "url": "https://kaitori-homura.com/products/6980"
         },
         "shouten": {
-          "price": 189000,
+          "price": 187000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/26681"
         },
         "kaikyo": {
@@ -11632,10 +11635,6 @@
           "price": 220000,
           "url": "https://kaitori-homura.com/products/6981"
         },
-        "shouten": {
-          "price": 230000,
-          "url": "https://www.kaitorishouten-co.jp/products/detail/26682"
-        },
         "kaikyo": {
           "price": 230000,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/07"
@@ -11688,10 +11687,6 @@
         "homura": {
           "price": 240500,
           "url": "https://kaitori-homura.com/products/6979"
-        },
-        "shouten": {
-          "price": 240000,
-          "url": "https://www.kaitorishouten-co.jp/products/detail/26683"
         },
         "kaikyo": {
           "price": 240000,
@@ -12268,7 +12263,7 @@
           "url": "https://kaitori-homura.com/products/5028"
         },
         "shouten": {
-          "price": 49900,
+          "price": 50000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/21038"
         },
         "toban": {
@@ -14622,7 +14617,7 @@
           "url": "https://kaitori-homura.com/products/11608"
         },
         "shouten": {
-          "price": 15200,
+          "price": 15000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27045"
         },
         "kaikyo": {
@@ -15528,7 +15523,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 190000,
+          "price": 189000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27140"
         },
         "rudeya": {
@@ -15557,7 +15552,7 @@
           "url": "https://kaitori-homura.com/products/5128"
         },
         "shouten": {
-          "price": 11100,
+          "price": 11000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/21197"
         },
         "kaikyo": {
@@ -15614,7 +15609,7 @@
       },
       "prices": {
         "homura": {
-          "price": 5500,
+          "price": 4500,
           "url": "https://kaitori-homura.com/products/5127"
         },
         "toban": {
@@ -16607,7 +16602,7 @@
           "url": "https://kaitori-homura.com/products/7269"
         },
         "shouten": {
-          "price": 238500,
+          "price": 239000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27119"
         },
         "kaikyo": {
@@ -17680,7 +17675,7 @@
           "url": "https://kaitori-homura.com/products/7289"
         },
         "shouten": {
-          "price": 229000,
+          "price": 230500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27097"
         },
         "kaikyo": {
@@ -17796,7 +17791,7 @@
           "url": "https://kaitori-homura.com/products/7265"
         },
         "shouten": {
-          "price": 222500,
+          "price": 223500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27100"
         },
         "kaikyo": {
@@ -17908,7 +17903,7 @@
           "url": "https://kaitori-homura.com/products/7281"
         },
         "shouten": {
-          "price": 222500,
+          "price": 223500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27098"
         },
         "kaikyo": {
@@ -18024,7 +18019,7 @@
           "url": "https://kaitori-homura.com/products/7271"
         },
         "shouten": {
-          "price": 221500,
+          "price": 222500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27099"
         },
         "kaikyo": {
@@ -18244,7 +18239,7 @@
           "url": "https://kaitori-homura.com/products/7266"
         },
         "shouten": {
-          "price": 261500,
+          "price": 262000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27104"
         },
         "kaikyo": {
@@ -18352,7 +18347,7 @@
           "url": "https://kaitori-homura.com/products/7282"
         },
         "shouten": {
-          "price": 261500,
+          "price": 262000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27102"
         },
         "kaikyo": {
@@ -18460,7 +18455,7 @@
           "url": "https://kaitori-homura.com/products/7272"
         },
         "shouten": {
-          "price": 261500,
+          "price": 262000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27103"
         },
         "kaikyo": {
@@ -19505,7 +19500,7 @@
           "url": "https://kaitori-homura.com/products/7297"
         },
         "shouten": {
-          "price": 348000,
+          "price": 351000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27090"
         },
         "ichome": {
@@ -19521,7 +19516,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7426"
         },
         "morimori": {
-          "price": 351000,
+          "price": 352000,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344326"
         },
         "keitaigod": {
@@ -19615,7 +19610,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 350000,
+          "price": 351000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27089"
         },
         "ichome": {
@@ -19631,7 +19626,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7427"
         },
         "morimori": {
-          "price": 351000,
+          "price": 352000,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344330"
         },
         "keitaigod": {
@@ -19729,7 +19724,7 @@
           "url": "https://kaitori-homura.com/products/7298"
         },
         "shouten": {
-          "price": 384000,
+          "price": 385500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27092"
         },
         "ichome": {
@@ -19745,7 +19740,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7428"
         },
         "morimori": {
-          "price": 386500,
+          "price": 387500,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344327"
         },
         "keitaigod": {
@@ -19831,7 +19826,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 386000,
+          "price": 387500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27091"
         },
         "ichome": {
@@ -19847,7 +19842,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7429"
         },
         "morimori": {
-          "price": 388500,
+          "price": 389500,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344331"
         },
         "keitaigod": {
@@ -19941,7 +19936,7 @@
           "url": "https://kaitori-homura.com/products/7299"
         },
         "shouten": {
-          "price": 458000,
+          "price": 459000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27094"
         },
         "ichome": {
@@ -20051,7 +20046,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 458000,
+          "price": 459000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27093"
         },
         "ichome": {
@@ -20165,7 +20160,7 @@
           "url": "https://kaitori-homura.com/products/7300"
         },
         "shouten": {
-          "price": 540000,
+          "price": 542000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27096"
         },
         "ichome": {
@@ -20181,7 +20176,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7432"
         },
         "morimori": {
-          "price": 542000,
+          "price": 543500,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344329"
         },
         "keitaigod": {
@@ -20267,7 +20262,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 540000,
+          "price": 542000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27095"
         },
         "ichome": {
@@ -20283,7 +20278,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7433"
         },
         "morimori": {
-          "price": 542000,
+          "price": 543500,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344333"
         },
         "keitaigod": {
@@ -20488,7 +20483,7 @@
           "url": "https://kaitori-homura.com/products/3233"
         },
         "shouten": {
-          "price": 180000,
+          "price": 181000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24673"
         },
         "kaikyo": {
@@ -20613,7 +20608,7 @@
           "url": "https://kaitori-homura.com/products/3234"
         },
         "shouten": {
-          "price": 180000,
+          "price": 183000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24674"
         },
         "kaikyo": {
@@ -20738,7 +20733,7 @@
           "url": "https://kaitori-homura.com/products/3232"
         },
         "shouten": {
-          "price": 198000,
+          "price": 198500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24675"
         },
         "kaikyo": {
@@ -20858,7 +20853,7 @@
           "url": "https://kaitori-homura.com/products/3230"
         },
         "shouten": {
-          "price": 198000,
+          "price": 198500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24676"
         },
         "kaikyo": {
@@ -20978,7 +20973,7 @@
           "url": "https://kaitori-homura.com/products/3231"
         },
         "shouten": {
-          "price": 204500,
+          "price": 205000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24677"
         },
         "kaikyo": {
@@ -22814,7 +22809,7 @@
           "url": "https://kaitori-homura.com/products/3199"
         },
         "shouten": {
-          "price": 141000,
+          "price": 141500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24693"
         },
         "kaikyo": {
@@ -22935,7 +22930,7 @@
           "url": "https://kaitori-homura.com/products/3198"
         },
         "shouten": {
-          "price": 141000,
+          "price": 141500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24694"
         },
         "kaikyo": {
@@ -23056,7 +23051,7 @@
           "url": "https://kaitori-homura.com/products/3200"
         },
         "shouten": {
-          "price": 141000,
+          "price": 141500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24695"
         },
         "kaikyo": {
@@ -23177,7 +23172,7 @@
           "url": "https://kaitori-homura.com/products/3201"
         },
         "shouten": {
-          "price": 141000,
+          "price": 141500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24696"
         },
         "kaikyo": {
@@ -23298,7 +23293,7 @@
           "url": "https://kaitori-homura.com/products/3202"
         },
         "shouten": {
-          "price": 141000,
+          "price": 141500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24697"
         },
         "kaikyo": {
@@ -23419,7 +23414,7 @@
           "url": "https://kaitori-homura.com/products/3194"
         },
         "shouten": {
-          "price": 152000,
+          "price": 152500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24698"
         },
         "kaikyo": {
@@ -23535,7 +23530,7 @@
           "url": "https://kaitori-homura.com/products/3193"
         },
         "shouten": {
-          "price": 152000,
+          "price": 152500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24699"
         },
         "kaikyo": {
@@ -23651,7 +23646,7 @@
           "url": "https://kaitori-homura.com/products/3195"
         },
         "shouten": {
-          "price": 152000,
+          "price": 152500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24700"
         },
         "kaikyo": {
@@ -23767,7 +23762,7 @@
           "url": "https://kaitori-homura.com/products/3196"
         },
         "shouten": {
-          "price": 152000,
+          "price": 152500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24701"
         },
         "kaikyo": {
@@ -23883,7 +23878,7 @@
           "url": "https://kaitori-homura.com/products/3197"
         },
         "shouten": {
-          "price": 152000,
+          "price": 152500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24702"
         },
         "kaikyo": {
@@ -23999,7 +23994,7 @@
           "url": "https://kaitori-homura.com/products/3211"
         },
         "shouten": {
-          "price": 133500,
+          "price": 134000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24681"
         },
         "kaikyo": {
@@ -24103,7 +24098,7 @@
           "url": "https://kaitori-homura.com/products/3212"
         },
         "shouten": {
-          "price": 135500,
+          "price": 136000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24682"
         },
         "kaikyo": {
@@ -24211,7 +24206,7 @@
           "url": "https://kaitori-homura.com/products/3213"
         },
         "shouten": {
-          "price": 135500,
+          "price": 136000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24683"
         },
         "kaikyo": {
@@ -24319,7 +24314,7 @@
           "url": "https://kaitori-homura.com/products/3214"
         },
         "shouten": {
-          "price": 135500,
+          "price": 136000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24684"
         },
         "kaikyo": {
@@ -24427,7 +24422,7 @@
           "url": "https://kaitori-homura.com/products/3207"
         },
         "shouten": {
-          "price": 141500,
+          "price": 142000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24685"
         },
         "kaikyo": {
@@ -24535,7 +24530,7 @@
           "url": "https://kaitori-homura.com/products/3208"
         },
         "shouten": {
-          "price": 143500,
+          "price": 144000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24686"
         },
         "kaikyo": {
@@ -24647,7 +24642,7 @@
           "url": "https://kaitori-homura.com/products/3209"
         },
         "shouten": {
-          "price": 143500,
+          "price": 144000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24687"
         },
         "kaikyo": {
@@ -24759,7 +24754,7 @@
           "url": "https://kaitori-homura.com/products/3210"
         },
         "shouten": {
-          "price": 143500,
+          "price": 144000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/24688"
         },
         "kaikyo": {
@@ -59285,7 +59280,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw0x3ja/"
         },
         "kaden": {
-          "price": 152200,
+          "price": 150400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TS9L5WBO"
         },
         "linxas": {
@@ -59413,7 +59408,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw103ja/"
         },
         "kaden": {
-          "price": 152200,
+          "price": 150400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BTI89M8T"
         },
         "linxas": {
@@ -96555,7 +96550,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 73500,
+          "price": 72500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27465"
         },
         "kaikyo": {
@@ -96610,7 +96605,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 73500,
+          "price": 72500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27464"
         },
         "kaikyo": {
@@ -96665,7 +96660,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 73500,
+          "price": 72500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27463"
         },
         "kaikyo": {
@@ -96720,7 +96715,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 73500,
+          "price": 72500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27462"
         },
         "kaikyo": {
@@ -96956,7 +96951,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7870"
         },
         "morimori": {
-          "price": 92100,
+          "price": 92000,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/351087"
         },
         "guest": {
@@ -102794,7 +102789,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 10800,
+          "price": 10700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -102970,7 +102965,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 7800,
+          "price": 7700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -103955,7 +103950,7 @@
           "url": "https://kaitori-homura.com/products/3450"
         },
         "shouten": {
-          "price": 9500,
+          "price": 9000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25603"
         },
         "toban": {
@@ -104118,7 +104113,7 @@
           "url": "https://kaitori-homura.com/products/3448"
         },
         "shouten": {
-          "price": 10000,
+          "price": 9000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25605"
         },
         "toban": {
@@ -104280,7 +104275,7 @@
           "url": "https://kaitori-homura.com/products/3446"
         },
         "shouten": {
-          "price": 9500,
+          "price": 8000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/19106"
         },
         "toban": {
@@ -104442,7 +104437,7 @@
           "url": "https://kaitori-homura.com/products/3444"
         },
         "shouten": {
-          "price": 8800,
+          "price": 8000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/18728"
         },
         "toban": {
@@ -108281,7 +108276,7 @@
       },
       "prices": {
         "shouten": {
-          "price": 700,
+          "price": 500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/25546"
         },
         "toban": {
@@ -109901,7 +109896,7 @@
           "url": "https://kaitori-homura.com/products/7002"
         },
         "shouten": {
-          "price": 7500,
+          "price": 6500,
           "url": "https://www.kaitorishouten-co.jp/products/detail/26983"
         },
         "toban": {
@@ -126658,6 +126653,10 @@
           "price": 15500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 20000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 19000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/077-067-S7R-B/"
@@ -127175,10 +127174,6 @@
         "shinsoku": {
           "price": 16600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 20500,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 22000,
@@ -133259,6 +133254,10 @@
         "source": "買取ホムラ"
       },
       "prices": {
+        "torecabank": {
+          "price": 12500,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 15500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -162648,7 +162647,7 @@
           "url": "https://kaitori-homura.com/products/5124"
         },
         "shouten": {
-          "price": 8400,
+          "price": 8300,
           "url": "https://www.kaitorishouten-co.jp/products/detail/23172"
         },
         "kaikyo": {
@@ -162781,7 +162780,7 @@
           "url": "https://kaitori-homura.com/products/10843"
         },
         "shouten": {
-          "price": 13100,
+          "price": 13000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27042"
         },
         "kaikyo": {
@@ -162825,7 +162824,7 @@
           "url": "https://kaitori-mirai.com/switch-2-pro%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%BC-%E3%82%BC%E3%83%AB%E3%83%80%E3%81%AE%E4%BC%9D%E8%AA%AC-40%E5%91%A8%E5%B9%B4-%E3%82%A2%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AA%E3%83%BC%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3-bee-a-fstda"
         },
         "tojo": {
-          "price": 12700,
+          "price": 12500,
           "url": "https://kaitoritojo.jp/products/cmvsz4lna02ig01qyy9p3wnqj"
         },
         "guild": {
