@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:29:33+09:00",
+  "updated_at": "2026-12-23T12:44:31+09:00",
   "shops": [
     {
       "id": "homura",
@@ -132,7 +132,8 @@
       "name": "家電市場",
       "short": "家電市場",
       "url": "https://www.kaden-ichiba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-23T12:44:31+09:00"
     },
     {
       "id": "mirai",
@@ -625,7 +626,7 @@
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-nintendo/"
         },
         "base": {
-          "price": 57200,
+          "price": 57500,
           "url": "https://kaitori-base.com/?p=67"
         }
       }
@@ -2294,7 +2295,7 @@
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-nintendo/"
         },
         "base": {
-          "price": 29200,
+          "price": 28800,
           "url": "https://kaitori-base.com/?p=67"
         }
       }
@@ -2482,7 +2483,7 @@
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-nintendo/"
         },
         "base": {
-          "price": 28500,
+          "price": 28200,
           "url": "https://kaitori-base.com/?p=67"
         }
       }
@@ -2576,7 +2577,7 @@
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-nintendo/"
         },
         "base": {
-          "price": 29200,
+          "price": 28800,
           "url": "https://kaitori-base.com/?p=67"
         }
       }
@@ -19509,7 +19510,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7426"
         },
         "morimori": {
-          "price": 352600,
+          "price": 353100,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344326"
         },
         "keitaigod": {
@@ -19585,7 +19586,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 352500,
+          "price": 353000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19619,7 +19620,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7427"
         },
         "morimori": {
-          "price": 352600,
+          "price": 353100,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344330"
         },
         "keitaigod": {
@@ -19695,7 +19696,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 352500,
+          "price": 353000,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19733,7 +19734,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7428"
         },
         "morimori": {
-          "price": 388100,
+          "price": 388600,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344327"
         },
         "keitaigod": {
@@ -19801,7 +19802,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "mobilemix": {
-          "price": 388000,
+          "price": 388500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19835,7 +19836,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7429"
         },
         "morimori": {
-          "price": 390100,
+          "price": 390600,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344331"
         },
         "keitaigod": {
@@ -19907,7 +19908,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "mobilemix": {
-          "price": 390000,
+          "price": 390500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -19945,7 +19946,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7430"
         },
         "morimori": {
-          "price": 460100,
+          "price": 460600,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344328"
         },
         "keitaigod": {
@@ -20021,7 +20022,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 460000,
+          "price": 460500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -20127,7 +20128,7 @@
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
-          "price": 460000,
+          "price": 460500,
           "url": "https://mobile-mix.jp/?category=7"
         }
       }
@@ -21736,11 +21737,6 @@
         "mobax": {
           "price": 194000,
           "url": "https://mobax-ohsu.com/p-561/"
-        },
-        "somurie": {
-          "price": 197500,
-          "url": "https://somurie-kaitori.com/products?category=1&subcategory=3",
-          "note": "計3台以上から買取"
         },
         "linxas": {
           "price": 170500,
@@ -38913,7 +38909,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 100000,
+          "price": 98000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -38963,7 +38959,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 100000,
+          "price": 98000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -39013,7 +39009,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 100000,
+          "price": 98000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -39063,7 +39059,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 100000,
+          "price": 98000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -39489,7 +39485,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 106000,
+          "price": 112000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -39539,7 +39535,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 106000,
+          "price": 112000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -39589,7 +39585,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 106000,
+          "price": 112000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -39639,7 +39635,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 106000,
+          "price": 112000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -39689,7 +39685,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 117000,
+          "price": 118000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-11inch/"
         },
         "dragon": {
@@ -39743,7 +39739,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 117000,
+          "price": 118000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-11inch/"
         },
         "dragon": {
@@ -39797,7 +39793,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 117000,
+          "price": 118000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-11inch/"
         },
         "dragon": {
@@ -39851,7 +39847,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 117000,
+          "price": 118000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-11inch/"
         },
         "dragon": {
@@ -39905,7 +39901,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 123000,
+          "price": 124000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -39955,7 +39951,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 123000,
+          "price": 124000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -40005,7 +40001,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 123000,
+          "price": 124000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -40055,7 +40051,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 123000,
+          "price": 124000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "dragon": {
@@ -40105,7 +40101,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 125000,
+          "price": 126000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-11inch/"
         },
         "sakumoba": {
@@ -40155,7 +40151,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 125000,
+          "price": 126000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-11inch/"
         },
         "sakumoba": {
@@ -40205,7 +40201,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 125000,
+          "price": 126000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-11inch/"
         },
         "sakumoba": {
@@ -40255,7 +40251,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 125000,
+          "price": 126000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-11inch/"
         },
         "sakumoba": {
@@ -40305,7 +40301,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 131000,
+          "price": 132000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "sakumoba": {
@@ -40351,7 +40347,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 131000,
+          "price": 132000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "sakumoba": {
@@ -40397,7 +40393,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 131000,
+          "price": 132000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "sakumoba": {
@@ -40443,7 +40439,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 131000,
+          "price": 132000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-11inch-m4-simfree/"
         },
         "sakumoba": {
@@ -40509,7 +40505,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 125000,
+          "price": 126000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -40591,7 +40587,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 125000,
+          "price": 126000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -40673,7 +40669,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 125000,
+          "price": 126000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -40755,7 +40751,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 125000,
+          "price": 126000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -40817,7 +40813,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 131000,
+          "price": 132000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "dragon": {
@@ -40867,7 +40863,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 131000,
+          "price": 132000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "dragon": {
@@ -40917,7 +40913,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 131000,
+          "price": 132000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "dragon": {
@@ -40967,7 +40963,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 131000,
+          "price": 132000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "dragon": {
@@ -41037,7 +41033,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 135000,
+          "price": 136000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -41119,7 +41115,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 135000,
+          "price": 136000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -41197,7 +41193,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 135000,
+          "price": 136000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -41275,7 +41271,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 135000,
+          "price": 136000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -41337,7 +41333,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 141000,
+          "price": 142000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "dragon": {
@@ -41387,7 +41383,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 141000,
+          "price": 142000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "dragon": {
@@ -41437,7 +41433,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 141000,
+          "price": 142000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "dragon": {
@@ -41487,7 +41483,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 141000,
+          "price": 142000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "dragon": {
@@ -41537,7 +41533,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 145000,
+          "price": 146000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -41591,7 +41587,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 145000,
+          "price": 146000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -41645,7 +41641,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 145000,
+          "price": 146000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -41699,7 +41695,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 145000,
+          "price": 146000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -41753,7 +41749,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 151000,
+          "price": 152000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "sakumoba": {
@@ -41799,7 +41795,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 151000,
+          "price": 152000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "sakumoba": {
@@ -41845,7 +41841,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 151000,
+          "price": 152000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "sakumoba": {
@@ -41891,7 +41887,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 151000,
+          "price": 152000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "sakumoba": {
@@ -41937,7 +41933,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 148000,
+          "price": 149000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -41991,7 +41987,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 148000,
+          "price": 149000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -42045,7 +42041,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 148000,
+          "price": 149000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -42099,7 +42095,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 148000,
+          "price": 149000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/wifi-ipad-air8-m4-13inch/"
         },
         "dragon": {
@@ -42153,7 +42149,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 154000,
+          "price": 155000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "sakumoba": {
@@ -42200,7 +42196,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 154000,
+          "price": 155000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "sakumoba": {
@@ -42247,7 +42243,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 154000,
+          "price": 155000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "sakumoba": {
@@ -42294,7 +42290,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 154000,
+          "price": 155000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air8-m4/ipad-air8-13inch-m4-simfree/"
         },
         "sakumoba": {
@@ -42365,7 +42361,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 78000,
+          "price": 79000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -42447,7 +42443,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 78000,
+          "price": 79000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -42529,7 +42525,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 78000,
+          "price": 79000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -42611,7 +42607,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 78000,
+          "price": 79000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -42669,7 +42665,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 83000,
+          "price": 84000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -42716,7 +42712,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 83000,
+          "price": 84000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -42763,7 +42759,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 83000,
+          "price": 84000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -42810,7 +42806,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 83000,
+          "price": 84000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -42885,7 +42881,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 86000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -42967,7 +42963,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 86000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43049,7 +43045,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 86000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43131,7 +43127,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 86000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43185,7 +43181,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 89000,
+          "price": 90000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -43232,7 +43228,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 89000,
+          "price": 90000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -43279,7 +43275,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 89000,
+          "price": 90000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -43326,7 +43322,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 89000,
+          "price": 90000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -43385,7 +43381,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 105000,
+          "price": 106000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43439,7 +43435,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 105000,
+          "price": 106000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43493,7 +43489,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 105000,
+          "price": 106000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43547,7 +43543,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 105000,
+          "price": 106000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43593,7 +43589,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 109000,
+          "price": 110000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -43636,7 +43632,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 109000,
+          "price": 110000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -43679,7 +43675,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 109000,
+          "price": 110000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -43722,7 +43718,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 109000,
+          "price": 110000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -43765,7 +43761,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 116000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43807,7 +43803,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 116000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43849,7 +43845,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 116000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43891,7 +43887,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 116000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-11inch/"
         },
         "dragon": {
@@ -43933,7 +43929,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 119000,
+          "price": 120000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -43980,7 +43976,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 119000,
+          "price": 120000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -44027,7 +44023,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 119000,
+          "price": 120000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -44074,7 +44070,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 119000,
+          "price": 120000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-11inch-simfree/"
         },
         "dragon": {
@@ -44145,7 +44141,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 98000,
+          "price": 104000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -44227,7 +44223,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 98000,
+          "price": 104000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -44309,7 +44305,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 98000,
+          "price": 104000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -44391,7 +44387,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 98000,
+          "price": 104000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -44445,7 +44441,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 101000,
+          "price": 107000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -44492,7 +44488,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 101000,
+          "price": 107000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -44539,7 +44535,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 101000,
+          "price": 107000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -44590,7 +44586,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 101000,
+          "price": 107000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -44949,7 +44945,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 106000,
+          "price": 109000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -44996,7 +44992,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 106000,
+          "price": 109000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45043,7 +45039,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 106000,
+          "price": 109000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45090,7 +45086,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 106000,
+          "price": 109000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45149,7 +45145,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 110000,
+          "price": 112000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -45199,7 +45195,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 110000,
+          "price": 112000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -45253,7 +45249,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 110000,
+          "price": 112000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -45307,7 +45303,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 110000,
+          "price": 112000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -45349,7 +45345,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 113000,
+          "price": 115000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45392,7 +45388,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 113000,
+          "price": 115000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45435,7 +45431,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 113000,
+          "price": 115000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45478,7 +45474,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 113000,
+          "price": 115000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45525,7 +45521,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 117000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -45567,7 +45563,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 117000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -45613,7 +45609,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 117000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -45655,7 +45651,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 117000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/wifi-ipad-air7-13inch/"
         },
         "dragon": {
@@ -45697,7 +45693,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 118000,
+          "price": 121000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45740,7 +45736,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 118000,
+          "price": 121000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45783,7 +45779,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 118000,
+          "price": 121000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -45826,7 +45822,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 118000,
+          "price": 121000,
           "url": "https://amemoba.com/tablet/ipad/ipad-air/ipad-air7/ipad-air7-13inch-simfree/"
         },
         "dragon": {
@@ -49629,7 +49625,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 66000,
+          "price": 67000,
           "url": "https://amemoba.com/tablet/ipad/ipad11/wifi-ipad-11th-generation/"
         },
         "dragon": {
@@ -49735,7 +49731,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 66000,
+          "price": 67000,
           "url": "https://amemoba.com/tablet/ipad/ipad11/wifi-ipad-11th-generation/"
         },
         "dragon": {
@@ -49841,7 +49837,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 66000,
+          "price": 67000,
           "url": "https://amemoba.com/tablet/ipad/ipad11/wifi-ipad-11th-generation/"
         },
         "dragon": {
@@ -49947,7 +49943,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 66000,
+          "price": 67000,
           "url": "https://amemoba.com/tablet/ipad/ipad11/wifi-ipad-11th-generation/"
         },
         "dragon": {
@@ -51745,7 +51741,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 86000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -51792,7 +51788,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 86000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -51843,7 +51839,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 86000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -51890,7 +51886,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 86000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -51965,7 +51961,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 80000,
+          "price": 81000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/ipad-mini7-wifi/"
         },
         "dragon": {
@@ -52055,7 +52051,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 80000,
+          "price": 81000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/ipad-mini7-wifi/"
         },
         "dragon": {
@@ -52145,7 +52141,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 80000,
+          "price": 81000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/ipad-mini7-wifi/"
         },
         "dragon": {
@@ -52235,7 +52231,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 80000,
+          "price": 81000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/ipad-mini7-wifi/"
         },
         "dragon": {
@@ -52297,7 +52293,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 93000,
+          "price": 94000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -52340,7 +52336,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 93000,
+          "price": 94000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -52383,7 +52379,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 93000,
+          "price": 94000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -52426,7 +52422,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 93000,
+          "price": 94000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -52497,7 +52493,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 91000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/ipad-mini7-wifi/"
         },
         "dragon": {
@@ -52587,7 +52583,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 91000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/ipad-mini7-wifi/"
         },
         "dragon": {
@@ -52677,7 +52673,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 91000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/ipad-mini7-wifi/"
         },
         "dragon": {
@@ -52767,7 +52763,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 85000,
+          "price": 91000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/ipad-mini7-wifi/"
         },
         "dragon": {
@@ -52829,7 +52825,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 98000,
+          "price": 99000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -52876,7 +52872,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 98000,
+          "price": 99000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -52923,7 +52919,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 98000,
+          "price": 99000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -52970,7 +52966,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 98000,
+          "price": 99000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini7/apple-store-ipad-mini7-wifi-cellular-simfree/"
         },
         "dragon": {
@@ -54901,7 +54897,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 97000,
+          "price": 98000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini8/ipad-mini8-wifi/"
         },
         "dragon": {
@@ -54979,7 +54975,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 97000,
+          "price": 98000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini8/ipad-mini8-wifi/"
         },
         "dragon": {
@@ -55201,7 +55197,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 116000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini8/ipad-mini8-wifi-nano-texture/"
         },
         "dragon": {
@@ -55267,7 +55263,7 @@
           "url": "https://keitaikoukakaitori.com/price/tablet/ipad/"
         },
         "amemoba": {
-          "price": 115000,
+          "price": 116000,
           "url": "https://amemoba.com/tablet/ipad/ipad-mini/ipadmini8/ipad-mini8-wifi-nano-texture/"
         },
         "dragon": {
@@ -61129,7 +61125,7 @@
           "url": "https://www.1-chome.com/wineDetail/7591/7621"
         },
         "rudeya": {
-          "price": 157700,
+          "price": 157200,
           "url": "https://kaitori-rudeya.com/product/item/5393"
         },
         "morimori": {
@@ -61469,7 +61465,7 @@
           "url": "https://www.1-chome.com/wineDetail/7616/7646"
         },
         "rudeya": {
-          "price": 209900,
+          "price": 212500,
           "url": "https://kaitori-rudeya.com/product/item/5402"
         },
         "morimori": {
@@ -66375,7 +66371,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5379"
         },
         "rakuen": {
-          "price": 55000,
+          "price": 54500,
           "url": "https://www.keitairakuen.com/product/apple-watch-series-12-gps%e3%83%a2%e3%83%87%e3%83%ab-42mm-mjea4x-a-%e3%83%96%e3%83%a9%e3%83%83%e3%82%af%e3%82%a2%e3%83%ab%e3%83%9f%e3%83%8b%e3%82%a6%e3%83%a0%e3%82%b1%e3%83%bc%e3%82%b9%e3%81%a8/"
         },
         "quick": {
@@ -66440,7 +66436,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5379"
         },
         "rakuen": {
-          "price": 55000,
+          "price": 54500,
           "url": "https://www.keitairakuen.com/product/apple-watch-series-12-gps%e3%83%a2%e3%83%87%e3%83%ab-42mm-mkdc4x-a-%e3%83%80%e3%83%bc%e3%82%af%e3%83%96%e3%83%ad%e3%83%b3%e3%82%ba%e3%82%a2%e3%83%ab%e3%83%9f%e3%83%8b%e3%82%a6%e3%83%a0%e3%82%b1/"
         },
         "quick": {
@@ -66505,7 +66501,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5379"
         },
         "rakuen": {
-          "price": 55000,
+          "price": 54500,
           "url": "https://www.keitairakuen.com/product/apple-watch-series-12-gps%e3%83%a2%e3%83%87%e3%83%ab-42mm-mjee4x-a-%e3%83%a9%e3%82%a4%e3%83%88%e3%82%b4%e3%83%bc%e3%83%ab%e3%83%89%e3%82%a2%e3%83%ab%e3%83%9f%e3%83%8b%e3%82%a6%e3%83%a0%e3%82%b1/"
         },
         "quick": {
@@ -66574,7 +66570,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5379"
         },
         "rakuen": {
-          "price": 55000,
+          "price": 54500,
           "url": "https://www.keitairakuen.com/product/apple-watch-series-12-gps%e3%83%a2%e3%83%87%e3%83%ab-42mm-mje94x-a-%e3%82%b9%e3%83%9a%e3%83%bc%e3%82%b9%e3%82%b0%e3%83%ac%e3%82%a4%e3%82%a2%e3%83%ab%e3%83%9f%e3%83%8b%e3%82%a6%e3%83%a0%e3%82%b1/"
         },
         "quick": {
@@ -66976,7 +66972,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5377"
         },
         "rakuen": {
-          "price": 65000,
+          "price": 63000,
           "url": "https://www.keitairakuen.com/product/apple-watch-series-12-gps%e3%83%a2%e3%83%87%e3%83%ab-46mm-mkd84x-a-%e3%83%80%e3%83%bc%e3%82%af%e3%83%96%e3%83%ad%e3%83%b3%e3%82%ba%e3%82%a2%e3%83%ab%e3%83%9f%e3%83%8b%e3%82%a6%e3%83%a0%e3%82%b1/"
         },
         "quick": {
@@ -70277,7 +70273,7 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1"
         },
         "jcka": {
-          "price": 30500,
+          "price": 31000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/airpods-pro-3/"
         },
         "mobilemix": {
@@ -70347,7 +70343,7 @@
           "url": "https://linx-as.co.jp/services/earphone/airpods"
         },
         "jcka": {
-          "price": 26500,
+          "price": 28500,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/airpods-pro2-usb-c/"
         }
       }
@@ -70446,7 +70442,7 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1"
         },
         "jcka": {
-          "price": 18100,
+          "price": 19300,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/airpods-5/"
         },
         "mobilemix": {
@@ -70549,7 +70545,7 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1"
         },
         "jcka": {
-          "price": 21600,
+          "price": 22800,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/airpods-5/"
         },
         "mobilemix": {
@@ -77227,7 +77223,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3V5LKR6HZ"
         },
         "linxas": {
-          "price": 91500,
+          "price": 88000,
           "url": "https://linx-as.co.jp/services/brand/pixel"
         },
         "onmyplan": {
@@ -77273,7 +77269,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3RL1FE3WU"
         },
         "linxas": {
-          "price": 91500,
+          "price": 88000,
           "url": "https://linx-as.co.jp/services/brand/pixel"
         },
         "onmyplan": {
@@ -96868,7 +96864,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7866"
         },
         "morimori": {
-          "price": 72000,
+          "price": 72500,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/351081"
         },
         "guest": {
@@ -97088,7 +97084,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7870"
         },
         "morimori": {
-          "price": 91900,
+          "price": 92000,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/351087"
         },
         "guest": {
@@ -102478,7 +102474,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 16800,
+          "price": 16900,
           "url": "https://www.masai-tcg.com/products/30th-celebration-box-m6a"
         },
         "shinsoku": {
@@ -102552,7 +102548,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 6300,
+          "price": 6200,
           "url": "https://www.masai-tcg.com/products/m6"
         },
         "mafia": {
@@ -102632,7 +102628,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 6900,
+          "price": 6700,
           "url": "https://www.masai-tcg.com/products/item-059302c957"
         },
         "mafia": {
@@ -102708,7 +102704,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 6700,
+          "price": 6200,
           "url": "https://www.masai-tcg.com/products/item-48963dea30"
         },
         "shinsoku": {
@@ -102788,7 +102784,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 6500,
+          "price": 6000,
           "url": "https://www.masai-tcg.com/products/item-5283126381"
         },
         "mafia": {
@@ -102873,7 +102869,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 10600,
+          "price": 10500,
           "url": "https://www.masai-tcg.com/products/item-162b283a5f"
         },
         "mafia": {
@@ -102954,7 +102950,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 13600,
+          "price": 13500,
           "url": "https://www.masai-tcg.com/products/item-c32dd81878"
         },
         "mafia": {
@@ -103039,7 +103035,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 7900,
+          "price": 7600,
           "url": "https://www.masai-tcg.com/products/item-5bf8f38c47"
         },
         "mafia": {
@@ -103124,7 +103120,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 6900,
+          "price": 7000,
           "url": "https://www.masai-tcg.com/products/item-e97ca55190"
         },
         "mafia": {
@@ -103551,7 +103547,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 15000,
+          "price": 15500,
           "url": "https://www.masai-tcg.com/products/item-f7cc051786"
         },
         "mafia": {
@@ -103631,7 +103627,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 9100,
+          "price": 9200,
           "url": "https://www.masai-tcg.com/products/item-036e89e227"
         },
         "mafia": {
@@ -103702,7 +103698,7 @@
           "url": "https://somurie-kaitori.com/products?category=2&subcategory=7"
         },
         "base": {
-          "price": 16200,
+          "price": 15800,
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
@@ -103711,7 +103707,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 16000,
+          "price": 16200,
           "url": "https://www.masai-tcg.com/products/item-dabb2e744e"
         },
         "mafia": {
@@ -104093,7 +104089,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 10500,
+          "price": 10000,
           "url": "https://www.masai-tcg.com/products/item-df2ffb7150"
         },
         "mafia": {
@@ -104169,7 +104165,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 10000,
+          "price": 10300,
           "url": "https://www.masai-tcg.com/products/item-ab2bb4b3f8"
         },
         "mafia": {
@@ -104245,7 +104241,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 11000,
+          "price": 11300,
           "url": "https://www.masai-tcg.com/products/item-94e9d81112"
         },
         "mafia": {
@@ -104388,7 +104384,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 15500,
+          "price": 16000,
           "url": "https://www.masai-tcg.com/products/item-9925c95e78"
         },
         "mafia": {
@@ -104607,7 +104603,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 12500,
+          "price": 12700,
           "url": "https://www.masai-tcg.com/products/item-a78e44e074"
         },
         "mafia": {
@@ -104688,7 +104684,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 16000,
+          "price": 15800,
           "url": "https://www.masai-tcg.com/products/item-413877ae03"
         },
         "mafia": {
@@ -104841,7 +104837,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 9100,
+          "price": 9200,
           "url": "https://www.masai-tcg.com/products/item-2093740c72"
         },
         "mafia": {
@@ -104984,7 +104980,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 16300,
+          "price": 16000,
           "url": "https://www.masai-tcg.com/products/item-9796ad05e1"
         },
         "mafia": {
@@ -105056,7 +105052,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 13900,
+          "price": 14000,
           "url": "https://www.masai-tcg.com/products/item-14b81bf18d"
         },
         "mafia": {
@@ -105114,7 +105110,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 9000,
+          "price": 9400,
           "url": "https://www.masai-tcg.com/products/item-e7f2c69495"
         },
         "mafia": {
@@ -105448,7 +105444,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 19000,
+          "price": 19500,
           "url": "https://www.masai-tcg.com/products/item-fef6930615"
         },
         "mafia": {
@@ -106032,7 +106028,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 15600,
+          "price": 16000,
           "url": "https://www.masai-tcg.com/products/item-da9ec30382"
         },
         "mafia": {
@@ -106601,7 +106597,7 @@
       },
       "prices": {
         "masai": {
-          "price": 115000,
+          "price": 114000,
           "url": "https://www.masai-tcg.com/products/item-20814b08ea"
         },
         "shinsoku": {
@@ -106706,7 +106702,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 95000,
+          "price": 97000,
           "url": "https://www.masai-tcg.com/products/item-e40a0218e0"
         },
         "shinsoku": {
@@ -107793,7 +107789,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "masai": {
-          "price": 5600,
+          "price": 5500,
           "url": "https://www.masai-tcg.com/products/m7"
         },
         "mafia": {
@@ -109677,7 +109673,7 @@
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
         "masai": {
-          "price": 7500,
+          "price": 7300,
           "url": "https://www.masai-tcg.com/products/op-17"
         },
         "shinsoku": {
@@ -109728,7 +109724,7 @@
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
         "masai": {
-          "price": 6900,
+          "price": 6800,
           "url": "https://www.masai-tcg.com/products/op16"
         },
         "shinsoku": {
@@ -109788,7 +109784,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 7000,
+          "price": 6900,
           "url": "https://www.masai-tcg.com/products/op15"
         },
         "shinsoku": {
@@ -109900,7 +109896,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 7600,
+          "price": 7500,
           "url": "https://www.masai-tcg.com/products/op14"
         },
         "shinsoku": {
@@ -110068,7 +110064,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 9200,
+          "price": 9300,
           "url": "https://www.masai-tcg.com/products/the-best-vol-2-prb02"
         },
         "shinsoku": {
@@ -110180,7 +110176,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 25900,
+          "price": 23900,
           "url": "https://www.masai-tcg.com/products/op12"
         },
         "shinsoku": {
@@ -110292,7 +110288,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 11000,
+          "price": 10800,
           "url": "https://www.masai-tcg.com/products/op11"
         },
         "shinsoku": {
@@ -110353,7 +110349,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 14500,
+          "price": 14000,
           "url": "https://www.masai-tcg.com/products/op10"
         },
         "shinsoku": {
@@ -110409,7 +110405,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 17500,
+          "price": 17300,
           "url": "https://www.masai-tcg.com/products/the-best-prb01"
         },
         "shinsoku": {
@@ -110465,7 +110461,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 10000,
+          "price": 9800,
           "url": "https://www.masai-tcg.com/products/op08"
         },
         "shinsoku": {
@@ -110581,7 +110577,7 @@
           "mode": "郵送"
         },
         "masai": {
-          "price": 17500,
+          "price": 17300,
           "url": "https://www.masai-tcg.com/products/eb01"
         },
         "shinsoku": {
@@ -110920,7 +110916,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7669"
         },
         "masai": {
-          "price": 7800,
+          "price": 8000,
           "url": "https://www.masai-tcg.com/products/heroines-edition-vol-2-eb-05"
         },
         "shinsoku": {
@@ -111437,7 +111433,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ZPPEYMCV"
         },
         "masai": {
-          "price": 7500,
+          "price": 7300,
           "url": "https://www.masai-tcg.com/products/fb05"
         }
       }
@@ -111463,7 +111459,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3J50C33WR"
         },
         "masai": {
-          "price": 7000,
+          "price": 6800,
           "url": "https://www.masai-tcg.com/products/fb04"
         }
       }
@@ -111485,7 +111481,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7056"
         },
         "masai": {
-          "price": 7800,
+          "price": 7500,
           "url": "https://www.masai-tcg.com/products/fb03"
         }
       }
@@ -111533,7 +111529,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=4260"
         },
         "masai": {
-          "price": 5500,
+          "price": 5300,
           "url": "https://www.masai-tcg.com/products/fb01"
         }
       }
@@ -113232,7 +113228,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/5QBSPgZGxEaVzysJziI5kB"
         },
         "shinsoku": {
-          "price": 458000,
+          "price": 500000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -113834,6 +113830,10 @@
           "price": 455000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 540000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 490000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/061-SM-P/"
@@ -113958,6 +113958,10 @@
           "price": 343000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 390000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 320000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/143-SM-P/"
@@ -114079,7 +114083,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/3N0BRjbFz7v0VWQXwfKzqo"
         },
         "shinsoku": {
-          "price": 312000,
+          "price": 316000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -114110,7 +114114,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/2A4XZ31qSK7QD9myfasvmO"
         },
         "shinsoku": {
-          "price": 273000,
+          "price": 287000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -114182,6 +114186,10 @@
         "shinsoku": {
           "price": 291000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 330000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 290000,
@@ -117966,6 +117974,10 @@
           "price": 86500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 100000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 96000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/191-173-SM12A-B/"
@@ -118141,6 +118153,10 @@
           "price": 76800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 92000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 83000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/067-049-SM11B-B/"
@@ -118176,6 +118192,10 @@
         "shinsoku": {
           "price": 78600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 90000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 85000,
@@ -118437,7 +118457,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/1hpHaGPi6RPB7qauZRZ9un"
         },
         "shinsoku": {
-          "price": 51600,
+          "price": 58500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -119531,6 +119551,10 @@
           "price": 66000,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
+        "torecabank_store": {
+          "price": 73000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 68000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/081-069-S6A-B/"
@@ -120306,10 +120330,6 @@
         "shinsoku": {
           "price": 42700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 50000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 47000,
@@ -122566,7 +122586,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/4Go0UNEk7Yxtz9png4FwqE"
         },
         "shinsoku": {
-          "price": 19800,
+          "price": 20900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -122728,7 +122748,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/2VEv96QtjphWXqIAgYiNeW"
         },
         "shinsoku": {
-          "price": 22000,
+          "price": 23600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -123761,7 +123781,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/7CFm2wTNSOfZEd5eMY5cAU"
         },
         "shinsoku": {
-          "price": 17100,
+          "price": 19100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -124292,7 +124312,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/6AcjDFSttb0TMUVrT1CRZG"
         },
         "shinsoku": {
-          "price": 20200,
+          "price": 20700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -124384,7 +124404,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/1lJejoEELZtyoIwy36pASA"
         },
         "shinsoku": {
-          "price": 21100,
+          "price": 22100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -124521,7 +124541,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/078o6kBBf3LUZYItIL2Xab"
         },
         "shinsoku": {
-          "price": 15500,
+          "price": 17500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -124613,10 +124633,6 @@
           "price": 13600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 20000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 20000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/086-063-M1L-B/"
@@ -124650,7 +124666,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/1AtTdSWaSYeM7KkEXov8J6"
         },
         "shinsoku": {
-          "price": 17000,
+          "price": 18000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -125275,7 +125291,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/5ZQb8YR0oTIKzJIuMDNtlU"
         },
         "shinsoku": {
-          "price": 14700,
+          "price": 16200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -125675,7 +125691,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/0ll3sEf12tMsfSabXmpDv9"
         },
         "shinsoku": {
-          "price": 18800,
+          "price": 20500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -126566,10 +126582,6 @@
           "price": 10700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 15000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 15000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -127325,7 +127337,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/6wRYNk9pgpCQww2L694xb3"
         },
         "shinsoku": {
-          "price": 12300,
+          "price": 12800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -127701,7 +127713,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/7Pe5DiHu8ETUnsjUcDSvhI"
         },
         "shinsoku": {
-          "price": 13300,
+          "price": 15000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -127862,7 +127874,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/2qNGCMv3yMFFVMRIpJurwK"
         },
         "shinsoku": {
-          "price": 6600,
+          "price": 7100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -130242,7 +130254,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/73e8VPIEYddU1ZaBuebdeE"
         },
         "shinsoku": {
-          "price": 18400,
+          "price": 19600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -132511,7 +132523,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 11800,
+          "price": 15000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -132630,7 +132642,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/4xH0CPByvRAd52HA7Mc2qU"
         },
         "shinsoku": {
-          "price": 7600,
+          "price": 9100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -133744,6 +133756,10 @@
         "lounge": {
           "price": 7000,
           "url": "https://kaitori.toreca-lounge.com/product/3WApkcljIHoqJk2po1O2kR"
+        },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 15000,
@@ -140635,6 +140651,10 @@
           "price": 7500,
           "url": "https://kaitori.toreca-lounge.com/product/2V19oOq02ItiRyPePe8Q2p"
         },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 15000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -146014,7 +146034,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/6Sd3yqGvobfEXy7mCaShst"
         },
         "shinsoku": {
-          "price": 333000,
+          "price": 343000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -146424,7 +146444,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/68qDDmYSGQt4PkS0DENK07"
         },
         "shinsoku": {
-          "price": 73100,
+          "price": 76100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -160997,7 +161017,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5930"
         },
         "morimori": {
-          "price": 1950,
+          "price": 1900,
           "url": "https://www.morimori-kaitori.jp/category/0104003/product/294705"
         },
         "panda": {
@@ -161644,7 +161664,7 @@
           "url": "https://hachiden.com/product.html?id=151"
         },
         "guild": {
-          "price": 69000,
+          "price": 68300,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549292119008"
         }
       }
