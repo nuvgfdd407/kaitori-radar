@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:44:24+09:00",
+  "updated_at": "2026-12-23T10:59:39+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-23T10:59:39+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-23T10:59:39+09:00"
     },
     {
       "id": "quick",
@@ -90,7 +92,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-23T10:59:39+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +156,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-23T10:59:39+09:00"
     },
     {
       "id": "guild",
@@ -353,7 +357,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/11"
         },
         "ichome": {
-          "price": 53600,
+          "price": 53800,
           "url": "https://www.1-chome.com/wineDetail/7048/7078"
         },
         "toban": {
@@ -365,7 +369,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5796"
         },
         "morimori": {
-          "price": 53600,
+          "price": 53400,
           "url": "https://www.morimori-kaitori.jp/category/0104001/product/295062"
         },
         "keitaigod": {
@@ -1265,7 +1269,7 @@
           "url": "https://tobansyoji.co.jp/product/nintendo-switch-%e6%9c%89%e6%a9%9fel%e3%83%a2%e3%83%87%e3%83%ab-%e3%83%9b%e3%83%af%e3%82%a4%e3%83%88/"
         },
         "rudeya": {
-          "price": 42900,
+          "price": 42700,
           "url": "https://kaitori-rudeya.com/product/item/1087"
         },
         "morimori": {
@@ -2218,7 +2222,7 @@
       },
       "prices": {
         "homura": {
-          "price": 28800,
+          "price": 28500,
           "url": "https://kaitori-homura.com/products/5132"
         },
         "shouten": {
@@ -2406,7 +2410,7 @@
       },
       "prices": {
         "homura": {
-          "price": 28200,
+          "price": 28000,
           "url": "https://kaitori-homura.com/products/5136"
         },
         "shouten": {
@@ -2500,7 +2504,7 @@
       },
       "prices": {
         "homura": {
-          "price": 28800,
+          "price": 28500,
           "url": "https://kaitori-homura.com/products/5135"
         },
         "shouten": {
@@ -11552,10 +11556,6 @@
         "origin": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/1629446/e4f80228505d6d799fadca782f55e9104562ffd3/header.jpg?t=1782235032"
       },
       "prices": {
-        "kaikyo": {
-          "price": 230000,
-          "url": "https://www.mobile-ichiban.com/Prod/2/01/07"
-        },
         "toban": {
           "price": 210000,
           "url": "https://tobansyoji.co.jp/product/steam-machine-2tb/"
@@ -11600,10 +11600,6 @@
         "homura": {
           "price": 240500,
           "url": "https://kaitori-homura.com/products/6979"
-        },
-        "kaikyo": {
-          "price": 240000,
-          "url": "https://www.mobile-ichiban.com/Prod/2/01/07"
         },
         "toban": {
           "price": 230000,
@@ -12287,7 +12283,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/02"
         },
         "ichome": {
-          "price": 47200,
+          "price": 47000,
           "url": "https://www.1-chome.com/wineDetail/4713/4713"
         },
         "toban": {
@@ -15676,7 +15672,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 208000,
+          "price": 209000,
           "url": "https://www.1-chome.com/productDetail/1652/2312"
         },
         "toban": {
@@ -16000,7 +15996,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 208000,
+          "price": 209000,
           "url": "https://www.1-chome.com/productDetail/1652/2312"
         },
         "toban": {
@@ -16443,7 +16439,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 237000,
+          "price": 239000,
           "url": "https://www.1-chome.com/productDetail/1653/2315"
         },
         "toban": {
@@ -17542,7 +17538,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 226000,
+          "price": 227500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -17654,7 +17650,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 219500,
+          "price": 220500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -17762,7 +17758,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 219500,
+          "price": 220500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -17812,7 +17808,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 221500,
+          "price": 222500,
           "url": "https://www.1-chome.com/productDetail/1648/2300"
         },
         "toban": {
@@ -17874,7 +17870,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 218500,
+          "price": 219500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -17920,7 +17916,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 260500,
+          "price": 261000,
           "url": "https://www.1-chome.com/productDetail/1649/2303"
         },
         "toban": {
@@ -17978,7 +17974,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 257000,
+          "price": 257500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -18024,7 +18020,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 261500,
+          "price": 262000,
           "url": "https://www.1-chome.com/productDetail/1649/2303"
         },
         "toban": {
@@ -18082,7 +18078,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 258500,
+          "price": 259000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -18128,7 +18124,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 261500,
+          "price": 262000,
           "url": "https://www.1-chome.com/productDetail/1649/2303"
         },
         "toban": {
@@ -18186,7 +18182,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 258500,
+          "price": 259000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -18232,7 +18228,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 261500,
+          "price": 262000,
           "url": "https://www.1-chome.com/productDetail/1649/2303"
         },
         "toban": {
@@ -18290,7 +18286,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 258500,
+          "price": 259000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -19307,7 +19303,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 345000,
+          "price": 348000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -19417,7 +19413,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 347000,
+          "price": 348000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -19523,7 +19519,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 381000,
+          "price": 383500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -19629,7 +19625,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 383000,
+          "price": 385500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -19735,7 +19731,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 455000,
+          "price": 457000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -19845,7 +19841,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 455000,
+          "price": 457000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -19951,7 +19947,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 535000,
+          "price": 537000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -20053,7 +20049,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 535000,
+          "price": 537000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
@@ -22552,7 +22548,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 138000,
+          "price": 138500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -22673,7 +22669,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 138000,
+          "price": 138500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -22794,7 +22790,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 138000,
+          "price": 138500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -22915,7 +22911,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 138000,
+          "price": 138500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23036,7 +23032,7 @@
           "note": "郵送は翌日午前着のみ"
         },
         "mobax": {
-          "price": 138000,
+          "price": 138500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23152,7 +23148,7 @@
           "url": "https://hachiden.com/product.html?id=110"
         },
         "mobax": {
-          "price": 149000,
+          "price": 149500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23268,7 +23264,7 @@
           "url": "https://hachiden.com/product.html?id=110"
         },
         "mobax": {
-          "price": 149000,
+          "price": 149500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23384,7 +23380,7 @@
           "url": "https://hachiden.com/product.html?id=110"
         },
         "mobax": {
-          "price": 149000,
+          "price": 149500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23500,7 +23496,7 @@
           "url": "https://hachiden.com/product.html?id=110"
         },
         "mobax": {
-          "price": 149000,
+          "price": 149500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23616,7 +23612,7 @@
           "url": "https://hachiden.com/product.html?id=110"
         },
         "mobax": {
-          "price": 149000,
+          "price": 149500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23720,7 +23716,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3AHMZS7IM"
         },
         "mobax": {
-          "price": 130000,
+          "price": 131000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23733,7 +23729,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 135000,
+          "price": 134000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -23824,7 +23820,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IF48HHJ6"
         },
         "mobax": {
-          "price": 132000,
+          "price": 133000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23837,7 +23833,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 137000,
+          "price": 136000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -23928,7 +23924,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UFW5XQNL"
         },
         "mobax": {
-          "price": 132000,
+          "price": 133000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -23941,7 +23937,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 137000,
+          "price": 136000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -24032,7 +24028,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NPXD1EZO"
         },
         "mobax": {
-          "price": 132000,
+          "price": 133000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -24045,7 +24041,7 @@
           "note": "Apple Store版の価格"
         },
         "jcka": {
-          "price": 137000,
+          "price": 136000,
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone17%e3%80%90128gb%e3%80%91-2/",
           "note": "Apple Storeで購入した証明が必要"
         },
@@ -24136,7 +24132,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IPXE0MP1"
         },
         "mobax": {
-          "price": 136000,
+          "price": 139000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -24244,7 +24240,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WZRLFUZT"
         },
         "mobax": {
-          "price": 140000,
+          "price": 141000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -24352,7 +24348,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3USYW5RKJ"
         },
         "mobax": {
-          "price": 140000,
+          "price": 141000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -24460,7 +24456,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3LEWXTKCM"
         },
         "mobax": {
-          "price": 140000,
+          "price": 141000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -24568,7 +24564,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3LDIWRHVQ"
         },
         "mobax": {
-          "price": 145000,
+          "price": 146000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -24672,7 +24668,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3OPPKJSRK"
         },
         "mobax": {
-          "price": 149000,
+          "price": 150000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -24776,7 +24772,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3XX0TK09M"
         },
         "mobax": {
-          "price": 149000,
+          "price": 150000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -24880,7 +24876,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z30FBPZ5KX"
         },
         "mobax": {
-          "price": 149000,
+          "price": 150000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "linxas": {
@@ -32822,7 +32818,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1760679354-389990"
         },
         "kaden": {
-          "price": 203700,
+          "price": 203800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3K8RF19FL"
         },
         "hachi": {
@@ -60025,7 +60021,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 180100,
+          "price": 180500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31G4RKE1T"
         },
         "linxas": {
@@ -60067,7 +60063,7 @@
           "url": "https://kaumobile.jp/category/mac/"
         },
         "kaden": {
-          "price": 180300,
+          "price": 180500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KVIUTNT1"
         },
         "linxas": {
@@ -102047,7 +102043,7 @@
           "url": "https://kaitori-mirai.com/mega-%E3%82%B9%E3%83%88%E3%83%BC%E3%83%A0%E3%82%A8%E3%83%A1%E3%83%A9%E3%83%AB%E3%83%80-box"
         },
         "guild": {
-          "price": 6100,
+          "price": 6200,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462233"
         },
         "somurie": {
@@ -102059,7 +102055,7 @@
           "url": "https://kaitori-base.com/?p=9534"
         },
         "bluerocket": {
-          "price": 6100,
+          "price": 6200,
           "url": "https://bluerocket-tcg.com/products/1209",
           "mode": "郵送"
         },
@@ -109180,7 +109176,7 @@
           "url": "https://kaitori-mirai.com/op-17%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%B7%E3%81%AE%E6%88%A6%E5%A3%AB"
         },
         "base": {
-          "price": 8000,
+          "price": 7500,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109189,7 +109185,7 @@
           "url": "https://www.masai-tcg.com/products/op-17"
         },
         "shinsoku": {
-          "price": 6300,
+          "price": 6600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -109342,7 +109338,7 @@
           "url": "https://kaitori-mirai.com/one-piece-%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%88%E3%83%A9%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC-egghead-crisis-%E3%82%A8%E3%83%83%E3%82%B0%E3%83%98%E3%83%83%E3%83%89-%E3%82%AF%E3%83%A9%E3%82%A4%E3%82%B7%E3%82%B9-eb-04"
         },
         "base": {
-          "price": 13300,
+          "price": 13200,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109398,7 +109394,7 @@
           "url": "https://kaitori-mirai.com/op-14-%E8%92%BC%E6%B5%B7%E3%81%AE%E4%B8%83%E5%82%91"
         },
         "base": {
-          "price": 8200,
+          "price": 8100,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -109506,7 +109502,7 @@
           "url": "https://kaitori-mirai.com/op-13-%E5%8F%97%E3%81%91%E7%B6%99%E3%81%8C%E3%82%8C%E3%82%8B%E6%84%8F%E5%BF%97"
         },
         "base": {
-          "price": 15900,
+          "price": 16000,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -110019,7 +110015,7 @@
           "url": "https://www.kaden-ichiba.com/item/detail/Z3GGPCGNKL"
         },
         "base": {
-          "price": 11100,
+          "price": 10500,
           "url": "https://kaitori-base.com/?p=9534",
           "note": "国内生産分以外は買取不可または減額の場合あり"
         },
@@ -113964,10 +113960,6 @@
         "shinsoku": {
           "price": 326000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 375000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 375000,
@@ -133125,6 +133117,10 @@
           "price": 8500,
           "url": "https://kaitori.toreca-lounge.com/product/1TrzRC5uWqNXBSQEaHUgJU"
         },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 13000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -133199,10 +133195,6 @@
         "lounge": {
           "price": 7000,
           "url": "https://kaitori.toreca-lounge.com/product/3WApkcljIHoqJk2po1O2kR"
-        },
-        "torecabank": {
-          "price": 12000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 15000,
@@ -140082,10 +140074,6 @@
         "lounge": {
           "price": 7500,
           "url": "https://kaitori.toreca-lounge.com/product/2V19oOq02ItiRyPePe8Q2p"
-        },
-        "torecabank": {
-          "price": 12000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 15000,
@@ -153621,7 +153609,7 @@
           "url": "https://kaitori-mirai.com/switch2-%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%83%BC%E3%82%A8%E3%83%A0%E3%83%96%E3%83%AC%E3%83%A0%E4%B8%87%E7%B4%AB%E5%8D%83%E7%B4%85"
         },
         "tojo": {
-          "price": 7350,
+          "price": 7500,
           "url": "https://kaitoritojo.jp/products/cmu23r3cw00dq01qy2znwxswf"
         },
         "guild": {
@@ -153671,7 +153659,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5780"
         },
         "morimori": {
-          "price": 7300,
+          "price": 7400,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/294600"
         },
         "panda": {
@@ -154277,7 +154265,7 @@
           "url": "https://kaitori-mirai.com/%E3%83%88%E3%83%A2%E3%83%80%E3%83%81%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%8F%E3%81%8F%E3%82%8F%E3%81%8F%E7%94%9F%E6%B4%BB"
         },
         "tojo": {
-          "price": 5100,
+          "price": 5150,
           "url": "https://kaitoritojo.jp/products/cmpv6gs33009101r4sgfpo119"
         },
         "guild": {
@@ -155765,7 +155753,7 @@
           "url": "https://kaitori-mirai.com/%E3%81%82%E3%81%A4%E3%81%BE%E3%82%8C-%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E3%81%AE%E6%A3%AE-7"
         },
         "tojo": {
-          "price": 4000,
+          "price": 4200,
           "url": "https://kaitoritojo.jp/products/cmpv6gs5n009901r4h5a4cvay"
         }
       }
@@ -156867,7 +156855,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/329174"
         },
         "tojo": {
-          "price": 5700,
+          "price": 5000,
           "url": "https://kaitoritojo.jp/products/cmrk4dn8l003701npp2zfuvfb"
         },
         "mobax": {
@@ -157266,7 +157254,7 @@
           "url": "https://kaitori-mirai.com/%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%A2%E3%82%BD%E3%83%93%E5%A4%A7%E5%85%A851"
         },
         "tojo": {
-          "price": 2900,
+          "price": 3000,
           "url": "https://kaitoritojo.jp/products/cmpv6grzv008r01r4fyv1rbiu"
         },
         "guild": {
@@ -159208,7 +159196,7 @@
       },
       "prices": {
         "homura": {
-          "price": 8400,
+          "price": 8300,
           "url": "https://kaitori-homura.com/products/5116"
         },
         "shouten": {
@@ -159220,7 +159208,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/11"
         },
         "ichome": {
-          "price": 8400,
+          "price": 8300,
           "url": "https://www.1-chome.com/wineDetail/7052/7082"
         },
         "toban": {
@@ -159452,6 +159440,10 @@
         "tojo": {
           "price": 6300,
           "url": "https://kaitoritojo.jp/products/cmpv7yt2q00to01r4wxgwos4a"
+        },
+        "guild": {
+          "price": 6300,
+          "url": "https://kaitoriguild.co.jp/catalog?q=4902370535730"
         },
         "mobax": {
           "price": 5100,
@@ -160558,7 +160550,7 @@
           "url": "https://kaitori-rudeya.com/product/item/1781"
         },
         "morimori": {
-          "price": 108400,
+          "price": 108700,
           "url": "https://www.morimori-kaitori.jp/category/0503/product/147721"
         },
         "rakuen": {
