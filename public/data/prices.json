@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:29:46+09:00",
+  "updated_at": "2026-12-23T16:44:26+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-23T16:29:46+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2026-12-23T16:29:46+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -92,8 +90,7 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": false,
-      "failing_since": "2026-12-23T16:29:46+09:00"
+      "ok": true
     },
     {
       "id": "dragon",
@@ -156,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-23T16:29:46+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -593,7 +589,7 @@
           "url": "https://www.keitairakuen.com/product/nintendo-switch-2%ef%bc%88%e6%97%a5%e6%9c%ac%e8%aa%9e%e3%83%bb%e5%9b%bd%e5%86%85%e5%b0%82%e7%94%a8%ef%bc%89%e3%82%b9%e3%83%97%e3%83%a9%e3%83%88%e3%82%a5%e3%83%bc%e3%83%b3-%e3%83%ac%e3%82%a4%e3%83%80/"
         },
         "dragon": {
-          "price": 57000,
+          "price": 56500,
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=256&cat3=&page=1"
         },
         "sakumoba": {
@@ -7243,7 +7239,7 @@
           "note": "使用期限まで16ヶ月以上のもののみ"
         },
         "guild": {
-          "price": 2540,
+          "price": 2530,
           "url": "https://kaitoriguild.co.jp/catalog?q=4547410550955",
           "note": "使用期限まで16ヶ月以上のもののみ"
         }
@@ -11342,7 +11338,7 @@
           "url": "https://hachiden.com/product.html?id=41"
         },
         "guild": {
-          "price": 134000,
+          "price": 134400,
           "url": "https://kaitoriguild.co.jp/catalog?q=0814585022605"
         },
         "mobax": {
@@ -11419,7 +11415,7 @@
           "url": "https://hachiden.com/product.html?id=40"
         },
         "guild": {
-          "price": 161000,
+          "price": 161400,
           "url": "https://kaitoriguild.co.jp/catalog?q=0814585022629"
         },
         "mobax": {
@@ -11467,6 +11463,10 @@
         "tojo": {
           "price": 161400,
           "url": "https://kaitoritojo.jp/products/cmpv89hqz00vg01r4nox6zfgb"
+        },
+        "guild": {
+          "price": 161400,
+          "url": "https://kaitoriguild.co.jp/catalog?q=0814585022513"
         }
       }
     },
@@ -12101,7 +12101,7 @@
           "url": "https://hachiden.com/product.html?id=128"
         },
         "guild": {
-          "price": 94300,
+          "price": 94500,
           "url": "https://kaitoriguild.co.jp/catalog?q=0815820024170"
         },
         "mobax": {
@@ -12288,7 +12288,7 @@
           "url": "https://hachiden.com/product.html?id=127"
         },
         "guild": {
-          "price": 50200,
+          "price": 50300,
           "url": "https://kaitoriguild.co.jp/catalog?q=0815820025238"
         },
         "mobax": {
@@ -16256,7 +16256,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 243300,
+          "price": 243400,
           "url": "https://www.1-chome.com/productDetail/1653/2315"
         },
         "toban": {
@@ -16268,7 +16268,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7415"
         },
         "morimori": {
-          "price": 243400,
+          "price": 243600,
           "url": "https://www.morimori-kaitori.jp/category/0301069/product/344295"
         },
         "keitaigod": {
@@ -16373,7 +16373,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 243300,
+          "price": 243400,
           "url": "https://www.1-chome.com/productDetail/1653/2315"
         },
         "toban": {
@@ -16385,7 +16385,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7413"
         },
         "morimori": {
-          "price": 243400,
+          "price": 243600,
           "url": "https://www.morimori-kaitori.jp/category/0301069/product/344303"
         },
         "keitaigod": {
@@ -16490,7 +16490,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 243300,
+          "price": 243400,
           "url": "https://www.1-chome.com/productDetail/1653/2315"
         },
         "toban": {
@@ -16502,7 +16502,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7414"
         },
         "morimori": {
-          "price": 243400,
+          "price": 243600,
           "url": "https://www.morimori-kaitori.jp/category/0301069/product/344299"
         },
         "keitaigod": {
@@ -16607,7 +16607,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 240300,
+          "price": 240400,
           "url": "https://www.1-chome.com/productDetail/1653/2315"
         },
         "toban": {
@@ -16619,7 +16619,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7412"
         },
         "morimori": {
-          "price": 241300,
+          "price": 241600,
           "url": "https://www.morimori-kaitori.jp/category/0301069/product/344307"
         },
         "keitaigod": {
@@ -16728,7 +16728,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 304500,
+          "price": 304800,
           "url": "https://www.1-chome.com/productDetail/1654/2318"
         },
         "toban": {
@@ -16740,7 +16740,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7419"
         },
         "morimori": {
-          "price": 304800,
+          "price": 304900,
           "url": "https://www.morimori-kaitori.jp/category/0301069/product/344296"
         },
         "keitaigod": {
@@ -16845,7 +16845,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 298500,
+          "price": 298800,
           "url": "https://www.1-chome.com/productDetail/1654/2318"
         },
         "toban": {
@@ -16857,7 +16857,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7417"
         },
         "morimori": {
-          "price": 298800,
+          "price": 298900,
           "url": "https://www.morimori-kaitori.jp/category/0301069/product/344304"
         },
         "keitaigod": {
@@ -16966,7 +16966,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 298500,
+          "price": 298800,
           "url": "https://www.1-chome.com/productDetail/1654/2318"
         },
         "toban": {
@@ -16978,7 +16978,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7418"
         },
         "morimori": {
-          "price": 298800,
+          "price": 298900,
           "url": "https://www.morimori-kaitori.jp/category/0301069/product/344300"
         },
         "keitaigod": {
@@ -17087,7 +17087,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/39"
         },
         "ichome": {
-          "price": 298500,
+          "price": 298800,
           "url": "https://www.1-chome.com/productDetail/1654/2318"
         },
         "toban": {
@@ -17099,7 +17099,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7416"
         },
         "morimori": {
-          "price": 298800,
+          "price": 298900,
           "url": "https://www.morimori-kaitori.jp/category/0301069/product/344308"
         },
         "keitaigod": {
@@ -18128,7 +18128,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 262000,
+          "price": 262100,
           "url": "https://www.1-chome.com/productDetail/1649/2303"
         },
         "toban": {
@@ -18140,7 +18140,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7398"
         },
         "morimori": {
-          "price": 263100,
+          "price": 263200,
           "url": "https://www.morimori-kaitori.jp/category/0301070/product/344311"
         },
         "keitaigod": {
@@ -18236,7 +18236,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 263000,
+          "price": 263100,
           "url": "https://www.1-chome.com/productDetail/1649/2303"
         },
         "toban": {
@@ -18248,7 +18248,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7396"
         },
         "morimori": {
-          "price": 263100,
+          "price": 263200,
           "url": "https://www.morimori-kaitori.jp/category/0301070/product/344319"
         },
         "keitaigod": {
@@ -18344,7 +18344,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 263000,
+          "price": 263100,
           "url": "https://www.1-chome.com/productDetail/1649/2303"
         },
         "toban": {
@@ -18356,7 +18356,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7397"
         },
         "morimori": {
-          "price": 263100,
+          "price": 263200,
           "url": "https://www.morimori-kaitori.jp/category/0301070/product/344315"
         },
         "keitaigod": {
@@ -18452,7 +18452,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 263000,
+          "price": 263100,
           "url": "https://www.1-chome.com/productDetail/1649/2303"
         },
         "toban": {
@@ -18464,7 +18464,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7395"
         },
         "morimori": {
-          "price": 263100,
+          "price": 263200,
           "url": "https://www.morimori-kaitori.jp/category/0301070/product/344323"
         },
         "keitaigod": {
@@ -18560,7 +18560,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 329900,
+          "price": 330000,
           "url": "https://www.1-chome.com/productDetail/1650/2306"
         },
         "toban": {
@@ -18572,7 +18572,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7403"
         },
         "morimori": {
-          "price": 330000,
+          "price": 330100,
           "url": "https://www.morimori-kaitori.jp/category/0301070/product/344312"
         },
         "keitaigod": {
@@ -18676,7 +18676,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 331900,
+          "price": 332000,
           "url": "https://www.1-chome.com/productDetail/1650/2306"
         },
         "toban": {
@@ -18688,7 +18688,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7401"
         },
         "morimori": {
-          "price": 332000,
+          "price": 332100,
           "url": "https://www.morimori-kaitori.jp/category/0301070/product/344320"
         },
         "keitaigod": {
@@ -18792,7 +18792,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 331900,
+          "price": 332000,
           "url": "https://www.1-chome.com/productDetail/1650/2306"
         },
         "toban": {
@@ -18804,7 +18804,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7402"
         },
         "morimori": {
-          "price": 332000,
+          "price": 332100,
           "url": "https://www.morimori-kaitori.jp/category/0301070/product/344316"
         },
         "keitaigod": {
@@ -18908,7 +18908,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
-          "price": 330900,
+          "price": 331000,
           "url": "https://www.1-chome.com/productDetail/1650/2306"
         },
         "toban": {
@@ -18920,7 +18920,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7399"
         },
         "morimori": {
-          "price": 331000,
+          "price": 331100,
           "url": "https://www.morimori-kaitori.jp/category/0301070/product/344324"
         },
         "keitaigod": {
@@ -19505,7 +19505,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27090"
         },
         "ichome": {
-          "price": 353800,
+          "price": 353900,
           "url": "https://www.1-chome.com/productDetail/1656/2324"
         },
         "toban": {
@@ -19517,7 +19517,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7426"
         },
         "morimori": {
-          "price": 353900,
+          "price": 354000,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344326"
         },
         "keitaigod": {
@@ -19615,7 +19615,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27089"
         },
         "ichome": {
-          "price": 353800,
+          "price": 353900,
           "url": "https://www.1-chome.com/productDetail/1656/2324"
         },
         "toban": {
@@ -19627,7 +19627,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7427"
         },
         "morimori": {
-          "price": 353900,
+          "price": 354000,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344330"
         },
         "keitaigod": {
@@ -19729,7 +19729,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27092"
         },
         "ichome": {
-          "price": 389300,
+          "price": 389400,
           "url": "https://www.1-chome.com/productDetail/1657/2327"
         },
         "toban": {
@@ -19741,7 +19741,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7428"
         },
         "morimori": {
-          "price": 389400,
+          "price": 389500,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344327"
         },
         "keitaigod": {
@@ -19831,7 +19831,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27091"
         },
         "ichome": {
-          "price": 391300,
+          "price": 391400,
           "url": "https://www.1-chome.com/productDetail/1657/2327"
         },
         "toban": {
@@ -19843,7 +19843,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7429"
         },
         "morimori": {
-          "price": 391400,
+          "price": 391500,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344331"
         },
         "keitaigod": {
@@ -19941,7 +19941,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27094"
         },
         "ichome": {
-          "price": 461000,
+          "price": 461300,
           "url": "https://www.1-chome.com/productDetail/1658/2330"
         },
         "toban": {
@@ -19953,7 +19953,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7430"
         },
         "morimori": {
-          "price": 461300,
+          "price": 461400,
           "url": "https://www.morimori-kaitori.jp/category/0301071/product/344328"
         },
         "keitaigod": {
@@ -20051,7 +20051,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27093"
         },
         "ichome": {
-          "price": 461000,
+          "price": 461300,
           "url": "https://www.1-chome.com/productDetail/1658/2330"
         },
         "toban": {
@@ -20247,6 +20247,10 @@
         "base": {
           "price": 548000,
           "url": "https://kaitori-base.com/?p=9907"
+        },
+        "mobilemix": {
+          "price": 542000,
+          "url": "https://mobile-mix.jp/?category=7"
         }
       }
     },
@@ -20349,6 +20353,10 @@
         "base": {
           "price": 548000,
           "url": "https://kaitori-base.com/?p=9907"
+        },
+        "mobilemix": {
+          "price": 542000,
+          "url": "https://mobile-mix.jp/?category=7"
         }
       }
     },
@@ -20559,11 +20567,6 @@
         "mobax": {
           "price": 177000,
           "url": "https://mobax-ohsu.com/p-561/"
-        },
-        "somurie": {
-          "price": 186500,
-          "url": "https://somurie-kaitori.com/products?category=1&subcategory=3",
-          "note": "計3台以上から買取"
         },
         "linxas": {
           "price": 166500,
@@ -97087,7 +97090,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7873"
         },
         "morimori": {
-          "price": 92000,
+          "price": 92100,
           "url": "https://www.morimori-kaitori.jp/category/0304003/product/351090"
         },
         "guest": {
@@ -112227,7 +112230,7 @@
       },
       "prices": {
         "toban": {
-          "price": 4410000,
+          "price": 4310000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%94%e3%82%ab%e3%83%81%e3%83%a5%e3%82%a620th%e3%82%a2%e3%83%8b%e3%83%90%e3%83%bc%e3%82%b5%e3%83%aa%e3%83%bc-279-xy-p/",
           "mode": "郵送"
         },
@@ -114931,10 +114934,6 @@
           "price": 312000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 412000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 345000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/020-019-SGG-G/"
@@ -116440,7 +116439,7 @@
       },
       "prices": {
         "toban": {
-          "price": 140000,
+          "price": 130000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e6%bc%ab%e6%89%8d%e3%81%94%e3%81%a3%e3%81%93%e3%83%94%e3%82%ab%e3%83%81%e3%83%a5%e3%82%a6-407-sm-p/",
           "mode": "郵送"
         },
@@ -119006,7 +119005,7 @@
       },
       "prices": {
         "toban": {
-          "price": 70000,
+          "price": 69000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%94%e3%82%ab%e3%83%81%e3%83%a5%e3%82%a6exsr%e4%bb%95%e6%a7%98-001-030/",
           "mode": "郵送"
         },
@@ -121951,7 +121950,7 @@
       },
       "prices": {
         "toban": {
-          "price": 38000,
+          "price": 37000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%a9%e3%83%86%e3%82%a3%e3%82%a2%e3%82%b9ex-087-064/",
           "mode": "郵送"
         },
@@ -123406,6 +123405,10 @@
         "shinsoku": {
           "price": 47300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 65000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 65000,
@@ -127547,6 +127550,10 @@
           "price": 10100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 11000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 11500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -128539,10 +128546,6 @@
           "price": 13900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 21500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 16000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/209-187-SV8A-B/"
@@ -129392,10 +129395,6 @@
         "torecabank": {
           "price": 14500,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 17000,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -130790,6 +130789,10 @@
         "source": "買取ホムラ"
       },
       "prices": {
+        "torecabank": {
+          "price": 11000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 11500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -134490,10 +134493,6 @@
         "torecabank": {
           "price": 7000,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 10000,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -158847,7 +158846,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/23757"
         },
         "kaikyo": {
-          "price": 6600,
+          "price": 6700,
           "url": "https://www.mobile-ichiban.com/Prod/2/01/12"
         },
         "ichome": {
@@ -163752,7 +163751,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5828"
         },
         "morimori": {
-          "price": 8800,
+          "price": 8600,
           "url": "https://www.morimori-kaitori.jp/category/0104003/product/294699"
         },
         "panda": {
