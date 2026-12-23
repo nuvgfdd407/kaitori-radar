@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:00:28+09:00",
+  "updated_at": "2026-12-23T19:14:31+09:00",
   "shops": [
     {
       "id": "homura",
@@ -239,7 +239,8 @@
       "name": "買取マッチョ",
       "short": "マッチョ",
       "url": "https://kaitori.alc-japan.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-23T19:14:31+09:00"
     },
     {
       "id": "hokusai",
@@ -2286,7 +2287,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt0w00te01r48mx5rpi0"
         },
         "guild": {
-          "price": 28300,
+          "price": 28200,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370542929"
         },
         "mobax": {
@@ -2474,7 +2475,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt1900tg01r43vosabvg"
         },
         "guild": {
-          "price": 27800,
+          "price": 27700,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370542943"
         },
         "mobax": {
@@ -2568,7 +2569,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt1l00ti01r4wr9edsak"
         },
         "guild": {
-          "price": 28300,
+          "price": 28200,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370545302"
         },
         "mobax": {
@@ -142130,10 +142131,6 @@
           "price": 22000,
           "url": "https://kaitori.toreca-lounge.com/product/1gHroGgXJ92j3xYfvv7aM0"
         },
-        "torecabank": {
-          "price": 21000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 28000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -162013,7 +162010,7 @@
           "url": "https://kaitori-rudeya.com/product/item/342"
         },
         "morimori": {
-          "price": 2950,
+          "price": 2850,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/682"
         },
         "kaden": {
@@ -163416,7 +163413,7 @@
       },
       "prices": {
         "rudeya": {
-          "price": 2200,
+          "price": 3000,
           "url": "https://kaitori-rudeya.com/product/item/6542"
         },
         "morimori": {
@@ -163468,7 +163465,7 @@
       },
       "prices": {
         "rudeya": {
-          "price": 2000,
+          "price": 3900,
           "url": "https://kaitori-rudeya.com/product/item/6726"
         },
         "morimori": {
