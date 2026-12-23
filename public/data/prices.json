@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:14:27+09:00",
+  "updated_at": "2026-12-23T11:29:34+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-23T11:29:34+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-23T11:29:34+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-23T11:29:34+09:00"
     },
     {
       "id": "guild",
@@ -1111,7 +1114,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5942"
         },
         "morimori": {
-          "price": 7150,
+          "price": 7100,
           "url": "https://www.morimori-kaitori.jp/category/0104003/product/295084"
         },
         "panda": {
@@ -1816,7 +1819,7 @@
           "url": "https://www.jcka-mobile.co.jp/kaitori_price/%e3%82%b2%e3%83%bc%e3%83%a0%e6%a9%9f-nintendo/"
         },
         "base": {
-          "price": 43100,
+          "price": 43000,
           "url": "https://kaitori-base.com/?p=67"
         }
       }
@@ -2532,7 +2535,7 @@
           "url": "https://www.guestmobile.jp/%e3%83%94%e3%83%83%e3%82%af%e3%82%a2%e3%83%83%e3%83%97%e8%b2%b7%e5%8f%96%e6%a9%9f%e7%a8%ae/"
         },
         "panda": {
-          "price": 29300,
+          "price": 28600,
           "url": "https://panda-kaitori.co.jp/?cpro=game&nowpage=10"
         },
         "rakuen": {
@@ -4949,7 +4952,7 @@
           "url": "https://kaitoritojo.jp/products/cmwn60do2000d01mlji324lv2"
         },
         "guild": {
-          "price": 56200,
+          "price": 55900,
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872418249"
         },
         "mobax": {
@@ -5033,7 +5036,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4549576161617"
         },
         "base": {
-          "price": 136800,
+          "price": 137000,
           "url": "https://kaitori-base.com/?p=67"
         }
       }
@@ -5077,6 +5080,10 @@
         "tojo": {
           "price": 136000,
           "url": "https://kaitoritojo.jp/products/cmrmzax7n00i401m8vdvhx2d1"
+        },
+        "guild": {
+          "price": 135800,
+          "url": "https://kaitoriguild.co.jp/catalog?q=4549576275383"
         },
         "mobax": {
           "price": 132500,
@@ -5157,7 +5164,7 @@
           "url": "https://mobax-ohsu.com/p-3307/"
         },
         "base": {
-          "price": 127600,
+          "price": 127800,
           "url": "https://kaitori-base.com/?p=67"
         }
       }
@@ -14451,7 +14458,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4948872417525"
         },
         "somurie": {
-          "price": 17000,
+          "price": 17100,
           "url": "https://somurie-kaitori.com/products?category=7&subcategory=52"
         }
       }
@@ -15672,7 +15679,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-256gb/"
         },
         "rudeya": {
-          "price": 208000,
+          "price": 209000,
           "url": "https://kaitori-rudeya.com/product/item/7411"
         },
         "morimori": {
@@ -15730,7 +15737,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 209000,
+          "price": 209500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -15741,6 +15748,10 @@
           "price": 195000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
+        },
+        "base": {
+          "price": 212000,
+          "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
           "price": 193000,
@@ -15842,7 +15853,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 209000,
+          "price": 209500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -15853,6 +15864,10 @@
           "price": 195000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
+        },
+        "base": {
+          "price": 212000,
+          "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
           "price": 193000,
@@ -15954,7 +15969,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 209000,
+          "price": 209500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -15965,6 +15980,10 @@
           "price": 195000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
+        },
+        "base": {
+          "price": 212000,
+          "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
           "price": 193000,
@@ -16008,7 +16027,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-256gb/"
         },
         "rudeya": {
-          "price": 208000,
+          "price": 209000,
           "url": "https://kaitori-rudeya.com/product/item/7408"
         },
         "morimori": {
@@ -16066,7 +16085,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 209000,
+          "price": 209500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -16077,6 +16096,10 @@
           "price": 195000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
+        },
+        "base": {
+          "price": 212000,
+          "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
           "price": 193000,
@@ -16172,6 +16195,10 @@
         "mobax": {
           "price": 239000,
           "url": "https://mobax-ohsu.com/p-561/"
+        },
+        "somurie": {
+          "price": 243000,
+          "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
           "price": 205500,
@@ -16525,7 +16552,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 242500,
+          "price": 243000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -16543,7 +16570,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 241000,
+          "price": 242000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -16642,7 +16669,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 304000,
+          "price": 304500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -16763,7 +16790,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 299000,
+          "price": 299500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -16884,7 +16911,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 298000,
+          "price": 298500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -17005,7 +17032,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 299000,
+          "price": 299500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -17130,7 +17157,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 375500,
+          "price": 376000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -17247,7 +17274,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 376000,
+          "price": 376500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -17364,7 +17391,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 365500,
+          "price": 366000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -17481,7 +17508,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 365500,
+          "price": 366000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -17528,7 +17555,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27097"
         },
         "kaikyo": {
-          "price": 230500,
+          "price": 231000,
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
@@ -17597,10 +17624,6 @@
           "price": 227500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
-        "somurie": {
-          "price": 231000,
-          "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
-        },
         "linxas": {
           "price": 200500,
           "url": "https://linx-as.co.jp/services/brand/iphone"
@@ -17611,7 +17634,7 @@
           "note": "Apple Store版の価格"
         },
         "base": {
-          "price": 233000,
+          "price": 234000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -17644,7 +17667,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27100"
         },
         "kaikyo": {
-          "price": 223500,
+          "price": 224000,
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
@@ -17723,7 +17746,7 @@
           "note": "Apple Store版の価格"
         },
         "base": {
-          "price": 226000,
+          "price": 226500,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -17756,7 +17779,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27098"
         },
         "kaikyo": {
-          "price": 223500,
+          "price": 224000,
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
@@ -17825,10 +17848,6 @@
           "price": 220500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
-        "somurie": {
-          "price": 224000,
-          "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
-        },
         "linxas": {
           "price": 200500,
           "url": "https://linx-as.co.jp/services/brand/iphone"
@@ -17839,7 +17858,7 @@
           "note": "Apple Store版の価格"
         },
         "base": {
-          "price": 226000,
+          "price": 226500,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -17872,7 +17891,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27099"
         },
         "kaikyo": {
-          "price": 222500,
+          "price": 223000,
           "url": "https://www.mobile-ichiban.com/Prod/1/01/40"
         },
         "ichome": {
@@ -17951,7 +17970,7 @@
           "note": "Apple Store版の価格"
         },
         "base": {
-          "price": 225000,
+          "price": 225500,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -17996,7 +18015,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-18-pro-max-512gb/"
         },
         "rudeya": {
-          "price": 260500,
+          "price": 261000,
           "url": "https://kaitori-rudeya.com/product/item/7398"
         },
         "morimori": {
@@ -18050,7 +18069,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 261000,
+          "price": 261500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -18158,7 +18177,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 263000,
+          "price": 263500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -18266,7 +18285,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 263000,
+          "price": 263500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -18374,7 +18393,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 263000,
+          "price": 263500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -18490,7 +18509,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 329500,
+          "price": 330000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -18606,7 +18625,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 333000,
+          "price": 333500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -18722,7 +18741,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 333000,
+          "price": 333500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -18837,6 +18856,10 @@
           "price": 327000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
+        "somurie": {
+          "price": 330800,
+          "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
+        },
         "linxas": {
           "price": 260500,
           "url": "https://linx-as.co.jp/services/brand/iphone"
@@ -18946,7 +18969,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 400500,
+          "price": 401000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -19067,7 +19090,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 390500,
+          "price": 391000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -19188,7 +19211,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 390500,
+          "price": 391000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -19309,7 +19332,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 390500,
+          "price": 391000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=58"
         },
         "linxas": {
@@ -19369,7 +19392,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-256gb/"
         },
         "rudeya": {
-          "price": 351000,
+          "price": 352000,
           "url": "https://kaitori-rudeya.com/product/item/7426"
         },
         "morimori": {
@@ -19427,7 +19450,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 352000,
+          "price": 352500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=59"
         },
         "linxas": {
@@ -19445,7 +19468,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 356000,
+          "price": 358000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
@@ -19479,7 +19502,7 @@
           "url": "https://tobansyoji.co.jp/product/iphone-duo-256gb/"
         },
         "rudeya": {
-          "price": 351000,
+          "price": 352000,
           "url": "https://kaitori-rudeya.com/product/item/7427"
         },
         "morimori": {
@@ -19537,7 +19560,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 352000,
+          "price": 352500,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=59"
         },
         "linxas": {
@@ -19555,7 +19578,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 356000,
+          "price": 358000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
@@ -19647,7 +19670,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 387500,
+          "price": 388000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=59"
         },
         "linxas": {
@@ -19753,7 +19776,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 389500,
+          "price": 390000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=59"
         },
         "linxas": {
@@ -19863,7 +19886,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 459500,
+          "price": 460000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=59"
         },
         "linxas": {
@@ -19881,7 +19904,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 465000,
+          "price": 466000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
@@ -19973,7 +19996,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 460000,
+          "price": 461000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=59"
         },
         "linxas": {
@@ -19991,7 +20014,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 465000,
+          "price": 466000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "mobilemix": {
@@ -20021,7 +20044,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27096"
         },
         "ichome": {
-          "price": 540000,
+          "price": 542000,
           "url": "https://www.1-chome.com/productDetail/1659/2333"
         },
         "toban": {
@@ -20083,7 +20106,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 543500,
+          "price": 544000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=59"
         },
         "linxas": {
@@ -20123,7 +20146,7 @@
           "url": "https://www.kaitorishouten-co.jp/products/detail/27095"
         },
         "ichome": {
-          "price": 540000,
+          "price": 542000,
           "url": "https://www.1-chome.com/productDetail/1659/2333"
         },
         "toban": {
@@ -20185,7 +20208,7 @@
           "url": "https://mobax-ohsu.com/p-561/"
         },
         "somurie": {
-          "price": 543500,
+          "price": 544000,
           "url": "https://somurie-kaitori.com/products?category=1&subcategory=59"
         },
         "linxas": {
@@ -20307,7 +20330,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 180000,
+          "price": 179000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -20428,7 +20451,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 189000,
+          "price": 188000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -20549,7 +20572,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 186000,
+          "price": 185000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -20665,7 +20688,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 201000,
+          "price": 200500,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -20766,6 +20789,11 @@
           "price": 195000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
+        "somurie": {
+          "price": 209500,
+          "url": "https://somurie-kaitori.com/products?category=1&subcategory=3",
+          "note": "計3台以上から買取"
+        },
         "linxas": {
           "price": 185500,
           "url": "https://linx-as.co.jp/services/brand/iphone"
@@ -20781,7 +20809,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 201000,
+          "price": 200500,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -20882,6 +20910,11 @@
           "price": 201500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
+        "somurie": {
+          "price": 216500,
+          "url": "https://somurie-kaitori.com/products?category=1&subcategory=3",
+          "note": "計3台以上から買取"
+        },
         "linxas": {
           "price": 185500,
           "url": "https://linx-as.co.jp/services/brand/iphone"
@@ -20897,7 +20930,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 208000,
+          "price": 207000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -21009,7 +21042,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 206000,
+          "price": 205000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -21117,7 +21150,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 209000,
+          "price": 208000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -21225,7 +21258,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 211000,
+          "price": 210000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -21337,7 +21370,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 186000,
+          "price": 185500,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -21438,6 +21471,11 @@
           "price": 184500,
           "url": "https://mobax-ohsu.com/p-561/"
         },
+        "somurie": {
+          "price": 188000,
+          "url": "https://somurie-kaitori.com/products?category=1&subcategory=3",
+          "note": "計3台以上から買取"
+        },
         "linxas": {
           "price": 170500,
           "url": "https://linx-as.co.jp/services/brand/iphone"
@@ -21453,7 +21491,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 190000,
+          "price": 190500,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -21554,6 +21592,11 @@
           "price": 194000,
           "url": "https://mobax-ohsu.com/p-561/"
         },
+        "somurie": {
+          "price": 197500,
+          "url": "https://somurie-kaitori.com/products?category=1&subcategory=3",
+          "note": "計3台以上から買取"
+        },
         "linxas": {
           "price": 170500,
           "url": "https://linx-as.co.jp/services/brand/iphone"
@@ -21569,7 +21612,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 200000,
+          "price": 199000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -21685,7 +21728,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 214000,
+          "price": 213000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -21917,7 +21960,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 223000,
+          "price": 222000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -22253,7 +22296,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 243000,
+          "price": 242000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -22473,7 +22516,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 268000,
+          "price": 267000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -22581,7 +22624,7 @@
           "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
-          "price": 273000,
+          "price": 272000,
           "url": "https://kaitori-base.com/?p=9907"
         },
         "onmyplan": {
@@ -56425,7 +56468,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-522420"
         },
         "kaden": {
-          "price": 101200,
+          "price": 101700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3YYALQGPC"
         },
         "mobilemix": {
@@ -56499,7 +56542,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-530717"
         },
         "kaden": {
-          "price": 101200,
+          "price": 101500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JVWTETWP"
         },
         "mobilemix": {
@@ -56573,7 +56616,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-525051"
         },
         "kaden": {
-          "price": 101200,
+          "price": 101700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z35TIYMAYQ"
         },
         "mobilemix": {
@@ -56647,7 +56690,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-527896"
         },
         "kaden": {
-          "price": 101200,
+          "price": 101700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IXJIXLAR"
         },
         "mobilemix": {
@@ -57265,7 +57308,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-017496"
         },
         "kaden": {
-          "price": 210200,
+          "price": 210000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z33Z5W2OCZ"
         }
       }
@@ -57377,7 +57420,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-019792"
         },
         "kaden": {
-          "price": 210000,
+          "price": 210200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3D1EFIRIV"
         }
       }
@@ -70585,7 +70628,7 @@
           "url": "https://mobax-ohsu.com/p-662/"
         },
         "somurie": {
-          "price": 66500,
+          "price": 67000,
           "url": "https://somurie-kaitori.com/products?category=6&subcategory=25"
         }
       }
@@ -70659,7 +70702,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995687156"
         },
         "somurie": {
-          "price": 66500,
+          "price": 67000,
           "url": "https://somurie-kaitori.com/products?category=6&subcategory=25"
         }
       }
@@ -70733,7 +70776,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995687163"
         },
         "somurie": {
-          "price": 66500,
+          "price": 67000,
           "url": "https://somurie-kaitori.com/products?category=6&subcategory=25"
         }
       }
@@ -70807,7 +70850,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995687170"
         },
         "somurie": {
-          "price": 66500,
+          "price": 67000,
           "url": "https://somurie-kaitori.com/products?category=6&subcategory=25"
         }
       }
@@ -70881,7 +70924,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995687187"
         },
         "somurie": {
-          "price": 66500,
+          "price": 67000,
           "url": "https://somurie-kaitori.com/products?category=6&subcategory=25"
         }
       }
@@ -102263,7 +102306,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 6800,
+          "price": 6600,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329462127"
         },
         "base": {
@@ -102504,7 +102547,7 @@
           "note": "LINE予約と購入履歴・レシートの提示が必要"
         },
         "guild": {
-          "price": 10600,
+          "price": 10500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329431932"
         },
         "base": {
@@ -102647,7 +102690,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6324"
         },
         "morimori": {
-          "price": 7600,
+          "price": 7000,
           "url": "https://www.morimori-kaitori.jp/category/2401010/product/299488"
         },
         "keitaigod": {
@@ -102732,7 +102775,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6323"
         },
         "morimori": {
-          "price": 6800,
+          "price": 6000,
           "url": "https://www.morimori-kaitori.jp/category/2401010/product/299487"
         },
         "keitaigod": {
@@ -113455,10 +113498,6 @@
           "price": 423000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 465000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 440000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/098-094-SM11-B/"
@@ -113555,10 +113594,6 @@
         "torecabank": {
           "price": 460000,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 460000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 400000,
@@ -113776,6 +113811,10 @@
         "torecabank": {
           "price": 320000,
           "url": "https://store.torecabank.com/mail_buy_list"
+        },
+        "torecabank_store": {
+          "price": 320000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 280000,
@@ -114026,6 +114065,10 @@
         "shinsoku": {
           "price": 276000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 317000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 300000,
@@ -115384,6 +115427,10 @@
         "shinsoku": {
           "price": 195000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 200000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 190000,
@@ -117271,6 +117318,10 @@
           "price": 93700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 108000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 98000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/085-069-S6A-B/"
@@ -118163,6 +118214,10 @@
         "shinsoku": {
           "price": 59900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 73000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 65000,
@@ -123222,6 +123277,10 @@
           "price": 14500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 19000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 22000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/100-078-SV1V-B/"
@@ -126761,6 +126820,10 @@
           "price": 10200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 15000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 11000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/246-172-S12A-B/"
@@ -126809,6 +126872,10 @@
         "shinsoku": {
           "price": 10600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 14000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 12000,
@@ -128296,10 +128363,6 @@
           "price": 5600,
           "url": "https://kaitori.toreca-lounge.com/product/6cAjfJr0bvHZK14fmKW44M"
         },
-        "torecabank": {
-          "price": 7500,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 8500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -128598,10 +128661,6 @@
         "lounge": {
           "price": 4700,
           "url": "https://kaitori.toreca-lounge.com/product/3gagko7h4uwqEwjFhq9Cpq"
-        },
-        "torecabank_store": {
-          "price": 5500,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -132314,10 +132373,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 12000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 12000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -133327,6 +133382,10 @@
         "lounge": {
           "price": 7000,
           "url": "https://kaitori.toreca-lounge.com/product/3WApkcljIHoqJk2po1O2kR"
+        },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 15000,
@@ -139271,12 +139330,7 @@
         "origin": "https://img.torecabank.dev/uploads/product_master/1784631098_cf10828d0bb4a53cf3b4.jpg",
         "source": "トレカバンク"
       },
-      "prices": {
-        "torecabank_store": {
-          "price": 160000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-f60fa745f0",
@@ -140206,6 +140260,10 @@
         "lounge": {
           "price": 7500,
           "url": "https://kaitori.toreca-lounge.com/product/2V19oOq02ItiRyPePe8Q2p"
+        },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 15000,
@@ -143579,10 +143637,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 12000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 12500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -153881,7 +153935,7 @@
           "url": "https://pocketmall.jp/huaz4/"
         },
         "kaden": {
-          "price": 7000,
+          "price": 6800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3M8W3TFPX"
         },
         "mirai": {
@@ -159190,7 +159244,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=5438"
         },
         "panda": {
-          "price": 13100,
+          "price": 13000,
           "url": "https://panda-kaitori.co.jp/?cpro=game"
         },
         "rakuen": {
@@ -161227,7 +161281,7 @@
           "url": "https://www.keitairakuen.com/product/new-product-24/"
         },
         "kaden": {
-          "price": 68000,
+          "price": 67000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NC9AZNA9"
         },
         "guild": {
