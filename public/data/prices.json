@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:44:27+09:00",
+  "updated_at": "2026-12-24T19:59:49+09:00",
   "shops": [
     {
       "id": "homura",
@@ -132,7 +132,8 @@
       "name": "家電市場",
       "short": "家電市場",
       "url": "https://www.kaden-ichiba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-24T19:59:49+09:00"
     },
     {
       "id": "mirai",
@@ -114120,10 +114121,6 @@
           "price": 326000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 377000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 370000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/116-080-M2-B/"
@@ -116578,10 +116575,6 @@
           "price": 121000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 137000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 120000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/174-086-SV11B-B/"
@@ -117030,6 +117023,10 @@
         "shinsoku": {
           "price": 94900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 108000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 96000,
@@ -120835,10 +120832,6 @@
         "shinsoku": {
           "price": 39100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 45000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 40000,
@@ -125227,10 +125220,6 @@
           "price": 18600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 22500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 18000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/205-187-SV8A-B/"
@@ -125879,10 +125868,6 @@
           "price": 17600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 22500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 18500,
           "url": "https://torecaclub.com/pokemon/cards/psa10/215-172-S12A-B/"
@@ -125992,10 +125977,6 @@
         "shinsoku": {
           "price": 15700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 21500,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 16000,
@@ -126500,10 +126481,6 @@
         "shinsoku": {
           "price": 9500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 13500,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 11000,
@@ -131461,10 +131438,6 @@
         "shinsoku": {
           "price": 5100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 7300,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 5500,
@@ -154985,7 +154958,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv6gruq008c01r43cvnhhzq"
         },
         "guild": {
-          "price": 7700,
+          "price": 7750,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370553260"
         },
         "mobax": {
@@ -156294,7 +156267,7 @@
           "url": "https://kaitoritojo.jp/products/cmrbni0yv07ia01mfy8n0rpga"
         },
         "guild": {
-          "price": 6600,
+          "price": 6650,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370553383"
         },
         "mobax": {
