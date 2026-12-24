@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:29:38+09:00",
+  "updated_at": "2026-12-24T13:44:27+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-24T13:29:38+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2026-12-24T13:29:38+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -155,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-24T13:29:38+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -356,7 +353,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/11"
         },
         "ichome": {
-          "price": 54400,
+          "price": 54500,
           "url": "https://www.1-chome.com/wineDetail/7048/7078"
         },
         "toban": {
@@ -15817,6 +15814,11 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
+        "jcka": {
+          "price": 210000,
+          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
+          "note": "Apple Storeで購入した証明が必要"
+        },
         "base": {
           "price": 212500,
           "url": "https://kaitori-base.com/?p=9907"
@@ -15932,6 +15934,11 @@
           "price": 195000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
+        },
+        "jcka": {
+          "price": 210000,
+          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
+          "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
           "price": 212500,
@@ -16049,6 +16056,11 @@
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
         },
+        "jcka": {
+          "price": 210000,
+          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
+          "note": "Apple Storeで購入した証明が必要"
+        },
         "base": {
           "price": 212500,
           "url": "https://kaitori-base.com/?p=9907"
@@ -16164,6 +16176,11 @@
           "price": 195000,
           "url": "https://www.kaitoristar.com/mobile?cate=1",
           "note": "Apple Store版の価格"
+        },
+        "jcka": {
+          "price": 210000,
+          "url": "https://www.jcka-mobile.co.jp/kaitori_price/iphone18pro-256gb/",
+          "note": "Apple Storeで購入した証明が必要"
         },
         "base": {
           "price": 212500,
@@ -17627,7 +17644,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7394"
         },
         "morimori": {
-          "price": 231000,
+          "price": 231500,
           "url": "https://www.morimori-kaitori.jp/category/0301070/product/344310"
         },
         "keitaigod": {
@@ -18540,7 +18557,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone"
         },
         "rakuen": {
-          "price": 330000,
+          "price": 331000,
           "url": "https://www.keitairakuen.com/product/iphone-18-promax-1tb/"
         },
         "quick": {
@@ -18888,7 +18905,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=iphone"
         },
         "rakuen": {
-          "price": 331000,
+          "price": 331500,
           "url": "https://www.keitairakuen.com/product/iphone-18-promax-1tb/"
         },
         "quick": {
@@ -102414,7 +102431,7 @@
           "url": "https://kaitoriguild.co.jp/catalog?q=4521329463872"
         },
         "masai": {
-          "price": 39000,
+          "price": 40000,
           "url": "https://www.masai-tcg.com/products/30th-celebration-futuristic-box"
         },
         "mafia": {
@@ -105294,6 +105311,10 @@
           "price": 9000,
           "url": "https://kaitori-homura.com/products/3432"
         },
+        "toban": {
+          "price": 8700,
+          "url": "https://tobansyoji.co.jp/product/%e3%80%90s11a%e3%80%91%e7%99%bd%e7%86%b1%e3%81%ae%e3%82%a2%e3%83%ab%e3%82%ab%e3%83%8a/"
+        },
         "morimori": {
           "price": 8300,
           "url": "https://www.morimori-kaitori.jp/category/2401002/product/176430"
@@ -105924,6 +105945,10 @@
         "homura": {
           "price": 117000,
           "url": "https://kaitori-homura.com/products/3421"
+        },
+        "toban": {
+          "price": 105000,
+          "url": "https://tobansyoji.co.jp/product/%e3%80%90s6a%e3%80%91%e3%82%a4%e3%83%bc%e3%83%96%e3%82%a4%e3%83%92%e3%83%bc%e3%83%ad%e3%83%bc%e3%82%ba/"
         },
         "keitaigod": {
           "price": 20000,
@@ -107797,10 +107822,6 @@
         "toban": {
           "price": 5600,
           "url": "https://tobansyoji.co.jp/product/%e9%83%b5%e9%80%81%e5%b0%82%e7%94%a8%e3%80%90m7%e3%80%91%e3%80%80%e3%83%8f%e3%83%89%e3%82%a6%e3%82%b7%e3%83%bc%e3%82%ab%e3%83%bc/"
-        },
-        "somurie": {
-          "price": 6000,
-          "url": "https://somurie-kaitori.com/products?category=2&subcategory=7"
         },
         "base": {
           "price": 5800,
@@ -115301,7 +115322,7 @@
       },
       "prices": {
         "toban": {
-          "price": 200000,
+          "price": 205000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%82%b7%e3%82%a7%e3%82%a4%e3%83%9fex-212-xy-p/",
           "mode": "郵送"
         },
@@ -118283,7 +118304,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/5IWO4S4scYCzjeqNPeQJIO"
         },
         "shinsoku": {
-          "price": 72000,
+          "price": 78600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -119175,7 +119196,7 @@
       },
       "prices": {
         "toban": {
-          "price": 44000,
+          "price": 45000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%82%b7%e3%82%a7%e3%82%a4%e3%83%9f-004-036/",
           "mode": "郵送"
         },
@@ -119447,10 +119468,6 @@
         "shinsoku": {
           "price": 63100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 71500,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 68000,
@@ -120664,7 +120681,7 @@
       },
       "prices": {
         "toban": {
-          "price": 39000,
+          "price": 38000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%82%bc%e3%82%af%e3%83%ad%e3%83%a0ex-169-086/",
           "mode": "郵送"
         },
@@ -123522,7 +123539,7 @@
       },
       "prices": {
         "toban": {
-          "price": 15000,
+          "price": 14000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%9f%e3%83%a5%e3%82%a6-183-172/",
           "mode": "郵送"
         },
@@ -124328,10 +124345,6 @@
         "torecabank": {
           "price": 12000,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 13000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 10000,
@@ -125592,10 +125605,6 @@
         "shinsoku": {
           "price": 13800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 16000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 17000,
@@ -129885,7 +129894,7 @@
       },
       "prices": {
         "toban": {
-          "price": 57000,
+          "price": 66000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%80%e3%83%bc%e3%82%af%e3%83%a9%e3%82%a4-024-036/",
           "mode": "郵送"
         },
@@ -131442,7 +131451,7 @@
       },
       "prices": {
         "toban": {
-          "price": 77000,
+          "price": 76000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%82%bb%e3%83%ac%e3%83%93%e3%82%a3-002-036/",
           "mode": "郵送"
         },
@@ -135479,7 +135488,7 @@
       },
       "prices": {
         "toban": {
-          "price": 31000,
+          "price": 30000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%83%9e%e3%83%8a%e3%83%95%e3%82%a3-012-036/",
           "mode": "郵送"
         },
@@ -137843,7 +137852,7 @@
       },
       "prices": {
         "toban": {
-          "price": 84000,
+          "price": 89000,
           "url": "https://tobansyoji.co.jp/product/psa10-%e3%82%a2%e3%83%bc%e3%83%9e%e3%83%bc%e3%83%89%e3%83%9f%e3%83%a5%e3%82%a6%e3%83%84%e3%83%bc-365-sm-p/",
           "mode": "郵送"
         },
@@ -154772,7 +154781,7 @@
           "url": "https://www.1-chome.com/wineDetail/1009/1009"
         },
         "toban": {
-          "price": 4800,
+          "price": 4900,
           "url": "https://tobansyoji.co.jp/product/%e3%83%ab%e3%82%a4%e3%83%bc%e3%82%b8%e3%83%9e%e3%83%b3%e3%82%b7%e3%83%a7%e3%83%b33/"
         },
         "rudeya": {
@@ -155038,7 +155047,7 @@
           "url": "https://www.1-chome.com/wineDetail/9671/9704"
         },
         "toban": {
-          "price": 4400,
+          "price": 4000,
           "url": "https://tobansyoji.co.jp/product/%e3%83%aa%e3%82%ba%e3%83%a0%e5%a4%a9%e5%9b%bd-%e3%83%9f%e3%83%a9%e3%82%af%e3%83%ab%e3%82%b9%e3%82%bf%e3%83%bc%e3%82%ba/"
         },
         "rudeya": {
@@ -155503,7 +155512,7 @@
           "url": "https://www.1-chome.com/wineDetail/6839/6869"
         },
         "toban": {
-          "price": 4800,
+          "price": 4500,
           "url": "https://tobansyoji.co.jp/product/%e3%82%bc%e3%83%8e%e3%83%96%e3%83%ac%e3%82%a4%e3%83%89%e3%82%af%e3%83%ad%e3%82%b9-%e3%83%87%e3%82%a3%e3%83%95%e3%82%a3%e3%83%8b%e3%83%86%e3%82%a3%e3%83%96%e3%82%a8%e3%83%87%e3%82%a3%e3%82%b7%e3%83%a7/"
         },
         "rudeya": {
@@ -156559,7 +156568,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6499"
         },
         "morimori": {
-          "price": 5250,
+          "price": 5300,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/316522"
         },
         "dragon": {
