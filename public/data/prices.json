@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:59:42+09:00",
+  "updated_at": "2026-12-24T16:14:32+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-24T15:59:42+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2026-12-24T15:59:42+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -155,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-24T15:59:42+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -1776,7 +1773,7 @@
           "url": "https://www.guestmobile.jp/%e3%83%94%e3%83%83%e3%82%af%e3%82%a2%e3%83%83%e3%83%97%e8%b2%b7%e5%8f%96%e6%a9%9f%e7%a8%ae/"
         },
         "panda": {
-          "price": 42300,
+          "price": 42200,
           "url": "https://panda-kaitori.co.jp/?cpro=game&nowpage=10"
         },
         "sakumoba": {
@@ -8133,7 +8130,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/09"
         },
         "ichome": {
-          "price": 10400,
+          "price": 10300,
           "url": "https://www.1-chome.com/wineDetail/8685/8717"
         },
         "toban": {
@@ -56017,7 +56014,7 @@
           "url": "https://www.1-chome.com/wineDetail/9740/9773"
         },
         "rudeya": {
-          "price": 271400,
+          "price": 355600,
           "url": "https://kaitori-rudeya.com/product/item/6751"
         },
         "morimori": {
@@ -56063,7 +56060,7 @@
           "url": "https://www.1-chome.com/wineDetail/9739/9772"
         },
         "rudeya": {
-          "price": 271300,
+          "price": 270400,
           "url": "https://kaitori-rudeya.com/product/item/6752"
         },
         "morimori": {
@@ -56201,7 +56198,7 @@
           "url": "https://www.1-chome.com/wineDetail/9744/9777"
         },
         "rudeya": {
-          "price": 416500,
+          "price": 485000,
           "url": "https://kaitori-rudeya.com/product/item/6750"
         },
         "morimori": {
@@ -102443,10 +102440,6 @@
         "code": "otakara-machida_0320260904101"
       },
       "prices": {
-        "homura": {
-          "price": 17300,
-          "url": "https://kaitori-homura.com/products/7237"
-        },
         "shouten": {
           "price": 14000,
           "url": "https://www.kaitorishouten-co.jp/products/detail/27142"
@@ -112834,6 +112827,10 @@
           "price": 730000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 821000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 740000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/766-742-MC-B/"
@@ -114374,10 +114371,6 @@
           "price": 287000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 325000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 270000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/280-SM-P/"
@@ -114518,6 +114511,10 @@
         "shinsoku": {
           "price": 326000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 377000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 370000,
@@ -117926,6 +117923,10 @@
           "price": 128000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 150000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 130000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/086-070-S6K-B/"
@@ -118259,10 +118260,6 @@
         "shinsoku": {
           "price": 58700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 67500,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 60000,
@@ -123674,10 +123671,6 @@
           "price": 34800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 39000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 40000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -123963,10 +123956,6 @@
         "shinsoku": {
           "price": 23200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 26500,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 28000,
@@ -125189,10 +125178,6 @@
         "shinsoku": {
           "price": 27600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 32000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 36000,
@@ -128738,10 +128723,6 @@
         "shinsoku": {
           "price": 10900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 17000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 13000,
@@ -134313,6 +134294,10 @@
           "price": 23000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 24000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 26500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -139269,10 +139254,6 @@
         "lounge": {
           "price": 23000,
           "url": "https://kaitori.toreca-lounge.com/product/2KtWTCZyHDX08p2g4rtHz1"
-        },
-        "torecabank": {
-          "price": 23000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 26500,
@@ -162674,7 +162655,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1730509261-592383"
         },
         "kaden": {
-          "price": 62700,
+          "price": 62800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HOZFIGVL"
         }
       }
