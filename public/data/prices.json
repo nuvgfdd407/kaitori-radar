@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:14:32+09:00",
+  "updated_at": "2026-12-25T18:29:43+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-25T18:29:43+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-25T18:29:43+09:00"
     },
     {
       "id": "quick",
@@ -90,7 +92,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-25T18:29:43+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +156,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-25T18:29:43+09:00"
     },
     {
       "id": "guild",
@@ -12148,7 +12152,7 @@
           "url": "https://sakumoba.jp/accessories/meta-vr/meta-quest-3s/"
         },
         "kaden": {
-          "price": 50600,
+          "price": 50700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MG5ROOEF"
         },
         "mirai": {
@@ -95809,7 +95813,7 @@
           "url": "https://www.1-chome.com/productDetail/1720/2406"
         },
         "rudeya": {
-          "price": 72000,
+          "price": 70000,
           "url": "https://kaitori-rudeya.com/product/item/7868"
         },
         "morimori": {
@@ -95864,7 +95868,7 @@
           "url": "https://www.1-chome.com/productDetail/1720/2406"
         },
         "rudeya": {
-          "price": 72000,
+          "price": 70000,
           "url": "https://kaitori-rudeya.com/product/item/7869"
         },
         "morimori": {
@@ -95919,7 +95923,7 @@
           "url": "https://www.1-chome.com/productDetail/1720/2406"
         },
         "rudeya": {
-          "price": 72000,
+          "price": 70000,
           "url": "https://kaitori-rudeya.com/product/item/7867"
         },
         "morimori": {
@@ -95974,7 +95978,7 @@
           "url": "https://www.1-chome.com/productDetail/1720/2406"
         },
         "rudeya": {
-          "price": 72000,
+          "price": 70000,
           "url": "https://kaitori-rudeya.com/product/item/7866"
         },
         "morimori": {
@@ -101572,7 +101576,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 16300,
+          "price": 16500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KE7EXWWN"
         },
         "mirai": {
@@ -107184,10 +107188,6 @@
       "msrp": 6000,
       "release": "2026-11-27",
       "prices": {
-        "homura": {
-          "price": 5900,
-          "url": "https://kaitori-homura.com/products/10928"
-        },
         "toban": {
           "price": 5600,
           "url": "https://tobansyoji.co.jp/product/%e9%83%b5%e9%80%81%e5%b0%82%e7%94%a8%e3%80%90m7%e3%80%91%e3%80%80%e3%83%8f%e3%83%89%e3%82%a6%e3%82%b7%e3%83%bc%e3%82%ab%e3%83%bc/"
@@ -112995,7 +112995,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 500000,
+          "price": 489000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -144928,12 +144928,7 @@
         "origin": "https://img.torecabank.dev/uploads/product_master/1791602370_ec469322d338ee743df9.jpg",
         "source": "トレカバンク"
       },
-      "prices": {
-        "torecabank_store": {
-          "price": 52000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-b19b21eac0",
@@ -147888,7 +147883,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 31700,
+          "price": 31400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -155081,7 +155076,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/12"
         },
         "ichome": {
-          "price": 4800,
+          "price": 4600,
           "url": "https://www.1-chome.com/wineDetail/9748/9781"
         },
         "toban": {
@@ -162127,7 +162122,7 @@
           "url": "https://tobansyoji.co.jp/product/ricoh-wg-80-%e3%83%96%e3%83%a9%e3%83%83%e3%82%af/"
         },
         "kaden": {
-          "price": 34800,
+          "price": 34600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z38DYPIXOZ"
         }
       }
