@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:29:43+09:00",
+  "updated_at": "2026-12-25T18:44:43+09:00",
   "shops": [
     {
       "id": "homura",
@@ -92,8 +92,7 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": false,
-      "failing_since": "2026-12-25T18:29:43+09:00"
+      "ok": true
     },
     {
       "id": "dragon",
@@ -5033,7 +5032,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv89hrw00vj01r40305y8zy"
         },
         "guild": {
-          "price": 136400,
+          "price": 136600,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549576161617"
         },
         "base": {
@@ -5083,7 +5082,7 @@
           "url": "https://kaitoritojo.jp/products/cmrmzax7n00i401m8vdvhx2d1"
         },
         "guild": {
-          "price": 136400,
+          "price": 136600,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549576275383"
         },
         "mobax": {
@@ -5157,7 +5156,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv89hs700vk01r4t9tdd7uo"
         },
         "guild": {
-          "price": 127200,
+          "price": 127400,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549576247038"
         },
         "mobax": {
@@ -70224,7 +70223,7 @@
           "url": "https://sakumoba.jp/accessories/headphones-speakers/airpods/airpods4/airpods4-mxp93ja/"
         },
         "pocket": {
-          "price": 17800,
+          "price": 17100,
           "url": "https://pocketmall.jp/huaz5/",
           "note": "予約が必要"
         },
@@ -107188,6 +107187,10 @@
       "msrp": 6000,
       "release": "2026-11-27",
       "prices": {
+        "homura": {
+          "price": 5800,
+          "url": "https://kaitori-homura.com/products/10928"
+        },
         "toban": {
           "price": 5600,
           "url": "https://tobansyoji.co.jp/product/%e9%83%b5%e9%80%81%e5%b0%82%e7%94%a8%e3%80%90m7%e3%80%91%e3%80%80%e3%83%8f%e3%83%89%e3%82%a6%e3%82%b7%e3%83%bc%e3%82%ab%e3%83%bc/"
@@ -116414,10 +116417,6 @@
         "shinsoku": {
           "price": 137000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 145000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 149000,
@@ -131505,7 +131504,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 173000,
+          "price": 156000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -155076,7 +155075,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/12"
         },
         "ichome": {
-          "price": 4600,
+          "price": 4500,
           "url": "https://www.1-chome.com/wineDetail/9748/9781"
         },
         "toban": {
