@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:14:25+09:00",
+  "updated_at": "2026-12-25T19:29:30+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-25T19:29:30+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-25T19:29:30+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-25T19:29:30+09:00"
     },
     {
       "id": "guild",
@@ -56116,7 +56119,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-513626"
         },
         "kaden": {
-          "price": 525700,
+          "price": 526600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31FFUUM38"
         }
       }
@@ -70048,7 +70051,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 22000,
+          "price": 22800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3Q0YPPXRI"
         },
         "mirai": {
@@ -125200,7 +125203,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/4trLOPSCJrFwXrqAQSjgnU"
         },
         "shinsoku": {
-          "price": 17500,
+          "price": 15500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -131600,7 +131603,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/3PCGCz4Amkfw3xF0MVasHA"
         },
         "shinsoku": {
-          "price": 171000,
+          "price": 165000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
