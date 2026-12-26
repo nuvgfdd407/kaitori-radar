@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:44:50+09:00",
+  "updated_at": "2026-12-26T20:59:27+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-26T20:44:50+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2026-12-26T20:44:50+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -92,8 +90,7 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": false,
-      "failing_since": "2026-12-26T20:44:50+09:00"
+      "ok": true
     },
     {
       "id": "dragon",
@@ -156,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-26T20:44:50+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -416,10 +412,6 @@
           "price": 54700,
           "url": "https://kaitoritojo.jp/products/cmpv7yt3i00ts01r410jg3yvk"
         },
-        "guild": {
-          "price": 54200,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370553024"
-        },
         "mobax": {
           "price": 50800,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -513,10 +505,6 @@
         "tojo": {
           "price": 80300,
           "url": "https://kaitoritojo.jp/products/cmpv7yt3v00tu01r4i8kle00j"
-        },
-        "guild": {
-          "price": 80000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370552683"
         },
         "mobax": {
           "price": 77000,
@@ -615,10 +603,6 @@
         "mirai": {
           "price": 53000,
           "url": "https://kaitori-mirai.com/nintendo-switch-2%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%9B%BD%E5%86%85%E5%B0%82%E7%94%A8%E3%82%B9%E3%83%97%E3%83%A9%E3%83%88%E3%82%A5%E3%83%BC%E3%83%B3-%E3%83%AC%E3%82%A4%E3%83%80%E3%83%BC%E3%82%B9-%E3%82%BB%E3%83%83%E3%83%88"
-        },
-        "guild": {
-          "price": 56700,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370554779"
         },
         "mobax": {
           "price": 53700,
@@ -719,10 +703,6 @@
           "price": 56300,
           "url": "https://kaitoritojo.jp/products/cmvsykmr502id01qyirve2nl0"
         },
-        "guild": {
-          "price": 56000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370554595"
-        },
         "mobax": {
           "price": 52000,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -797,10 +777,6 @@
         "kaden": {
           "price": 57200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3REZQUGCG"
-        },
-        "guild": {
-          "price": 57000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370555103"
         },
         "mobax": {
           "price": 53800,
@@ -891,10 +867,6 @@
         "tojo": {
           "price": 58000,
           "url": "https://kaitoritojo.jp/products/cmpv7yt3p00tt01r4s1n11kqn"
-        },
-        "guild": {
-          "price": 58500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370553031"
         },
         "mobax": {
           "price": 55500,
@@ -990,10 +962,6 @@
           "price": 56500,
           "url": "https://kaitoritojo.jp/products/cmpv7yt6b00u801r4po94y8af"
         },
-        "guild": {
-          "price": 56500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370553505"
-        },
         "mobax": {
           "price": 53000,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -1069,7 +1037,7 @@
           "url": "https://kaitori-mirai.com/nintendo-switch-2-sandisk-micro-sd-express-256gb-sd%E3%82%AB%E3%83%BC%E3%83%89"
         },
         "guild": {
-          "price": 8050,
+          "price": 8000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4523052030185"
         },
         "mobax": {
@@ -1139,7 +1107,7 @@
           "url": "https://kaitori-mirai.com/nintendo-switch-2-samsung-micro-sd-express-256gb-sd%E3%82%AB%E3%83%BC%E3%83%89"
         },
         "guild": {
-          "price": 7350,
+          "price": 7300,
           "url": "https://kaitoriguild.co.jp/catalog?q=8806095700670"
         },
         "mobax": {
@@ -1314,11 +1282,6 @@
           "url": "https://kaitoritojo.jp/products/cmpuxlxs0001g01r433typ1pv",
           "note": "2025年以降の製造品のみ"
         },
-        "guild": {
-          "price": 43000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370548495",
-          "note": "2026年以降の製造品のみ"
-        },
         "mobax": {
           "price": 40500,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -1415,11 +1378,6 @@
           "url": "https://kaitoritojo.jp/products/cmpuxlxqv001c01r4sihm3fpt",
           "note": "2025年以降の製造品のみ"
         },
-        "guild": {
-          "price": 45200,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370548501",
-          "note": "2026年以降の製造品のみ"
-        },
         "mobax": {
           "price": 43000,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -1492,10 +1450,6 @@
           "price": 45600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z31QMEICYC"
         },
-        "guild": {
-          "price": 43000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370549706"
-        },
         "linxas": {
           "price": 31500,
           "url": "https://linx-as.co.jp/services/game/nintendoswitch"
@@ -1559,10 +1513,6 @@
           "price": 45600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CXNGWHFV"
         },
-        "guild": {
-          "price": 43000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370550412"
-        },
         "linxas": {
           "price": 31500,
           "url": "https://linx-as.co.jp/services/game/nintendoswitch"
@@ -1625,10 +1575,6 @@
         "kaden": {
           "price": 45800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3H2CG8UF8"
-        },
-        "guild": {
-          "price": 43000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370550481"
         },
         "linxas": {
           "price": 31500,
@@ -1700,10 +1646,6 @@
         "mirai": {
           "price": 45000,
           "url": "https://kaitori-mirai.com/switch%E6%9C%89%E6%A9%9Fel%E3%83%A2%E3%83%87%E3%83%AB-%E3%83%9E%E3%83%AA%E3%82%AA%E3%83%AC%E3%83%83%E3%83%89-7"
-        },
-        "guild": {
-          "price": 43000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370551495"
         },
         "linxas": {
           "price": 31500,
@@ -1790,10 +1732,6 @@
         "tojo": {
           "price": 42200,
           "url": "https://kaitoritojo.jp/products/cmpv7yt0n00td01r4r649tlqe"
-        },
-        "guild": {
-          "price": 42200,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370550733"
         },
         "mobax": {
           "price": 39500,
@@ -1884,10 +1822,6 @@
         "tojo": {
           "price": 42800,
           "url": "https://kaitoritojo.jp/products/cmpv7yt0f00tc01r4l13ltd3c"
-        },
-        "guild": {
-          "price": 43000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370551198"
         },
         "mobax": {
           "price": 40800,
@@ -2274,7 +2208,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt0w00te01r48mx5rpi0"
         },
         "guild": {
-          "price": 28100,
+          "price": 28000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370542929"
         },
         "mobax": {
@@ -2368,7 +2302,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt1200tf01r4mxr3siak"
         },
         "guild": {
-          "price": 28100,
+          "price": 28000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370542936"
         },
         "mobax": {
@@ -2462,7 +2396,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt1900tg01r43vosabvg"
         },
         "guild": {
-          "price": 27600,
+          "price": 27500,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370542943"
         },
         "mobax": {
@@ -2556,7 +2490,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt1l00ti01r4wr9edsak"
         },
         "guild": {
-          "price": 28100,
+          "price": 28000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370545302"
         },
         "mobax": {
@@ -2646,7 +2580,7 @@
           "url": "https://kaitoritojo.jp/products/cmpv7yt1f00th01r44kpfz27c"
         },
         "guild": {
-          "price": 28100,
+          "price": 28000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4902370547672"
         },
         "mobax": {
@@ -2731,10 +2665,6 @@
         "tojo": {
           "price": 30500,
           "url": "https://kaitoritojo.jp/products/cmpv7yt2500tl01r4w3txl6p3"
-        },
-        "guild": {
-          "price": 30500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370552232"
         },
         "linxas": {
           "price": 18000,
@@ -3030,10 +2960,6 @@
           "price": 135000,
           "url": "https://hachiden.com/product.html?id=141"
         },
-        "guild": {
-          "price": 136700,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872415934"
-        },
         "mobax": {
           "price": 132000,
           "url": "https://mobax-ohsu.com/p-3305/"
@@ -3131,10 +3057,6 @@
         "hachi": {
           "price": 127000,
           "url": "https://hachiden.com/product.html?id=142"
-        },
-        "guild": {
-          "price": 128700,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872415910"
         },
         "mobax": {
           "price": 124000,
@@ -3325,10 +3247,6 @@
           "price": 258900,
           "url": "https://kaitoritojo.jp/products/cmr8xr4mi00m001mfsompfjs4"
         },
-        "guild": {
-          "price": 259700,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872417075"
-        },
         "mobax": {
           "price": 255500,
           "url": "https://mobax-ohsu.com/p-3305/"
@@ -3391,10 +3309,6 @@
         "tojo": {
           "price": 258900,
           "url": "https://kaitoritojo.jp/products/cmpv852q000ui01r4enax2urz"
-        },
-        "guild": {
-          "price": 259700,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872416320"
         },
         "mobax": {
           "price": 255500,
@@ -4075,10 +3989,6 @@
           "price": 81000,
           "url": "https://kaitori-mirai.com/playstation-5-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3-30%E5%91%A8%E5%B9%B4%E3%82%A2%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AA%E3%83%BC-%E3%83%AA%E3%83%9F%E3%83%86%E3%83%83%E3%83%89%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3-%E7%89%B9%E5%88%A5%E3%82%BB%E3%83%83%E3%83%88-cfi-2000b30"
         },
-        "guild": {
-          "price": 122000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872416542"
-        },
         "linxas": {
           "price": 62000,
           "url": "https://linx-as.co.jp/services/game/playstation"
@@ -4688,10 +4598,6 @@
           "price": 36600,
           "url": "https://kaitoritojo.jp/products/cmpv852qb00uj01r45uzgykpt"
         },
-        "guild": {
-          "price": 37000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872017084"
-        },
         "mobax": {
           "price": 33600,
           "url": "https://mobax-ohsu.com/p-3305/"
@@ -4773,10 +4679,6 @@
         "tojo": {
           "price": 36600,
           "url": "https://kaitoritojo.jp/products/cmpv852qi00uk01r4lob50tmj"
-        },
-        "guild": {
-          "price": 37000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872017251"
         },
         "mobax": {
           "price": 33600,
@@ -4928,10 +4830,6 @@
           "price": 56100,
           "url": "https://kaitoritojo.jp/products/cmwn60do2000d01mlji324lv2"
         },
-        "guild": {
-          "price": 56400,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872418249"
-        },
         "mobax": {
           "price": 53100,
           "url": "https://mobax-ohsu.com/p-3305/",
@@ -5008,10 +4906,6 @@
           "price": 136600,
           "url": "https://kaitoritojo.jp/products/cmpv89hrw00vj01r40305y8zy"
         },
-        "guild": {
-          "price": 136700,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4549576161617"
-        },
         "base": {
           "price": 137200,
           "url": "https://kaitori-base.com/?p=67"
@@ -5057,10 +4951,6 @@
         "tojo": {
           "price": 136600,
           "url": "https://kaitoritojo.jp/products/cmrmzax7n00i401m8vdvhx2d1"
-        },
-        "guild": {
-          "price": 136700,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4549576275383"
         },
         "mobax": {
           "price": 132000,
@@ -5131,10 +5021,6 @@
         "tojo": {
           "price": 127400,
           "url": "https://kaitoritojo.jp/products/cmpv89hs700vk01r4t9tdd7uo"
-        },
-        "guild": {
-          "price": 127500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4549576247038"
         },
         "mobax": {
           "price": 123000,
@@ -5210,10 +5096,6 @@
           "price": 92200,
           "url": "https://kaitoritojo.jp/products/cmpv89hsn00vm01r4vza2qk7t"
         },
-        "guild": {
-          "price": 92400,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4549576215563"
-        },
         "mobax": {
           "price": 89000,
           "url": "https://mobax-ohsu.com/p-3307/"
@@ -5287,10 +5169,6 @@
         "tojo": {
           "price": 92200,
           "url": "https://kaitoritojo.jp/products/cmpv89hsv00vn01r4focazvzt"
-        },
-        "guild": {
-          "price": 92400,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4549576246994"
         },
         "mobax": {
           "price": 89000,
@@ -5366,10 +5244,6 @@
           "price": 84800,
           "url": "https://kaitoritojo.jp/products/cmpv89hsg00vl01r4yc3bq5k8"
         },
-        "guild": {
-          "price": 85000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4549576167718"
-        },
         "mobax": {
           "price": 81600,
           "url": "https://mobax-ohsu.com/p-3307/"
@@ -5439,10 +5313,6 @@
         "tojo": {
           "price": 84800,
           "url": "https://kaitoritojo.jp/products/cmpv89ht200vo01r4m6hawdnc"
-        },
-        "guild": {
-          "price": 85000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4549576250632"
         },
         "base": {
           "price": 85600,
@@ -7199,7 +7069,7 @@
           "note": "使用期限まで16ヶ月以上のもののみ"
         },
         "guild": {
-          "price": 2500,
+          "price": 2450,
           "url": "https://kaitoriguild.co.jp/catalog?q=4547410550955",
           "note": "使用期限まで16ヶ月以上のもののみ"
         }
@@ -7347,10 +7217,6 @@
         "tojo": {
           "price": 10700,
           "url": "https://kaitoritojo.jp/products/cmpv60jsh003201r4equlc0uj"
-        },
-        "guild": {
-          "price": 10500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410489149"
         }
       }
     },
@@ -7412,10 +7278,6 @@
         "tojo": {
           "price": 10700,
           "url": "https://kaitoritojo.jp/products/cmpv60ju5003801r460p1yhdv"
-        },
-        "guild": {
-          "price": 10500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410489125"
         }
       }
     },
@@ -7477,10 +7339,6 @@
         "tojo": {
           "price": 10700,
           "url": "https://kaitoritojo.jp/products/cmpv60jt9003501r4edqt4hti"
-        },
-        "guild": {
-          "price": 10500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410489118"
         }
       }
     },
@@ -7542,10 +7400,6 @@
         "tojo": {
           "price": 10700,
           "url": "https://kaitoritojo.jp/products/cmpv60juy003b01r42ul2qw15"
-        },
-        "guild": {
-          "price": 10500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410489132"
         }
       }
     },
@@ -7607,10 +7461,6 @@
         "tojo": {
           "price": 10700,
           "url": "https://kaitoritojo.jp/products/cmpv60jvp003e01r4hs8vfwzq"
-        },
-        "guild": {
-          "price": 10500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410489156"
         }
       }
     },
@@ -7851,10 +7701,6 @@
         "tojo": {
           "price": 10400,
           "url": "https://kaitoritojo.jp/products/cmpv60k1o003z01r4pi3qp8qy"
-        },
-        "guild": {
-          "price": 10300,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410564662"
         }
       }
     },
@@ -7916,10 +7762,6 @@
         "tojo": {
           "price": 10400,
           "url": "https://kaitoritojo.jp/products/cmpv60k36004501r4inzr15e2"
-        },
-        "guild": {
-          "price": 10300,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410564648"
         }
       }
     },
@@ -7981,10 +7823,6 @@
         "tojo": {
           "price": 10400,
           "url": "https://kaitoritojo.jp/products/cmpv60k2e004201r4kxc9eewx"
-        },
-        "guild": {
-          "price": 10300,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410564631"
         }
       }
     },
@@ -8046,10 +7884,6 @@
         "tojo": {
           "price": 10300,
           "url": "https://kaitoritojo.jp/products/cmpv60k3x004801r4mqlbqnfw"
-        },
-        "guild": {
-          "price": 10300,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410564655"
         }
       }
     },
@@ -8111,10 +7945,6 @@
         "tojo": {
           "price": 10300,
           "url": "https://kaitoritojo.jp/products/cmpv60k4m004b01r4r8xfhtjs"
-        },
-        "guild": {
-          "price": 10300,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410564679"
         }
       }
     },
@@ -8176,10 +8006,6 @@
         "tojo": {
           "price": 24000,
           "url": "https://kaitoritojo.jp/products/cmpv60jz9003q01r49zoy1qlz"
-        },
-        "guild": {
-          "price": 23500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410520088"
         },
         "somurie": {
           "price": 27000,
@@ -8250,10 +8076,6 @@
           "price": 25000,
           "url": "https://kaitoritojo.jp/products/cmpv60jyf003n01r4xrrhkvju"
         },
-        "guild": {
-          "price": 24500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410520125"
-        },
         "somurie": {
           "price": 28200,
           "url": "https://somurie-kaitori.com/products?category=4&subcategory=39"
@@ -8314,10 +8136,6 @@
         "kaden": {
           "price": 28500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z37DBV95ZF"
-        },
-        "guild": {
-          "price": 28000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410564334"
         },
         "somurie": {
           "price": 29500,
@@ -8911,10 +8729,6 @@
         "tojo": {
           "price": 19800,
           "url": "https://kaitoritojo.jp/products/cmpv60jxl003k01r4p2q999og"
-        },
-        "guild": {
-          "price": 20000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410529845"
         }
       }
     },
@@ -9013,10 +8827,6 @@
         "kaden": {
           "price": 11500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KX0IOBUD"
-        },
-        "guild": {
-          "price": 11400,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410545173"
         }
       }
     },
@@ -9427,10 +9237,6 @@
         "mirai": {
           "price": 16000,
           "url": "https://kaitori-mirai.com/instax-square-sq1-%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88"
-        },
-        "guild": {
-          "price": 18000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410441536"
         }
       }
     },
@@ -9492,10 +9298,6 @@
         "mirai": {
           "price": 16000,
           "url": "https://kaitori-mirai.com/instax-square-sq1-%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8"
-        },
-        "guild": {
-          "price": 18000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410441512"
         }
       }
     },
@@ -9557,10 +9359,6 @@
         "mirai": {
           "price": 16000,
           "url": "https://kaitori-mirai.com/instax-square-sq1-%E3%83%96%E3%83%AB%E3%83%BC"
-        },
-        "guild": {
-          "price": 18000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410441529"
         }
       }
     },
@@ -9622,10 +9420,6 @@
         "mirai": {
           "price": 16000,
           "url": "https://kaitori-mirai.com/fujifilminstax-square-sq40-%E3%83%81%E3%82%A7%E3%82%AD%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2-%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF"
-        },
-        "guild": {
-          "price": 16800,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410511178"
         }
       }
     },
@@ -9769,10 +9563,6 @@
         "kaden": {
           "price": 37700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z386HTVTWY"
-        },
-        "guild": {
-          "price": 36900,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4547410543360"
         }
       }
     },
@@ -11205,10 +10995,6 @@
           "price": 134400,
           "url": "https://kaitoritojo.jp/products/cmrepabfs001i01qub2pne03f"
         },
-        "guild": {
-          "price": 134400,
-          "url": "https://kaitoriguild.co.jp/catalog?q=0814585022605"
-        },
         "mobax": {
           "price": 131000,
           "url": "https://mobax-ohsu.com/p-3309/"
@@ -11278,10 +11064,6 @@
           "price": 161400,
           "url": "https://kaitoritojo.jp/products/cmrepfb3o001o01qussmkoezh"
         },
-        "guild": {
-          "price": 161400,
-          "url": "https://kaitoriguild.co.jp/catalog?q=0814585022629"
-        },
         "mobax": {
           "price": 158000,
           "url": "https://mobax-ohsu.com/p-3309/"
@@ -11327,10 +11109,6 @@
         "tojo": {
           "price": 161400,
           "url": "https://kaitoritojo.jp/products/cmpv89hqz00vg01r4nox6zfgb"
-        },
-        "guild": {
-          "price": 161400,
-          "url": "https://kaitoriguild.co.jp/catalog?q=0814585022513"
         }
       }
     },
@@ -11948,10 +11726,6 @@
           "price": 94400,
           "url": "https://kaitoritojo.jp/products/cmpv7s4oj00t501r4ldrii3yd"
         },
-        "guild": {
-          "price": 94500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=0815820024170"
-        },
         "mobax": {
           "price": 91400,
           "url": "https://mobax-ohsu.com/p-3309/"
@@ -12043,7 +11817,7 @@
           "url": "https://sakumoba.jp/accessories/meta-vr/meta-quest-3s/"
         },
         "kaden": {
-          "price": 63200,
+          "price": 63000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3V6OJQ9EW"
         },
         "mirai": {
@@ -12053,10 +11827,6 @@
         "tojo": {
           "price": 63000,
           "url": "https://kaitoritojo.jp/products/cmpv7s4ox00t701r4empzg9gq"
-        },
-        "guild": {
-          "price": 63200,
-          "url": "https://kaitoriguild.co.jp/catalog?q=0815820025290"
         },
         "mobax": {
           "price": 60200,
@@ -12130,10 +11900,6 @@
         "tojo": {
           "price": 50300,
           "url": "https://kaitoritojo.jp/products/cmpv7s4oq00t601r4wjlyugtm"
-        },
-        "guild": {
-          "price": 50000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=0815820025238"
         },
         "mobax": {
           "price": 47300,
@@ -12246,10 +12012,6 @@
           "price": 47000,
           "url": "https://kaitoritojo.jp/products/cmu56ckhm00j101qyc2hcscng"
         },
-        "guild": {
-          "price": 47000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872016490"
-        },
         "mobax": {
           "price": 44300,
           "url": "https://mobax-ohsu.com/p-3305/"
@@ -12323,10 +12085,6 @@
         "mirai": {
           "price": 43000,
           "url": "https://kaitori-mirai.com/playstation-vr2-horizon-call-of-the-mountain-%E5%90%8C%E6%A2%B1%E7%89%88-cfij-17001-7"
-        },
-        "guild": {
-          "price": 47200,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872016612"
         },
         "mobax": {
           "price": 44300,
@@ -14346,10 +14104,6 @@
           "price": 15000,
           "url": "https://kaitoritojo.jp/products/cmwujef4o00ae01mlah7141iu"
         },
-        "guild": {
-          "price": 16000,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872417525"
-        },
         "somurie": {
           "price": 16000,
           "url": "https://somurie-kaitori.com/products?category=7&subcategory=52"
@@ -14400,10 +14154,6 @@
         "tojo": {
           "price": 14000,
           "url": "https://kaitoritojo.jp/products/cmwujgaan00ag01mlixuqujvc"
-        },
-        "guild": {
-          "price": 14800,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872417501"
         }
       }
     },
@@ -14871,10 +14621,6 @@
         "tojo": {
           "price": 9900,
           "url": "https://kaitoritojo.jp/products/cmpv852vr00va01r48d49c0x8"
-        },
-        "guild": {
-          "price": 10100,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4948872416030"
         },
         "mobax": {
           "price": 7900,
@@ -28260,7 +28006,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 113000,
+          "price": 112000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VESXPUP7"
         },
         "mobax": {
@@ -28364,7 +28110,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 113100,
+          "price": 112100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3QWMDBXHQ"
         },
         "mobax": {
@@ -28676,7 +28422,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 113100,
+          "price": 112100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3RWFD4ARD"
         },
         "mobax": {
@@ -69803,7 +69549,7 @@
           "url": "https://kaitori-mirai.com/apple-airpods-pro-3-%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%AC%E3%82%B9%E3%82%A4%E3%83%A4%E3%83%9B%E3%83%B3"
         },
         "guild": {
-          "price": 31500,
+          "price": 31000,
           "url": "https://kaitoriguild.co.jp/catalog?q=4549995635232"
         },
         "mobax": {
@@ -82857,7 +82603,7 @@
       },
       "prices": {
         "morimori": {
-          "price": 154000,
+          "price": 153600,
           "url": "https://www.morimori-kaitori.jp/category/0304012/product/290815"
         },
         "quick": {
@@ -126738,6 +126484,10 @@
           "price": 8500,
           "url": "https://kaitori.toreca-lounge.com/product/6DGFTTx2G07FMx8VYbk17g"
         },
+        "torecabank": {
+          "price": 9200,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 9200,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -139994,7 +139744,7 @@
       },
       "prices": {
         "shinsoku": {
-          "price": 17700,
+          "price": 15700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -157435,7 +157185,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5786"
         },
         "morimori": {
-          "price": 6200,
+          "price": 6300,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/294612"
         },
         "panda": {
@@ -161419,10 +161169,6 @@
           "price": 8400,
           "url": "https://kaitoritojo.jp/products/cmpv7yt5y00u601r498y02ut9"
         },
-        "guild": {
-          "price": 8500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370552843"
-        },
         "mobax": {
           "price": 7400,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -161481,10 +161227,6 @@
         "tojo": {
           "price": 10500,
           "url": "https://kaitoritojo.jp/products/cmpv7yt6n00ua01r493x1ycax"
-        },
-        "guild": {
-          "price": 10500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370553802"
         },
         "jcka": {
           "price": 10000,
@@ -161555,10 +161297,6 @@
         "tojo": {
           "price": 12500,
           "url": "https://kaitoritojo.jp/products/cmvsz4lna02ig01qyy9p3wnqj"
-        },
-        "guild": {
-          "price": 12500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370554564"
         },
         "jcka": {
           "price": 12500,
@@ -161710,10 +161448,6 @@
           "price": 8300,
           "url": "https://kaitoritojo.jp/products/cmpv7yt6400u701r4ovtoc11q"
         },
-        "guild": {
-          "price": 8400,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370552744"
-        },
         "mobax": {
           "price": 7300,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -161775,10 +161509,6 @@
         "tojo": {
           "price": 8500,
           "url": "https://kaitoritojo.jp/products/cmpv7yt6h00u901r4glsujs41"
-        },
-        "guild": {
-          "price": 8550,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370553871"
         },
         "mobax": {
           "price": 7500,
@@ -161846,10 +161576,6 @@
           "price": 8500,
           "url": "https://kaitoritojo.jp/products/cmtsh7n2805v701muaibttfz8"
         },
-        "guild": {
-          "price": 8500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370554205"
-        },
         "mobax": {
           "price": 7500,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -161907,10 +161633,6 @@
         "tojo": {
           "price": 6300,
           "url": "https://kaitoritojo.jp/products/cmpv7yt2q00to01r4wxgwos4a"
-        },
-        "guild": {
-          "price": 6300,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370535730"
         },
         "mobax": {
           "price": 5100,
@@ -162194,10 +161916,6 @@
           "price": 7500,
           "url": "https://kaitoritojo.jp/products/cmpv7yt2w00tp01r4f7a0wpdg"
         },
-        "guild": {
-          "price": 7650,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370536034"
-        },
         "mobax": {
           "price": 6500,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -162303,10 +162021,6 @@
         "tojo": {
           "price": 7500,
           "url": "https://kaitoritojo.jp/products/cmpv7yt4e00tx01r4ytw1skw0"
-        },
-        "guild": {
-          "price": 7650,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370537345"
         },
         "mobax": {
           "price": 6500,
@@ -162418,10 +162132,6 @@
           "price": 6500,
           "url": "https://kaitoritojo.jp/products/cmpv7yt4k00ty01r412ih5ror"
         },
-        "guild": {
-          "price": 6500,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370544060"
-        },
         "mobax": {
           "price": 5500,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -162483,10 +162193,6 @@
         "tojo": {
           "price": 7500,
           "url": "https://kaitoritojo.jp/products/cmpv7yt4q00tz01r4dihaxce2"
-        },
-        "guild": {
-          "price": 7550,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370544077"
         },
         "mobax": {
           "price": 6500,
@@ -162550,10 +162256,6 @@
           "price": 7600,
           "url": "https://kaitoritojo.jp/products/cmpv7yt4w00u001r44zve88cr"
         },
-        "guild": {
-          "price": 7650,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370551112"
-        },
         "mobax": {
           "price": 6600,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -162616,10 +162318,6 @@
           "price": 6800,
           "url": "https://kaitoritojo.jp/products/cmpv7yt3300tq01r4sj3j1l9q"
         },
-        "guild": {
-          "price": 6800,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370551136"
-        },
         "mobax": {
           "price": 5800,
           "url": "https://mobax-ohsu.com/p-3297/"
@@ -162681,10 +162379,6 @@
         "tojo": {
           "price": 7500,
           "url": "https://kaitoritojo.jp/products/cmpv7yt5300u101r4thqyguk9"
-        },
-        "guild": {
-          "price": 7650,
-          "url": "https://kaitoriguild.co.jp/catalog?q=4902370552027"
         },
         "mobax": {
           "price": 6500,
