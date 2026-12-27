@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:59:44+09:00",
+  "updated_at": "2026-12-27T19:14:30+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-27T18:44:36+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2026-12-27T18:44:36+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -155,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2026-12-27T18:44:36+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -242,7 +239,8 @@
       "name": "買取マッチョ",
       "short": "マッチョ",
       "url": "https://kaitori.alc-japan.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T19:14:30+09:00"
     },
     {
       "id": "hokusai",
@@ -118359,7 +118357,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/07DgVG6hLvf5GdJ7OOtbNN"
         },
         "shinsoku": {
-          "price": 121000,
+          "price": 125000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -136771,6 +136769,10 @@
         "lounge": {
           "price": 10400,
           "url": "https://kaitori.toreca-lounge.com/product/3x0BpZwfJNIbeVr7IluL7X"
+        },
+        "torecabank": {
+          "price": 16000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 16000,
