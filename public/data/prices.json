@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:29:37+09:00",
+  "updated_at": "2026-12-27T18:44:36+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T18:44:36+09:00"
     },
     {
       "id": "rudeya",
@@ -55,7 +56,8 @@
       "name": "ケータイゴッド",
       "short": "ゴッド",
       "url": "https://keitai-god.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T18:44:36+09:00"
     },
     {
       "id": "guest",
@@ -76,21 +78,24 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T18:44:36+09:00"
     },
     {
       "id": "quick",
       "name": "クイック",
       "short": "クイック",
       "url": "https://keitaikoukakaitori.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T18:44:36+09:00"
     },
     {
       "id": "amemoba",
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T18:44:36+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +158,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T18:44:36+09:00"
     },
     {
       "id": "guild",
@@ -167,7 +173,8 @@
       "name": "モバックス名古屋大須店",
       "short": "モバックス",
       "url": "https://mobax-ohsu.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T18:44:36+09:00"
     },
     {
       "id": "somurie",
@@ -181,7 +188,8 @@
       "name": "リンクサス買取",
       "short": "リンクサス",
       "url": "https://linx-as.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T18:44:36+09:00"
     },
     {
       "id": "daiwan",
@@ -204,7 +212,8 @@
       "name": "ジェーシカモバイル",
       "short": "JCKA",
       "url": "https://www.jcka-mobile.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-27T18:44:36+09:00"
     },
     {
       "id": "base",
@@ -10898,7 +10907,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=142&cat2=265&cat3=305&page=1"
         },
         "kaden": {
-          "price": 25600,
+          "price": 25300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CTU3R3B3"
         }
       }
@@ -115829,7 +115838,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/7dlEzvJwYQyVm0NINny70S"
         },
         "shinsoku": {
-          "price": 161000,
+          "price": 170000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -126444,10 +126453,6 @@
         "shinsoku": {
           "price": 9800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 14500,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 14500,
