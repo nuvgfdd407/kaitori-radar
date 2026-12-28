@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:29:34+09:00",
+  "updated_at": "2026-12-28T17:44:26+09:00",
   "shops": [
     {
       "id": "homura",
@@ -55,8 +55,7 @@
       "name": "ケータイゴッド",
       "short": "ゴッド",
       "url": "https://keitai-god.com/",
-      "ok": false,
-      "failing_since": "2026-12-28T17:29:34+09:00"
+      "ok": true
     },
     {
       "id": "guest",
@@ -84,8 +83,7 @@
       "name": "クイック",
       "short": "クイック",
       "url": "https://keitaikoukakaitori.com/",
-      "ok": false,
-      "failing_since": "2026-12-28T17:29:34+09:00"
+      "ok": true
     },
     {
       "id": "amemoba",
@@ -169,8 +167,7 @@
       "name": "モバックス名古屋大須店",
       "short": "モバックス",
       "url": "https://mobax-ohsu.com/",
-      "ok": false,
-      "failing_since": "2026-12-28T17:29:34+09:00"
+      "ok": true
     },
     {
       "id": "somurie",
@@ -184,8 +181,7 @@
       "name": "リンクサス買取",
       "short": "リンクサス",
       "url": "https://linx-as.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-28T17:29:34+09:00"
+      "ok": true
     },
     {
       "id": "daiwan",
@@ -208,8 +204,7 @@
       "name": "ジェーシカモバイル",
       "short": "JCKA",
       "url": "https://www.jcka-mobile.co.jp/",
-      "ok": false,
-      "failing_since": "2026-12-28T17:29:34+09:00"
+      "ok": true
     },
     {
       "id": "base",
@@ -13233,7 +13228,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6485"
         },
         "kaden": {
-          "price": 8500,
+          "price": 8400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z35OCRQJMD"
         }
       }
@@ -71021,10 +71016,6 @@
           "price": 88000,
           "url": "https://sakumoba.jp/smartphone/google-pixel/google-pixel11/simfree-google-pixel11/"
         },
-        "pocket": {
-          "price": 107000,
-          "url": "https://pocketmall.jp/kaitori8/"
-        },
         "kaden": {
           "price": 105000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KSHFY5HV"
@@ -71097,10 +71088,6 @@
         "sakumoba": {
           "price": 88000,
           "url": "https://sakumoba.jp/smartphone/google-pixel/google-pixel11/simfree-google-pixel11/"
-        },
-        "pocket": {
-          "price": 107000,
-          "url": "https://pocketmall.jp/kaitori8/"
         },
         "kaden": {
           "price": 105000,
@@ -101654,7 +101641,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 7000,
+          "price": 7100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -102648,7 +102635,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 9700,
+          "price": 9800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -102725,7 +102712,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 10500,
+          "price": 10600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -103230,7 +103217,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 13200,
+          "price": 13300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -103311,7 +103298,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 16000,
+          "price": 16200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -106435,7 +106422,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 5600,
+          "price": 5700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -124027,6 +124014,10 @@
           "url": "https://www.morimori-kaitori.jp/category/2401009/product/344436",
           "mode": "郵送"
         },
+        "torecabank_store": {
+          "price": 28000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 25000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/203-165-SV2A-B/"
@@ -126081,10 +126072,6 @@
         "shinsoku": {
           "price": 15500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 20000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 17500,
@@ -128820,10 +128807,6 @@
         "shinsoku": {
           "price": 9100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 12500,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 10000,
@@ -134780,10 +134763,6 @@
         "source": "トレカラウンジ"
       },
       "prices": {
-        "torecabank": {
-          "price": 6500,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 6500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -160370,7 +160349,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/01/11"
         },
         "ichome": {
-          "price": 8300,
+          "price": 8200,
           "url": "https://www.1-chome.com/wineDetail/7051/7081"
         },
         "toban": {
