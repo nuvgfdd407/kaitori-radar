@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:44:26+09:00",
+  "updated_at": "2026-12-28T11:59:46+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T11:59:46+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T11:59:46+09:00"
     },
     {
       "id": "quick",
@@ -90,7 +92,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T11:59:46+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +156,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T11:59:46+09:00"
     },
     {
       "id": "guild",
@@ -1029,7 +1033,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=256&cat3=&page=2"
         },
         "kaden": {
-          "price": 7900,
+          "price": 8000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3M7WPW8TW"
         },
         "mirai": {
@@ -11793,7 +11797,7 @@
           "url": "https://sakumoba.jp/accessories/meta-vr/meta-quest-3s/"
         },
         "kaden": {
-          "price": 63000,
+          "price": 63200,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3V6OJQ9EW"
         },
         "mirai": {
@@ -15031,7 +15035,7 @@
       },
       "prices": {
         "homura": {
-          "price": 10800,
+          "price": 10600,
           "url": "https://kaitori-homura.com/products/5128"
         },
         "shouten": {
@@ -67942,8 +67946,8 @@
           "url": "https://kaitori-rudeya.com/product/item/7499"
         },
         "morimori": {
-          "price": 33100,
-          "url": "https://www.morimori-kaitori.jp/category/0303001/product/303734"
+          "price": 31500,
+          "url": "https://www.morimori-kaitori.jp/category/0303001/product/344603"
         },
         "keitaigod": {
           "price": 32000,
@@ -68097,8 +68101,8 @@
           "url": "https://kaitori-rudeya.com/product/item/6239"
         },
         "morimori": {
-          "price": 37100,
-          "url": "https://www.morimori-kaitori.jp/category/0303001/product/303739"
+          "price": 33000,
+          "url": "https://www.morimori-kaitori.jp/category/0303001/product/344606"
         },
         "keitaigod": {
           "price": 35500,
@@ -105115,7 +105119,7 @@
           "url": "https://tobansyoji.co.jp/product/%e3%80%90sm12a%e3%80%91%e3%82%bf%e3%83%83%e3%82%b0%e3%82%aa%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%bf%e3%83%bc%e3%82%ba/"
         },
         "kaden": {
-          "price": 176000,
+          "price": 179300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HJ6KY6MX",
           "note": "正規代理店の購入証明が必要"
         },
@@ -113684,10 +113688,6 @@
         "lounge": {
           "price": 295000,
           "url": "https://kaitori.toreca-lounge.com/product/1Ep9p1p4dMxfRp9A1ruvj5"
-        },
-        "torecabank": {
-          "price": 331000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 337000,
@@ -131349,12 +131349,7 @@
         "origin": "https://d1a0jozt44u693.cloudfront.net/7a2449trv0movk89j3y52k9bo92a",
         "source": "買取ホムラ"
       },
-      "prices": {
-        "torecabank": {
-          "price": 6800,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-53b7364937",
@@ -139733,10 +139728,6 @@
         "shinsoku": {
           "price": 41300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 49000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 49000,
@@ -155985,7 +155976,7 @@
           "url": "https://tobansyoji.co.jp/product/%e3%82%b9%e3%83%97%e3%83%a9%e3%83%88%e3%82%a5%e3%83%bc%e3%83%b3-%e3%83%ac%e3%82%a4%e3%83%80%e3%83%bc%e3%82%b9/"
         },
         "rudeya": {
-          "price": 4800,
+          "price": 4500,
           "url": "https://kaitori-rudeya.com/product/item/6953"
         },
         "morimori": {
@@ -157481,7 +157472,7 @@
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=260&cat3=&page=1"
         },
         "kaden": {
-          "price": 3500,
+          "price": 3600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3WYHQM890"
         },
         "mirai": {
