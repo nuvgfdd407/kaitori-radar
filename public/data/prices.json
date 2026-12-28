@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:59:27+09:00",
+  "updated_at": "2026-12-28T16:14:38+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T16:14:38+09:00"
     },
     {
       "id": "rudeya",
@@ -55,7 +56,8 @@
       "name": "ケータイゴッド",
       "short": "ゴッド",
       "url": "https://keitai-god.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T16:14:38+09:00"
     },
     {
       "id": "guest",
@@ -76,21 +78,24 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T16:14:38+09:00"
     },
     {
       "id": "quick",
       "name": "クイック",
       "short": "クイック",
       "url": "https://keitaikoukakaitori.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T16:14:38+09:00"
     },
     {
       "id": "amemoba",
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T16:14:38+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +158,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T16:14:38+09:00"
     },
     {
       "id": "guild",
@@ -167,7 +173,8 @@
       "name": "モバックス名古屋大須店",
       "short": "モバックス",
       "url": "https://mobax-ohsu.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T16:14:38+09:00"
     },
     {
       "id": "somurie",
@@ -181,7 +188,8 @@
       "name": "リンクサス買取",
       "short": "リンクサス",
       "url": "https://linx-as.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T16:14:38+09:00"
     },
     {
       "id": "daiwan",
@@ -204,7 +212,8 @@
       "name": "ジェーシカモバイル",
       "short": "JCKA",
       "url": "https://www.jcka-mobile.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T16:14:38+09:00"
     },
     {
       "id": "base",
@@ -57742,7 +57751,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1760679354-268861"
         },
         "kaden": {
-          "price": 202200,
+          "price": 201700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z30DT6BA3K"
         }
       }
@@ -67818,7 +67827,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/05/18"
         },
         "ichome": {
-          "price": 30500,
+          "price": 31500,
           "url": "https://www.1-chome.com/productDetail/1377/1945"
         },
         "toban": {
@@ -67887,7 +67896,7 @@
           "url": "https://www.mobile-ichiban.com/Prod/2/05/18"
         },
         "ichome": {
-          "price": 30500,
+          "price": 31500,
           "url": "https://www.1-chome.com/productDetail/1377/1945"
         },
         "toban": {
@@ -118404,10 +118413,6 @@
           "price": 57700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 70000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 64000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/205-165-SV2A-B/"
@@ -119032,6 +119037,10 @@
         "shinsoku": {
           "price": 40700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 51000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 47000,
@@ -126493,6 +126502,10 @@
         "shinsoku": {
           "price": 16700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 22500,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 19000,
