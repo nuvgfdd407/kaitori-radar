@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:14:35+09:00",
+  "updated_at": "2026-12-28T17:29:34+09:00",
   "shops": [
     {
       "id": "homura",
@@ -55,7 +55,8 @@
       "name": "ケータイゴッド",
       "short": "ゴッド",
       "url": "https://keitai-god.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T17:29:34+09:00"
     },
     {
       "id": "guest",
@@ -83,7 +84,8 @@
       "name": "クイック",
       "short": "クイック",
       "url": "https://keitaikoukakaitori.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T17:29:34+09:00"
     },
     {
       "id": "amemoba",
@@ -167,7 +169,8 @@
       "name": "モバックス名古屋大須店",
       "short": "モバックス",
       "url": "https://mobax-ohsu.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T17:29:34+09:00"
     },
     {
       "id": "somurie",
@@ -181,7 +184,8 @@
       "name": "リンクサス買取",
       "short": "リンクサス",
       "url": "https://linx-as.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T17:29:34+09:00"
     },
     {
       "id": "daiwan",
@@ -204,7 +208,8 @@
       "name": "ジェーシカモバイル",
       "short": "JCKA",
       "url": "https://www.jcka-mobile.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-28T17:29:34+09:00"
     },
     {
       "id": "base",
@@ -27939,7 +27944,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 113100,
+          "price": 112100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3JKOREF3N"
         },
         "mobax": {
@@ -28043,7 +28048,7 @@
           "url": "https://pocketmall.jp/kaitori1/"
         },
         "kaden": {
-          "price": 113100,
+          "price": 112100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3MBLX22HY"
         },
         "mobax": {
@@ -55402,7 +55407,7 @@
           "url": "https://www.aboutec.jp/purchase/?pid=1772763360-460362"
         },
         "kaden": {
-          "price": 383600,
+          "price": 384500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3KHCPTMJ8"
         }
       }
@@ -115957,7 +115962,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/04eZZqqAv9Irn1qc0kFHTi"
         },
         "shinsoku": {
-          "price": 175000,
+          "price": 170000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -117806,7 +117811,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/28rYC7VQezkfeQHcZG4bSj"
         },
         "shinsoku": {
-          "price": 77700,
+          "price": 75300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -118559,10 +118564,6 @@
           "price": 67400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 78000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 72000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/205-172-S12A-B/"
@@ -118963,10 +118964,6 @@
         "shinsoku": {
           "price": 49300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 59000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 55000,
@@ -120242,6 +120239,10 @@
         "shinsoku": {
           "price": 49800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 61500,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 57000,
@@ -121626,7 +121627,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/3Faww8oHodRpFTzSvbTeii"
         },
         "shinsoku": {
-          "price": 67400,
+          "price": 63900,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -121827,7 +121828,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/0QmOItxAl5bOs3EYOJqFFu"
         },
         "shinsoku": {
-          "price": 43700,
+          "price": 42200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -123224,6 +123225,10 @@
           "price": 17600,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 22000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 19000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/087-063-M1S-B/"
@@ -123715,10 +123720,6 @@
         "shinsoku": {
           "price": 23000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 27500,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 24000,
@@ -124212,7 +124213,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/2RgKXh7f4pBNm2U2gluPiN"
         },
         "shinsoku": {
-          "price": 16400,
+          "price": 15800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -125331,10 +125332,6 @@
         "shinsoku": {
           "price": 13300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 17000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 17000,
@@ -138869,6 +138866,10 @@
         "shinsoku": {
           "price": 17200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 21500,
+          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -159104,7 +159105,7 @@
         },
         "kaikyo": {
           "price": 4000,
-          "url": "https://www.mobile-ichiban.com/Prod/2/01/11"
+          "url": "https://www.mobile-ichiban.com/Prod/2/01/12"
         },
         "ichome": {
           "price": 4000,
