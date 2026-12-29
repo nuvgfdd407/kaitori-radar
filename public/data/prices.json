@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:14:27+09:00",
+  "updated_at": "2026-12-29T18:29:30+09:00",
   "shops": [
     {
       "id": "homura",
@@ -90,7 +90,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-29T18:29:30+09:00"
     },
     {
       "id": "dragon",
@@ -112597,6 +112598,10 @@
           "price": 329000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 350000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 300000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/203-XY-P/"
@@ -113544,7 +113549,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/06rplBqb7wgKc4sdShRpEI"
         },
         "shinsoku": {
-          "price": 250000,
+          "price": 246000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank": {
@@ -145861,12 +145866,7 @@
         "origin": "https://production-recore-public-files.s3.ap-northeast-1.amazonaws.com/z9HKKR8JLmE6psjtahPrEmg3aKhr2vzZgouLgQwW.jpg",
         "source": "トレカラウンジ"
       },
-      "prices": {
-        "lounge": {
-          "price": 6400,
-          "url": "https://kaitori.toreca-lounge.com/product/10n8W0QEL4rHX6NA051CMM"
-        }
-      }
+      "prices": {}
     },
     {
       "jan": "psa-52be1f1ac1",
@@ -146306,7 +146306,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 185000,
+          "price": 192000,
           "url": "https://kaitori.toreca-lounge.com/product/5dI3c5y1JkjYaMxmpIFgyb"
         },
         "shinsoku": {
@@ -146328,7 +146328,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 207000,
+          "price": 211000,
           "url": "https://kaitori.toreca-lounge.com/product/2UNRAccHsja9CJu3Sc4Qmp"
         },
         "shinsoku": {
@@ -146503,7 +146503,7 @@
       },
       "prices": {
         "lounge": {
-          "price": 90000,
+          "price": 93000,
           "url": "https://kaitori.toreca-lounge.com/product/6xvwHMEpi3ZaJhn0TxdC70"
         },
         "shinsoku": {
@@ -161459,7 +161459,7 @@
           "url": "https://www.morimori-kaitori.jp/category/0503/product/138826"
         },
         "kaden": {
-          "price": 53600,
+          "price": 54100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VBTGSNDA"
         }
       }
