@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:04:02+09:00",
+  "updated_at": "2026-12-29T15:14:46+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-29T15:14:46+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-29T15:14:46+09:00"
     },
     {
       "id": "quick",
@@ -90,7 +92,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-29T15:14:46+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +156,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-29T15:14:46+09:00"
     },
     {
       "id": "guild",
@@ -127701,6 +127705,10 @@
           "price": 13700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 23000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 17000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/078-067-S10D-B/"
@@ -134490,10 +134498,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 8500,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 8500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -154480,7 +154484,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5780"
         },
         "morimori": {
-          "price": 7350,
+          "price": 7300,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/294600"
         },
         "panda": {
@@ -154853,7 +154857,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5781"
         },
         "morimori": {
-          "price": 6400,
+          "price": 6350,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/294607"
         },
         "panda": {
@@ -158259,7 +158263,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7026"
         },
         "morimori": {
-          "price": 5600,
+          "price": 5500,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/343469"
         },
         "mirai": {
