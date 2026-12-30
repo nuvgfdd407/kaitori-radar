@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:14:30+09:00",
+  "updated_at": "2026-12-30T10:29:48+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-30T10:29:48+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-30T10:29:48+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-30T10:29:48+09:00"
     },
     {
       "id": "guild",
@@ -101020,7 +101023,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 6800,
+          "price": 6500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3ER6AOLKF",
           "note": "正規代理店の購入証明が必要"
         },
@@ -121802,7 +121805,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/61UMjrR3e60eADKfcn5TuS"
         },
         "shinsoku": {
-          "price": 25700,
+          "price": 24100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -156050,7 +156053,7 @@
           "url": "https://www.keitairakuen.com/product/nintendo-switch-%e3%83%9e%e3%83%aa%e3%82%aa%e3%83%91%e3%83%bc%e3%83%86%e3%82%a3-%e3%82%b9%e3%83%bc%e3%83%91%e3%83%bc%e3%82%b9%e3%82%bf%e3%83%bc%e3%82%ba/"
         },
         "kaden": {
-          "price": 4600,
+          "price": 4800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3UONZSPQH"
         },
         "mirai": {
@@ -158045,7 +158048,7 @@
           "url": "https://kaitori-rudeya.com/product/item/7370"
         },
         "morimori": {
-          "price": 6400,
+          "price": 6350,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/349686"
         },
         "panda": {
