@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:29:10+09:00",
+  "updated_at": "2026-12-31T19:44:14+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-31T19:44:14+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-31T19:44:14+09:00"
     },
     {
       "id": "quick",
@@ -90,7 +92,8 @@
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-31T19:44:14+09:00"
     },
     {
       "id": "dragon",
@@ -153,7 +156,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2026-12-31T19:44:14+09:00"
     },
     {
       "id": "guild",
@@ -57959,7 +57963,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw0x3ja/"
         },
         "kaden": {
-          "price": 152200,
+          "price": 150400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TS9L5WBO"
         },
         "linxas": {
@@ -58083,7 +58087,7 @@
           "url": "https://sakumoba.jp/mac/macbook-air/macbook-air-2025/macbook-air-mw103ja/"
         },
         "kaden": {
-          "price": 152200,
+          "price": 150400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BTI89M8T"
         },
         "linxas": {
@@ -125057,10 +125061,6 @@
           "price": 16500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 19500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 20000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/125-100-SV9-B/"
@@ -125973,7 +125973,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/10I7yqCFPsJHdV0kislRYp"
         },
         "shinsoku": {
-          "price": 16200,
+          "price": 14700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
