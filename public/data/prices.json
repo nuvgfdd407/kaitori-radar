@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:29:24+09:00",
+  "updated_at": "2027-01-01T14:44:03+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2027-01-01T14:29:24+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -56,8 +55,7 @@
       "name": "ケータイゴッド",
       "short": "ゴッド",
       "url": "https://keitai-god.com/",
-      "ok": false,
-      "failing_since": "2027-01-01T14:29:24+09:00"
+      "ok": true
     },
     {
       "id": "guest",
@@ -78,24 +76,21 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2027-01-01T14:29:24+09:00"
+      "ok": true
     },
     {
       "id": "quick",
       "name": "クイック",
       "short": "クイック",
       "url": "https://keitaikoukakaitori.com/",
-      "ok": false,
-      "failing_since": "2027-01-01T14:29:24+09:00"
+      "ok": true
     },
     {
       "id": "amemoba",
       "name": "アメモバ",
       "short": "アメモバ",
       "url": "https://amemoba.com/",
-      "ok": false,
-      "failing_since": "2027-01-01T14:29:24+09:00"
+      "ok": true
     },
     {
       "id": "dragon",
@@ -158,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2027-01-01T14:29:24+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -174,8 +168,7 @@
       "name": "モバックス名古屋大須店",
       "short": "モバックス",
       "url": "https://mobax-ohsu.com/",
-      "ok": false,
-      "failing_since": "2027-01-01T14:29:24+09:00"
+      "ok": true
     },
     {
       "id": "somurie",
@@ -189,8 +182,7 @@
       "name": "リンクサス買取",
       "short": "リンクサス",
       "url": "https://linx-as.co.jp/",
-      "ok": false,
-      "failing_since": "2027-01-01T14:29:24+09:00"
+      "ok": true
     },
     {
       "id": "daiwan",
@@ -213,8 +205,7 @@
       "name": "ジェーシカモバイル",
       "short": "JCKA",
       "url": "https://www.jcka-mobile.co.jp/",
-      "ok": false,
-      "failing_since": "2027-01-01T14:29:24+09:00"
+      "ok": true
     },
     {
       "id": "base",
@@ -113337,10 +113328,6 @@
           "price": 254000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 330000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 275000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/182-173-SM12A-B/"
@@ -125882,6 +125869,10 @@
           "price": 10800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 12000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -126768,10 +126759,6 @@
           "price": 10200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 12000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 12500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -127425,6 +127412,10 @@
         "source": "買取ホムラ"
       },
       "prices": {
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 13000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -139814,6 +139805,10 @@
           "price": 12000,
           "url": "https://kaitori.toreca-lounge.com/product/3m7KK7STz6rB77TMbB9Ult"
         },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 12000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -146719,6 +146714,10 @@
         "source": "トレカバンク"
       },
       "prices": {
+        "torecabank": {
+          "price": 5100,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 5100,
           "url": "https://store.torecabank.com/kaitori_list"
