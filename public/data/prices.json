@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:59:04+09:00",
+  "updated_at": "2027-01-01T15:13:59+09:00",
   "shops": [
     {
       "id": "homura",
@@ -153,7 +153,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2027-01-01T15:13:59+09:00"
     },
     {
       "id": "guild",
@@ -113740,6 +113741,10 @@
           "price": 214000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 250000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 230000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/093-069-S6A-B/"
@@ -115136,6 +115141,10 @@
           "price": 111000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 121000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 125000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -116142,7 +116151,7 @@
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
-          "price": 96000,
+          "price": 48000,
           "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
@@ -133482,10 +133491,6 @@
         "source": "トレカバンク"
       },
       "prices": {
-        "torecabank": {
-          "price": 420000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 420000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -139804,6 +139809,10 @@
         "lounge": {
           "price": 12000,
           "url": "https://kaitori.toreca-lounge.com/product/3m7KK7STz6rB77TMbB9Ult"
+        },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 12000,
