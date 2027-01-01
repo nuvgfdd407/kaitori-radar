@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:59:00+09:00",
+  "updated_at": "2027-01-01T14:14:04+09:00",
   "shops": [
     {
       "id": "homura",
@@ -240,7 +240,8 @@
       "name": "買取マッチョ",
       "short": "マッチョ",
       "url": "https://kaitori.alc-japan.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2027-01-01T14:14:04+09:00"
     },
     {
       "id": "hokusai",
@@ -11158,7 +11159,7 @@
           "url": "https://panda-kaitori.co.jp/?cpro=game"
         },
         "kaden": {
-          "price": 166000,
+          "price": 168000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3CPLQSMXI"
         },
         "tojo": {
@@ -101552,7 +101553,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 14600,
+          "price": 14900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3B4JQMZTM",
           "note": "正規代理店の購入証明が必要"
         },
@@ -102018,7 +102019,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 9300,
+          "price": 9500,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3VW8CBEVD",
           "note": "正規代理店の購入証明が必要"
         },
@@ -102094,7 +102095,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 10000,
+          "price": 10300,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3O5SWFMBC",
           "note": "正規代理店の購入証明が必要"
         },
@@ -102309,7 +102310,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 8200,
+          "price": 8400,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HRNSFUHI",
           "note": "正規代理店の購入証明が必要"
         },
@@ -102376,7 +102377,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 8200,
+          "price": 8100,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3E1OV1GIG",
           "note": "正規代理店の購入証明が必要"
         },
@@ -102523,7 +102524,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 14500,
+          "price": 14900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3NNVZEQ9M",
           "note": "正規代理店の購入証明が必要"
         },
@@ -102608,7 +102609,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 37000,
+          "price": 38800,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3BKCMMZGS",
           "note": "正規代理店の購入証明が必要"
         },
@@ -102685,7 +102686,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 8800,
+          "price": 8900,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3C31CYNJ9",
           "note": "正規代理店の購入証明が必要"
         },
@@ -102828,7 +102829,7 @@
           "url": "https://keitai-god.com/price/model.php?moid=3941"
         },
         "kaden": {
-          "price": 15500,
+          "price": 15600,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3TODCE4CC",
           "note": "正規代理店の購入証明が必要"
         },
@@ -103043,7 +103044,7 @@
           "note": "予約が必要"
         },
         "kaden": {
-          "price": 24000,
+          "price": 24700,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3HPR8QGQA",
           "note": "正規代理店の購入証明が必要"
         },
@@ -124030,7 +124031,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/08Ma7Gmd2982vzjtwo8gEL"
         },
         "shinsoku": {
-          "price": 25100,
+          "price": 24400,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -126762,10 +126763,6 @@
           "price": 10200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank": {
-          "price": 12000,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 12500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -127446,7 +127443,7 @@
       },
       "prices": {
         "torecabank_store": {
-          "price": 8100,
+          "price": 10000,
           "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
@@ -128543,6 +128540,10 @@
         "shinsoku": {
           "price": 4800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 5100,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 5100,
@@ -132989,10 +132990,6 @@
         "shinsoku": {
           "price": 10000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 12000,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 12500,
