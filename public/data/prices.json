@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:29:02+09:00",
+  "updated_at": "2027-01-01T13:44:00+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,8 +34,7 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": false,
-      "failing_since": "2027-01-01T13:29:02+09:00"
+      "ok": true
     },
     {
       "id": "rudeya",
@@ -77,8 +76,7 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": false,
-      "failing_since": "2027-01-01T13:29:02+09:00"
+      "ok": true
     },
     {
       "id": "quick",
@@ -155,8 +153,7 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": false,
-      "failing_since": "2027-01-01T13:29:02+09:00"
+      "ok": true
     },
     {
       "id": "guild",
@@ -9142,7 +9139,7 @@
           "url": "https://kaumobile.jp/category/instant-camera/"
         },
         "kaden": {
-          "price": 43500,
+          "price": 45000,
           "url": "https://www.kaden-ichiba.com/item/detail/Z3IDGH6XRU"
         }
       }
@@ -113330,10 +113327,6 @@
           "price": 254000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 330000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 275000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/182-173-SM12A-B/"
@@ -115657,7 +115650,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/6Ufes5rqwCgjAadc8j4gza"
         },
         "shinsoku": {
-          "price": 130000,
+          "price": 122000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -119960,7 +119953,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/3g5nScNPAilVCRbnaE2Tus"
         },
         "shinsoku": {
-          "price": 45600,
+          "price": 45500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "torecabank_store": {
@@ -120005,7 +119998,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/3MuwzpmXGF3DTAAbwjwhfE"
         },
         "shinsoku": {
-          "price": 46500,
+          "price": 46200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -123462,7 +123455,7 @@
           "url": "https://kaitori.toreca-lounge.com/product/3BzurLAuuu2NI9LE3Dgw3x"
         },
         "shinsoku": {
-          "price": 19400,
+          "price": 18700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
         "club": {
@@ -126765,6 +126758,10 @@
           "price": 10200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 12500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -128542,10 +128539,6 @@
         "shinsoku": {
           "price": 4800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank": {
-          "price": 5100,
-          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 5100,
@@ -130886,10 +130879,6 @@
         "source": "買取ホムラ"
       },
       "prices": {
-        "torecabank": {
-          "price": 6800,
-          "url": "https://store.torecabank.com/mail_buy_list"
-        },
         "torecabank_store": {
           "price": 6800,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -132788,7 +132777,7 @@
           "mode": "郵送"
         },
         "shinsoku": {
-          "price": 23000,
+          "price": 22100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         }
       }
@@ -132992,6 +132981,10 @@
         "shinsoku": {
           "price": 10000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 12500,
