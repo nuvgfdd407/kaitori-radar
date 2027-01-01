@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:13:58+09:00",
+  "updated_at": "2027-01-01T16:29:06+09:00",
   "shops": [
     {
       "id": "homura",
@@ -132,7 +132,8 @@
       "name": "家電市場",
       "short": "家電市場",
       "url": "https://www.kaden-ichiba.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2027-01-01T16:29:06+09:00"
     },
     {
       "id": "mirai",
@@ -126763,6 +126764,10 @@
           "price": 10200,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 12500,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -127416,6 +127421,10 @@
         "source": "買取ホムラ"
       },
       "prices": {
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
+        },
         "torecabank_store": {
           "price": 13000,
           "url": "https://store.torecabank.com/kaitori_list"
@@ -132986,6 +132995,10 @@
         "shinsoku": {
           "price": 10000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank": {
+          "price": 12000,
+          "url": "https://store.torecabank.com/mail_buy_list"
         },
         "torecabank_store": {
           "price": 12500,
