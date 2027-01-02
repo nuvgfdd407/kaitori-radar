@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:29:08+09:00",
+  "updated_at": "2027-01-02T17:44:23+09:00",
   "shops": [
     {
       "id": "homura",
@@ -34,7 +34,8 @@
       "name": "買取当番",
       "short": "当番",
       "url": "https://tobansyoji.co.jp/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2027-01-02T17:44:23+09:00"
     },
     {
       "id": "rudeya",
@@ -76,7 +77,8 @@
       "name": "携帯楽園",
       "short": "楽園",
       "url": "https://www.keitairakuen.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2027-01-02T17:44:23+09:00"
     },
     {
       "id": "quick",
@@ -153,7 +155,8 @@
       "name": "ハチ買取",
       "short": "ハチ",
       "url": "https://hachiden.com/",
-      "ok": true
+      "ok": false,
+      "failing_since": "2027-01-02T17:44:23+09:00"
     },
     {
       "id": "guild",
@@ -770,6 +773,10 @@
         "dragon": {
           "price": 56500,
           "url": "https://mobileone.co.jp/sell.html?cat1=141&cat2=256&cat3=&page=1"
+        },
+        "sakumoba": {
+          "price": 53800,
+          "url": "https://game.sakumoba.jp/nintendo/switch2/nintendo-switch-2-bee-s-kb6pf/"
         },
         "aboutec": {
           "price": 52500,
@@ -110497,6 +110504,10 @@
           "price": 2134000,
           "url": "https://store.torecabank.com/mail_buy_list"
         },
+        "torecabank_store": {
+          "price": 2200000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 2120000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/013-SM-P/"
@@ -112133,6 +112144,10 @@
         "shinsoku": {
           "price": 421000,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
+        },
+        "torecabank_store": {
+          "price": 455000,
+          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 430000,
@@ -120444,10 +120459,6 @@
           "price": 46500,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 55000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 50000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/075-069-S6A-B/"
@@ -120920,10 +120931,6 @@
         "shinsoku": {
           "price": 33100,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 39500,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 39000,
@@ -123022,6 +123029,10 @@
           "price": 19800,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
+        "torecabank_store": {
+          "price": 23000,
+          "url": "https://store.torecabank.com/kaitori_list"
+        },
         "club": {
           "price": 21000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/024-025-S8A-P-B/"
@@ -124515,10 +124526,6 @@
           "price": 18700,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
         },
-        "torecabank_store": {
-          "price": 24500,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 20000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/002-025-S8A-P-B/"
@@ -125758,10 +125765,6 @@
           "price": 10800,
           "url": "https://kaitori.toreca-lounge.com/product/4DSFGYZbsnl1B77G67kccI"
         },
-        "torecabank_store": {
-          "price": 11000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 10000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/234-172-S12A-B/"
@@ -126822,10 +126825,6 @@
         "shinsoku": {
           "price": 8300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 9000,
-          "url": "https://store.torecabank.com/kaitori_list"
         },
         "club": {
           "price": 9500,
@@ -128138,10 +128137,6 @@
           "price": 8900,
           "url": "https://kaitori.toreca-lounge.com/product/4lSyDU0QVP9Yx83h8vsIgB"
         },
-        "torecabank_store": {
-          "price": 11000,
-          "url": "https://store.torecabank.com/kaitori_list"
-        },
         "club": {
           "price": 11000,
           "url": "https://torecaclub.com/pokemon/cards/psa10/111-080-M2-B/"
@@ -128775,10 +128770,6 @@
         "torecabank": {
           "price": 12500,
           "url": "https://store.torecabank.com/mail_buy_list"
-        },
-        "torecabank_store": {
-          "price": 13000,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -139504,10 +139495,6 @@
         "shinsoku": {
           "price": 32300,
           "url": "https://shinsoku-tcg.com/yuso-kaitori"
-        },
-        "torecabank_store": {
-          "price": 34000,
-          "url": "https://store.torecabank.com/kaitori_list"
         }
       }
     },
@@ -156764,7 +156751,7 @@
           "url": "https://kaitori-rudeya.com/product/item/5782"
         },
         "morimori": {
-          "price": 6500,
+          "price": 6450,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/294606"
         },
         "panda": {
@@ -157338,7 +157325,7 @@
           "url": "https://kaitori-rudeya.com/product/item/6953"
         },
         "morimori": {
-          "price": 3700,
+          "price": 3600,
           "url": "https://www.morimori-kaitori.jp/category/0104002/product/338351"
         },
         "panda": {
